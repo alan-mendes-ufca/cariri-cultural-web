@@ -20,7 +20,7 @@ O projeto usa Spec-Driven Development com o [Spec Kit](https://github.com/github
 | [Validação](specs/001-beta-fechado/quickstart.md) | Como conferir cada história e quando convidar? |
 | [Tarefas](specs/001-beta-fechado/tasks.md) | O que fazer agora? |
 
-A pesquisa com usuários e as regras do domínio ficam em `cariri-cultural-web.wiki`, na pasta ao lado. Os links para a wiki funcionam com as duas pastas lado a lado.
+A pesquisa com usuários e as regras do domínio ficam na [wiki](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki).
 
 ## Como trabalhar
 

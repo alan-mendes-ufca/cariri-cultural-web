@@ -9,7 +9,7 @@
 A ideia inicial era que restaurantes e outros lugares se cadastrassem e cuidassem do próprio perfil. Três fatos pesaram contra isso agora:
 
 - Um catálogo que depende de autocadastro começa vazio, e sem visitantes o lugar não tem motivo para entrar.
-- [Nenhum responsável por lugar foi ouvido](../../../cariri-cultural-web.wiki/dominio/ideias-para-depois.md) na pesquisa. Já do lado de quem visita, a falta de informação aparece no survey e nas entrevistas.
+- [Nenhum responsável por lugar foi ouvido](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki/Ideias-para-depois) na pesquisa. Já do lado de quem visita, a falta de informação aparece no survey e nas entrevistas.
 - Perfil próprio exige outro papel, prova de vínculo com o lugar, moderação e suporte.
 
 Ao ver a aplicação preenchida com lugares reais, o catálogo mostrou valor sem depender de nada disso.
