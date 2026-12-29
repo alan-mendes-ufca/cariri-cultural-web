@@ -1,0 +1,2352 @@
+[
+  {
+    "status": "rascunho_existente",
+    "name": "Parque Estadual Sítio Fundão",
+    "category": "natureza",
+    "city": "Crato",
+    "summary": "Unidade de conservação estadual com trilhas, o rio Batateira, ruínas de engenho do século XIX e casa de taipa de dois pavimentos.",
+    "address": "Área urbana de Crato, a cerca de 3 km do centro da cidade (Geossítio Batateiras)",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1686",
+    "verified_at": null,
+    "description": "Criado em 5 de junho de 2008 pelo Governo do Ceará, o parque abrange 93,54 hectares de proteção integral e integra o Geossítio Batateiras do Geopark Araripe. Reúne espécies dos biomas Cerrado e Caatinga e remanescentes de Mata Atlântica, além do rio da Batateira, suas corredeiras e um microcânion. Guarda também patrimônio histórico ligado ao Sítio Fundão, como ruínas de um engenho de tração animal do século XIX, uma barragem de pedra e uma rara casa de taipa de dois pavimentos.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "parque estadual",
+      "trilhas",
+      "geossítio batateiras",
+      "casa de taipa",
+      "rio batateira",
+      "natureza"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1686",
+        "excerpt": "Está localizado na área urbana do município do Crato, a 3km do centro da cidade.",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1686",
+        "excerpt": "criado pelo Governo do Estado, em 05 de junho de 2008, corresponde a uma área",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "description",
+        "url": "https://crato.ce.gov.br/informa/5400/crato-celebra-a-preserva-o-ambiental-com-a-semana-",
+        "excerpt": "segunda-feira, 23, que começa com o pé no chão no Parque Estadual Sítio Fundão",
+        "published_at": "2026-03-16",
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação e possivelmente desatualizada: informa que o parque 'encontra-se oficialmente fechado' sob gestão da SEMACE, com acesso mediante autorização prévia.",
+      "Notícia da Prefeitura do Crato de 16/03/2026 registra uso ativo do parque com trilhas educativas na abertura da Semana da Água e da Árvore 2026.",
+      "Páginas oficiais da SEMA (https://www.ce.gov.br/sema/gestao-de-ucs/unidades-de-conservacao-de-protecao-integral/parques/parque-estadual-sitio-fundao_/ e https://www.ce.gov.br/sema/atendimentos-e-contatos/) falharam na validação TLS/SSL (unable to get local issuer certificate): abrir manualmente em navegador para confirmar rua/portaria de entrada, horário de visitação pública, agendamento, telefone local e gratuidade.",
+      "Sem foto de licença livre localizada no Wikimedia Commons para o parque ou para o Geossítio Batateiras."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Pizzaria Santana",
+    "category": "comida",
+    "city": "Crato",
+    "summary": "Pizzaria e restaurante familiar em funcionamento desde 2003 no Seminário, conhecido pela pizza Cangaceiro com carne de sol e catupiry.",
+    "address": "Rua Duarte Júnior, 1070, Seminário",
+    "source": "Site oficial — https://pizzaria-santana8.webnode.page/contato/",
+    "verified_at": null,
+    "description": "Criada em 2003 por Sônia Maria Santana, a pizzaria começou atendendo moradores do bairro Seminário e expandiu sua clientela pela cidade. O destaque citado no cardápio oficial é a pizza Cangaceiro, feita com carne de sol e catupiry. Além de pizzas, o cardápio reúne hambúrgueres, pastéis, esfihas, lasanhas, massas, petiscos e pratos à la carte.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": "+5588992395222",
+    "instagram": null,
+    "website": "https://pizzaria-santana8.webnode.page/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "22:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "22:00"
+      }
+    ],
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": "https://app.cardapioweb.com/pizzariasantana",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "pizzaria",
+      "pizza cangaceiro",
+      "carne de sol",
+      "massas",
+      "hambúrguer",
+      "seminário"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://pizzaria-santana8.webnode.page/contato/",
+        "excerpt": "Rua Duarte Junior 1070 Bairro-Seminário Crato-CE",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "description",
+        "url": "https://pizzaria-santana8.webnode.page/sobre-nos/",
+        "excerpt": "Em 2003, Sônia Maria Santana começou o restaurante",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "description",
+        "url": "https://app.cardapioweb.com/pizzariasantana",
+        "excerpt": "tradicional pizza Cangaceiro, feita com carne de sol e catupiry",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://pizzaria-santana8.webnode.page/contato/",
+        "excerpt": "(88)9.9239.5222 (88)9.9281.0447 Click no número e va para o whatsapp",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "website",
+        "url": "https://pizzaria-santana8.webnode.page/",
+        "excerpt": "PIZZARIA SANTANA, RUA DUARTE JUNIOR 1070, CRATO-CE (63.113.585)",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://pizzaria-santana8.webnode.page/contato/",
+        "excerpt": "Horário de funcionamento DOMINGO - DOMINGO: 18h - 22h",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "menu_url",
+        "url": "https://app.cardapioweb.com/pizzariasantana",
+        "excerpt": "Pizzaria Santana, localizada em Crato, Ceará",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Páginas oficiais (Webnode e Cardápio Web) sem data de publicação: confirmar por telefone se o horário continua de domingo a domingo, das 18h às 22h, e se o estabelecimento segue no mesmo endereço.",
+      "O site Webnode tem texto genérico de modelo (Lorem ipsum) em algumas áreas e cita 'mais de 15 anos' na página inicial e 'mais de 20 anos' em Sobre nós, enquanto o Cardápio Web menciona 'mais de 23 anos'.",
+      "Há outros dois números de WhatsApp divulgados no site oficial além do principal (+5588992395222): +5588992810447 e +5588998049394. Confirmar qual está ativo.",
+      "Confirmar formato de atendimento (mesa, balcão ou apenas entrega/retirada), faixa de preço em reais no cardápio digital e o perfil oficial no Instagram.",
+      "O texto do Cardápio Web menciona aparição da pizza Cangaceiro no programa Fantástico; dado omitido da descrição por falta de fonte independente verificada.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Cachoeira de Missão Velha",
+    "category": "natureza",
+    "city": "Missão Velha",
+    "summary": "Quedas d'água de cerca de 12 metros no Rio Salgado sobre arenitos antigos, com vestígios históricos e arqueológicos no Sítio Cachoeira.",
+    "address": "Sítio Cachoeira, Missão Velha - CE",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1694",
+    "verified_at": null,
+    "description": "Inserido no Parque Natural Municipal da Cachoeira de Missão Velha e no Monumento Natural Cachoeira do Rio Salgado, o geossítio abriga quedas d'água de aproximadamente 12 metros formadas pelo Rio Salgado. As rochas locais são arenitos da Formação Cariri, datados de cerca de 420 milhões de anos (Período Siluriano), com estratificações, icnofósseis e marmitas esculpidas pela água. Por oferecer água durante o ano inteiro, guarda relatos de presença indígena pré-histórica, ruínas de casas de pedra do século XVII e passagens ligadas ao cangaço.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "cachoeira",
+      "geossítio",
+      "rio salgado",
+      "geopark araripe",
+      "arenito",
+      "natureza"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1694",
+        "excerpt": "Localizado no Sítio Cachoeira, a 3km da sede do Município de Missão Velha",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "address",
+        "url": "https://missaovelha.ce.gov.br/cultura-local/",
+        "excerpt": "localiza a Cachoeira de Missão Velha, no Sítio Cachoeira a 6 km da sede",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1694",
+        "excerpt": "quedas d’água, com aproximadamente 12 metros de altura, formadas pelo Rio Salgado",
+        "published_at": null,
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "photo_candidates": [
+      {
+        "alt": "Queda d'água do geossítio no Rio Salgado em registro de 2015 (descrição visual pendente de conferência)",
+        "credit": "MacioFeitosa",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha.jpg"
+      }
+    ],
+    "review_notes": [
+      "Divergência entre fontes de nível 1 sobre a distância da sede: Geopark Araripe indica 3 km e Prefeitura de Missão Velha indica 6 km. Confirmar quilometragem e ponto exato de acesso.",
+      "Páginas do Geopark Araripe e da Prefeitura sem data de publicação: confirmar condições atuais de visitação, horários recomendados, eventual cobrança ou gratuidade, acessibilidade e segurança (nada presumido).",
+      "Confirmar contato institucional da Secretaria de Cultura e Turismo ou de Meio Ambiente de Missão Velha para dúvidas do visitante.",
+      "Arquivo candidato no Wikimedia Commons não foi baixado: conferir visualmente a cena e refinar o campo alt antes de publicar."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Floresta Petrificada do Cariri",
+    "category": "natureza",
+    "city": "Missão Velha",
+    "summary": "Sítio paleontológico com paredão de arenito avermelhado e troncos fósseis de cerca de 145 milhões de anos no Sítio Olho D'água Comprido.",
+    "address": "Sítio Olho D'água Comprido (Grota Funda), a 6 km a sudeste da sede de Missão Velha",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1714",
+    "verified_at": null,
+    "description": "Situado em área rural usada para plantio e pastagem, o geossítio preserva uma ravina de arenito avermelhado da Formação Missão Velha com cerca de 8 metros de espessura. Ali afloram fragmentos de troncos petrificados de coníferas (Dadoxylon sp.), alguns com mais de 2 metros de comprimento, datados de aproximadamente 145 milhões de anos. Os fósseis indicam que a região semiárida atual abrigou florestas cortadas por rios no final do Período Jurássico.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "floresta petrificada",
+      "geossítio",
+      "fósseis",
+      "paleontologia",
+      "geopark araripe",
+      "missão velha"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1714",
+        "excerpt": "localizado no Sítio Olho D’água Comprido, a 6km a sudeste de Missão Velha",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1714",
+        "excerpt": "ocorrem fragmentos de troncos petrificados com aproximadamente 145 milhões de anos",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação: confirmar condições de acesso em propriedade rural, sinalização, horários recomendados e eventual cobrança ou necessidade de guia.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Igreja Matriz de São José",
+    "category": "fe",
+    "city": "Missão Velha",
+    "summary": "Sede da paróquia mais antiga da Diocese de Crato, criada em 1748 no Centro de Missão Velha.",
+    "address": "Rua Monsenhor Horácio, 93, Centro",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+    "verified_at": null,
+    "description": "A Igreja Matriz de São José é sede da paróquia criada em 28 de janeiro de 1748 na antiga Freguesia dos Cariris Novos, sendo a mais antiga da Diocese de Crato. Teve origem na primitiva Igreja de Nossa Senhora da Luz, primeira padroeira da comunidade. Em março de 1760, a imagem de São José foi entronizada no altar principal, consolidando o padroeiro da cidade.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835421214",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "igreja matriz",
+      "são josé",
+      "paróquia",
+      "diocese de crato",
+      "história",
+      "missão velha"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+        "excerpt": "Endereço: Rua Mons. Horácio, 93 Bairro: Centro Cidade: Missão Velha, Ceará",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+        "excerpt": "Telefone: (88) 3542-1214.",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://diocesedecrato.org/precursora-da-fe-no-cariri-paroquia-sao-jose-em-missao-velha-celebra-275-de-sua-criacao/",
+        "excerpt": "Erguida em 28 de janeiro de 1748, sendo desmembrada do município de Icó",
+        "published_at": "2023-01-29",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Ficha paroquial na Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone e endereço da secretaria paroquial (a Prefeitura cita Praça Monsenhor Horácio para a igreja).",
+      "Confirmar horários de missas, abertura para visitação e eventual acessibilidade."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Centro Cultural Dr. Raimundo de Oliveira Borges",
+    "category": "cultura",
+    "city": "Caririaçu",
+    "summary": "Unidade cultural municipal no bairro José Agostinho em Caririaçu, com atendimento de segunda a sexta.",
+    "address": "Rua Francisco Barros Sobrinho, José Agostinho",
+    "source": "Prefeitura de Caririaçu — https://www.caririacu.ce.gov.br/unidadecultura.php",
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": [
+      {
+        "weekday": 1,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    ],
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "centro cultural",
+      "cultura",
+      "caririaçu",
+      "equipamento municipal",
+      "josé agostinho"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://www.caririacu.ce.gov.br/unidadecultura.php",
+        "excerpt": "RUA FRANCISCO BARROS SOBRINHO - JOSE AGOSTINHO",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.caririacu.ce.gov.br/unidadecultura.php",
+        "excerpt": "DE SEGUNDA À SEXTA DAS 08:00HS ÀS 14:00HS",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página da Prefeitura sem data de publicação: confirmar horário atual, número do imóvel, programação aberta ao público, telefone da unidade (e-mail publicado: cultura@caririacu.ce.gov.br) e história do espaço para preencher description.",
+      "A seção Pontos Turísticos da Prefeitura de Caririaçu não tem registros cadastrados."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Igreja Matriz de São Pedro",
+    "category": "fe",
+    "city": "Caririaçu",
+    "summary": "Sede da Paróquia São Pedro no Centro de Caririaçu, pertencente à Região Forânea 2 da Diocese de Crato.",
+    "address": "Rua Carlos Morais, 561, Centro",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835471292",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "igreja matriz",
+      "são pedro",
+      "paróquia",
+      "diocese de crato",
+      "caririaçu"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+        "excerpt": "Endereço: Rua Carlos Morais, 561 Bairro: Centro Cidade: Caririaçu, Ceará",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+        "excerpt": "Telefone: (88) 3547-1292",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Ficha da Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone, horários de missas, abertura para visitação e história da paróquia."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Museu Nosso Quixará",
+    "category": "cultura",
+    "city": "Farias Brito",
+    "summary": "Museu comunitário gratuito mantido pela Associação Cultural Curumins do Sertão com objetos do cotidiano e da memória de Farias Brito.",
+    "address": "Avenida Treze de Maio, 20, Casa de Cultura e Saberes Rosemberg Cariry, Centro",
+    "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+    "verified_at": null,
+    "description": "Aberto em 2006 pela Associação Cultural Curumins do Sertão, o museu reúne peças doadas pela comunidade local para preservar o cotidiano e a memória de Farias Brito. O acervo abrange antropologia e etnografia, história, imagem e som, além de biblioteca e arquivo histórico abertos ao público externo. Funciona junto à Casa de Cultura e Saberes Rosemberg Cariry.",
+    "latitude": -6.92774751156728,
+    "longitude": -39.5734620094299,
+    "phone": "+5588996053311",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": "Cadastro informa funcionamento das 08h às 22h, sem especificar os dias da semana.",
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita (conforme cadastro MuseusBr / Ibram).",
+    "service_format": null,
+    "menu_url": null,
+    "rules": "Visitas guiadas com mediador disponíveis apenas mediante agendamento.",
+    "accessibility": "Texto/etiquetas em Braille (conforme cadastro MuseusBr / Ibram).",
+    "safety": null,
+    "keywords": [
+      "museu",
+      "farias brito",
+      "memória",
+      "cultura popular",
+      "curumins do sertão",
+      "ecomuseu"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Avenida Treze de Maio Número 20 Complemento Casa de Cultura e Saberes Rosemberg Cariry",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "recebeu e recebe doações da comunidade fariasbritense. Neste acervo contém peças",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "latitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Localização -6.92774751156728 , -39.5734620094299",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "longitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Localização -6.92774751156728 , -39.5734620094299",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Telefone (88) 996053311",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Dias e horários de abertura para o público 08h às 22h",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_level",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "rules",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "visitas com guia/mediador/monitor/educador/orientador? Sim, SOMENTE mediante agendamento",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "accessibility",
+        "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+        "excerpt": "Infraestrutura para pessoas com deficiências auditivas e/ou visuais Texto/Etiquetas em Braille",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Última atualização no MuseusBr em 26/03/2024 (mais de 12 meses): confirmar dias da semana, horários, gratuidade e se o telefone (88) 99605-3311 segue ativo (também existe o (88) 99801-4818 na página do agente no Mapa Cultural).",
+      "Divergência de endereço: MuseusBr e o espaço 1246 do Mapa Cultural indicam Avenida Treze de Maio, 20; já a página do agente da Associação Cultural Curumins do Sertão no Mapa Cultural cita Avenida Treze de Maio, 24 e Rua Antonio Ferreira de Lima, 47. Confirmar qual endereço recebe visitantes hoje."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Igreja Matriz de Nossa Senhora da Conceição",
+    "category": "fe",
+    "city": "Farias Brito",
+    "summary": "Igreja matriz no Centro de Farias Brito, sede da paróquia da Diocese de Crato e ponto de partida da Romaria das Comunidades.",
+    "address": "Praça Moriá, Centro",
+    "source": "Diocese de Crato — https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+    "verified_at": null,
+    "description": "Sede paroquial da Região Forânea 4 da Diocese de Crato, a igreja fica na Praça Moriá, no Centro de Farias Brito. Dela parte a Romaria das Comunidades em caminhada até a Serra do Quincuncá, no dia 20 de julho, em memória do Padre Cícero.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": "+5588997111113",
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "igreja matriz",
+      "nossa senhora da conceição",
+      "paróquia",
+      "farias brito",
+      "diocese de crato"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+        "excerpt": "Endereço: Praça Moriá Bairro: Centro Cidade: Farias Brito, Ceará",
+        "published_at": "2014-05-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+        "excerpt": "Contato: (88) 99711-1113 (WhatsApp)",
+        "published_at": "2014-05-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://diocesedecrato.org/paroquia-de-farias-brito-celebra-memoria-do-padre-cicero-com-romaria-das-comunidades/",
+        "excerpt": "Os peregrinos saem da Igreja Matriz de Nossa Senhora da Conceição e sobem à Serra",
+        "published_at": "2018-07-21",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Ficha paroquial na Diocese de Crato datada de 2014 (mais de 12 meses) e notícia da romaria de 2018: confirmar se o WhatsApp +5588997111113 está ativo, horários de missas e abertura para visitação."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Pontal do Padre Cícero",
+    "category": "fe",
+    "city": "Farias Brito",
+    "summary": "Mirante religioso construído em 1975 no alto da Serra do Quincuncá, com vista para o Vale do Cariús e romarias mensais.",
+    "address": "Serra do Quincuncá, a cerca de 4 km do centro urbano de Farias Brito",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-de-farias-brito-celebra-memoria-do-padre-cicero-com-romaria-das-comunidades/",
+    "verified_at": null,
+    "description": "Localizado no alto da Serra do Quincuncá, a 4 km da sede de Farias Brito, o mirante foi construído em 1975 e oferece vista para o Vale do Cariús e para a cidade. Na tradição local, está ligado à memória de passagem do Padre Cícero pela serra em 1904. Todo dia 20 de cada mês ocorrem missas em sufrágio do sacerdote, e em 20 de julho acontece a Romaria das Comunidades.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "pontal do padre cícero",
+      "mirante",
+      "romaria",
+      "serra do quincuncá",
+      "farias brito",
+      "fé"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-de-farias-brito-celebra-memoria-do-padre-cicero-com-romaria-das-comunidades/",
+        "excerpt": "a Serra do Quincuncá, a 4km da sede",
+        "published_at": "2018-07-21",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl398_23.htm",
+        "excerpt": "O lugar contempla a visão do Vale do Cariús, construído em 1975",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Fontes de nível 1 com mais de 12 meses (Diocese 2018; PL 398/2023 sem data de publicação na página HTML): confirmar condições atuais da estrada de acesso, horários das missas do dia 20, se há cobrança ou infraestrutura/segurança no local.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Museu Histórico Municipal Joaquim Pereira Neves",
+    "category": "cultura",
+    "city": "Jardim",
+    "summary": "Museu público municipal gratuito no Centro de Jardim dedicado à história local, aberto em 2006.",
+    "address": "Rua Padre Miguel Coelho, 43, Centro",
+    "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+    "verified_at": null,
+    "description": "Inaugurado em 2006, o museu é uma instituição pública municipal voltada à temática de história. Segundo o Cadastro Nacional de Museus do Ibram, oferece sanitário e promove visitas orientadas com guia ou mediador.",
+    "latitude": -7.576395,
+    "longitude": -39.282979,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita (conforme cadastro MuseusBr / Ibram).",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "museu histórico",
+      "jardim",
+      "história",
+      "museu municipal",
+      "cultura"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Logradouro Rua Padre Miguel Coelho Número 43 Bairro Centro CEP 63290-000",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Ano de abertura 2006",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "latitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Localização -7.576395 , -39.282979",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "longitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Localização -7.576395 , -39.282979",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_level",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Última atualização no MuseusBr em 26/03/2024 (mais de 12 meses): confirmar se o museu permanece aberto no mesmo endereço, dias e horários de visitação, gratuidade e acessibilidade.",
+      "O cadastro lista telefone no formato antigo de 8 dígitos: (88) 8130-9012. Não foi preenchido no campo phone para não deduzir o nono dígito — confirmar número atual.",
+      "As coordenadas (-7.576395, -39.282979) são idênticas às do Museu Barra do Jardim (nº 35) no MuseusBr; conferir o pino no mapa antes de publicar."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Museu de Ciências Naturais e de História Barra do Jardim",
+    "category": "cultura",
+    "city": "Jardim",
+    "summary": "Museu privado gratuito aberto em 2001 no Centro de Jardim, voltado a ciências naturais e história.",
+    "address": "Rua Padre Miguel Coelho, 35, Centro",
+    "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+    "verified_at": null,
+    "description": "Aberto em 2001 e mantido em esfera privada, o museu fica na Rua Padre Miguel Coelho, no Centro de Jardim. No Cadastro Nacional de Museus do Ibram, consta como aberto e com entrada gratuita.",
+    "latitude": -7.576395,
+    "longitude": -39.282979,
+    "phone": "+558835551935",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita (conforme cadastro MuseusBr / Ibram).",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "museu",
+      "ciências naturais",
+      "história",
+      "barra do jardim",
+      "jardim",
+      "cultura"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "Logradouro Rua Padre Miguel Coelho Número 35 Bairro Centro CEP 63290-000",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "Ano de abertura 2001",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "latitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "Localização -7.576395 , -39.282979",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "longitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "Localização -7.576395 , -39.282979",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "Telefone (88) 35551935",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_level",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Última atualização no MuseusBr em 26/03/2024 (mais de 12 meses): confirmar se o museu continua aberto, dias e horários de funcionamento, detalhes do acervo, gratuidade e acessibilidade.",
+      "As coordenadas (-7.576395, -39.282979) são idênticas às do Museu Histórico Municipal Joaquim Pereira Neves (nº 43) no MuseusBr; conferir o pino no mapa antes de publicar."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Igreja Matriz de Santo Antônio",
+    "category": "fe",
+    "city": "Jardim",
+    "summary": "Sede da Paróquia Santo Antônio em Jardim, vinculada à Região Forânea 3 da Diocese de Crato.",
+    "address": "Rua Padre Miguel Coelho, 9",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835551906",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "igreja matriz",
+      "santo antônio",
+      "paróquia",
+      "diocese de crato",
+      "jardim"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+        "excerpt": "Endereço: Rua Pe. Miguel Coelho, 9 Cidade: Jardim, Ceará",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+        "excerpt": "Telefone: (88) 3555-1906.",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Ficha paroquial na Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone, horários de missas, abertura para visitação e história da matriz (bairro Centro não explicitado na ficha diocesana — confirmar).",
+      "A seção Pontos Turísticos da Prefeitura de Jardim não tem registros cadastrados."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Point do Papai",
+    "category": "comida",
+    "city": "Barbalha",
+    "summary": "Churrascaria e restaurante no bairro Mata dos Limas, em Barbalha (sem fonte oficial de nível 1 localizada para confirmar dados de visitação).",
+    "address": null,
+    "source": null,
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "churrascaria",
+      "restaurante",
+      "barbalha",
+      "mata dos limas",
+      "comida"
+    ],
+    "evidence": [],
+    "photo_candidates": [],
+    "review_notes": [
+      "Nenhuma fonte de nível 1 (site oficial, perfil oficial aberto, prefeitura) ou nível 2 (jornal/portal de notícia) foi localizada. Por isso, endereço, telefone, horários, fonte e descrição permanecem null.",
+      "Em diretórios de nível 3 (não usados como fonte de dados), consta empresa com CNPJ 51.627.020/0001-28 (Churrascaria Point do Papai, aberta em 31/07/2023, situação ativa em 11/2026 no bairro Mata dos Limas). Localizar o perfil oficial do estabelecimento e confirmar diretamente endereço exato, horários, cardápio, formato de atendimento e faixa de preço antes de publicar."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Riacho do Meio",
+    "category": "natureza",
+    "city": "Barbalha",
+    "summary": "Área de mata úmida e trilhas no sopé da Chapada do Araripe com três nascentes, a Pedra do Morcego e habitat do soldadinho-do-araripe.",
+    "address": "CE-060, a 7 km da sede de Barbalha (sentido Jardim)",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1747",
+    "verified_at": null,
+    "description": "Inserido no Parque Ecológico Municipal Luís Roberto Correia Sampaio (Parque Riacho do Meio) e no Monumento Natural Sítio Riacho do Meio, o geossítio protege áreas de vegetação densa e úmida entre 450 e 900 metros de altitude. Conta com três nascentes cristalinas (da Coruja, do Meio e do Olho D'água Branco), trilhas ecológicas e a Pedra do Morcego, citada pela tradição oral como refúgio de cangaceiros. É também área de preservação e observação do soldadinho-do-araripe (Antilophia bokermanni), ave endêmica da região.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "riacho do meio",
+      "geossítio",
+      "trilhas",
+      "soldadinho-do-araripe",
+      "chapada do araripe",
+      "barbalha"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1747",
+        "excerpt": "Situado a 7km da cidade de Barbalha, na CE-060 que dá acesso ao município",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1747",
+        "excerpt": "três nascentes de água cristalina que abastecem as comunidades que vivem em seu entorno",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação: confirmar com a Prefeitura de Barbalha / SEMA horários de visitação, cobrança ou gratuidade, necessidade de guia, acessibilidade e segurança das trilhas.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Igreja Matriz de Santo Antônio",
+    "category": "fe",
+    "city": "Barbalha",
+    "summary": "Sede da Paróquia Santo Antônio na Praça da Matriz, no Centro de Barbalha, vinculada à Região Forânea 2 da Diocese de Crato.",
+    "address": "Praça da Matriz, 43, Centro",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835321212",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "igreja matriz",
+      "santo antônio",
+      "paróquia",
+      "diocese de crato",
+      "barbalha"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+        "excerpt": "Endereço: Pça. Da Matriz, 43 Bairro: Centro Cidade: Barbalha, Ceará",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+        "excerpt": "Telefone: (88) 3532-1212.",
+        "published_at": "2014-05-29",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Ficha paroquial na Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone principal (+558835321212) e adicional (+558835321168), horários de missas, abertura para visitação e história (incluindo o órgão de tubos citado em roteiro da URCA) antes de preencher description."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Ponte de Pedra",
+    "category": "natureza",
+    "city": "Nova Olinda",
+    "summary": "Formação natural de arenito em formato de ponte sobre um riacho sazonal, com mirante e vestígios arqueológicos na descida da Chapada.",
+    "address": "Sítio Olho D'água de Santa Bárbara, às margens da CE-292, a cerca de 9 km do centro de Nova Olinda",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1740",
+    "verified_at": null,
+    "description": "Localizado na descida da Chapada do Araripe, junto à rodovia CE-292 entre Crato e Nova Olinda, o geossítio exibe uma ponte natural esculpida pela erosão da água em arenito da Formação Exu, com cerca de 96 milhões de anos (Período Cretáceo). A passagem atravessa o vão de um córrego sazonal afluente do rio Cariús e oferece vista panorâmica do sertão. Nas proximidades existem gravuras e pinturas rupestres e achados cerâmicos e líticos associados a antigos povos Kariri.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "ponte de pedra",
+      "geossítio",
+      "nova olinda",
+      "arenito",
+      "arqueologia",
+      "geopark araripe"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1740",
+        "excerpt": "Sítio Olho D’água de Santa Bárbara, junto à CE-292 que liga Crato a Nova Olinda",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1740",
+        "excerpt": "arenito pertence à Formação Exu e foi formado há, aproximadamente, 96 milhões de anos",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação: confirmar acesso pela CE-292, sinalização, horários recomendados, eventual cobrança ou necessidade de guia e condições de segurança.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Pedra Cariri",
+    "category": "natureza",
+    "city": "Nova Olinda",
+    "summary": "Antiga área de extração de calcário laminado (Mina Triunfo) conhecida por fósseis preservados de cerca de 112 milhões de anos.",
+    "address": "Às margens da rodovia para Santana do Cariri, a cerca de 3 km do centro de Nova Olinda (Mina Triunfo)",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1727",
+    "verified_at": null,
+    "description": "Situado na antiga área de mineração conhecida como Mina Triunfo, o geossítio expõe finas camadas de calcário laminado do membro Crato (Formação Santana), depositadas há cerca de 112 milhões de anos em um lago de águas calmas. A rocha, usada desde o século XIX na construção civil, abriga fósseis de insetos, peixes, pterossauros e vegetais reconhecidos mundialmente pela preservação. Fósseis encontrados nas lavras são recolhidos e encaminhados ao Museu de Paleontologia da URCA, em Santana do Cariri.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "pedra cariri",
+      "geossítio",
+      "mina triunfo",
+      "calcário laminado",
+      "fósseis",
+      "nova olinda"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1727",
+        "excerpt": "Situado a 3km do centro de Nova Olinda, às margens da rodovia de acesso",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1727",
+        "excerpt": "depositados há aproximadamente 112 milhões de anos (Período Cretáceo)",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação: confirmar se a área da Mina Triunfo permite visitação livre ou apenas agendada/guiada, regras de segurança em área de lavra e eventual cobrança.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Ateliê do Mestre Espedito Seleiro",
+    "category": "cultura",
+    "city": "Nova Olinda",
+    "summary": "Oficina de selaria e artesanato em couro colorido em Nova Olinda, mantida pelo mestre Espedito Veloso de Carvalho.",
+    "address": "Rua Avelino Feitoza, 386",
+    "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+    "verified_at": null,
+    "description": "Herdeiro de cinco gerações de seleiros, Espedito Veloso de Carvalho renovou o ofício familiar do couro em Nova Olinda usando tingimentos inspirados em elementos naturais como casca de angico, lama de rio e cinzas. Sua oficina produz sandálias, peças de selaria e móveis em couro que ganharam projeção nacional e internacional, inclusive em parceria com os designers Fernando e Humberto Campana.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+5588994838434",
+    "whatsapp": null,
+    "instagram": "https://www.instagram.com/espeditoseleirooficial/",
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "espedito seleiro",
+      "ateliê",
+      "couro",
+      "selaria",
+      "artesanato",
+      "nova olinda"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+        "excerpt": "Endereço: Rua Avelino Feitoza, 386",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+        "excerpt": "São cinco gerações de artesãos. Mas, foi dele a missão de renovar o ofício.",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+        "excerpt": "Telefone: (88) 9927.0402 / (88) 99483.8434 / (88) 99294-2195",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "instagram",
+        "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+        "excerpt": "Instagram: @espeditoseleirooficial",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Divergência de endereço entre fontes: Rotas CeART (SPS/CE, sem data) indica Rua Avelino Feitoza, 386; já o site do filme A Sandália de Lampião (2014) indica Rua Monsenhor Tavares, 190. Confirmar qual endereço recebe visitantes hoje (oficina vs. loja/museu).",
+      "Confirmar dias e horários de visitação, se há cobrança no espaço expositivo e qual dos telefones está ativo (+5588994838434, +5588992942195 ou o antigo +558899270402/3546-1432).",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Parque dos Pterossauros",
+    "category": "natureza",
+    "city": "Santana do Cariri",
+    "summary": "Área paleontológica de 18,2 hectares da URCA no Sítio Canabrava, onde ocorrem escavações de fósseis do Período Cretáceo.",
+    "address": "Sítio Canabrava, a 2,5 km da sede de Santana do Cariri",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1721",
+    "verified_at": null,
+    "description": "Localizado no sopé da Chapada do Araripe em um terreno de 18,2 hectares pertencente à Universidade Regional do Cariri (URCA), o geossítio recebe escavações paleontológicas regulares em rochas do membro Romualdo (Formação Santana). As concreções calcárias conhecidas como 'pedras de peixe' preservam fósseis tridimensionais de cerca de 100 milhões de anos, incluindo peixes marinhos, tartarugas, dinossauros e pterossauros. A área foi doada à universidade por um antigo proprietário estrangeiro ao saber da proibição legal de extração e exportação de fósseis no Brasil.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "parque dos pterossauros",
+      "geossítio",
+      "fósseis",
+      "urca",
+      "paleontologia",
+      "santana do cariri"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1721",
+        "excerpt": "localizado no Sítio Canabrava, de propriedade da Universidade Regional do Cariri (URCA), a 2,5km",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1721",
+        "excerpt": "administra este terreno de 18,2ha. O sítio atualmente pode ser visitado",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Geopark Araripe sem data de publicação: confirmar com a URCA / Museu de Paleontologia horários de visitação, necessidade de agendamento, eventual cobrança e acessibilidade.",
+      "Não confundir com o Museu de Paleontologia Plácido Cidade Nuvens (já publicado, na sede urbana)."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Geossítio Pontal da Santa Cruz",
+    "category": "natureza",
+    "city": "Santana do Cariri",
+    "summary": "Mirante no topo da Chapada do Araripe com trilha, capela histórica, grande cruz e vista panorâmica de Santana do Cariri.",
+    "address": "Estrada de acesso ao topo da Chapada do Araripe (Vila do Pontal), a 4 km de Santana do Cariri",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1734",
+    "verified_at": null,
+    "description": "Situado no topo da escarpa da Chapada do Araripe, próximo à Vila do Pontal (antigo Cancão Velho), o geossítio destaca-se pela vista ampla do vale do rio Cariús e da cidade de Santana do Cariri. A plataforma reúne arenitos da Formação Exu (cerca de 90 milhões de anos), trilha, uma capela de meados do século XX dedicada a São Bom Jesus das Oliveiras e um antigo cruzeiro ligado a lendas locais de proteção. O espaço também abriga um restaurante de pratos regionais.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "pontal da santa cruz",
+      "mirante",
+      "trilha",
+      "pôr do sol",
+      "chapada do araripe",
+      "santana do cariri"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1734",
+        "excerpt": "localizado a 4km de Santana do Cariri, na estrada que dá acesso ao topo",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1734",
+        "excerpt": "formado pelo arenito da Formação Exu que constitui a porção superior da escarpa",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Páginas do Geopark Araripe e da Prefeitura de Santana do Cariri sem data de publicação: confirmar condições atuais de acesso, horários recomendados, eventual cobrança ou gratuidade e sinalização de segurança.",
+      "Divergência menor de altitude: Geopark Araripe cita cerca de 750 m e Prefeitura cita cerca de 800 m."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Restaurante Pontal da Santa Cruz",
+    "category": "comida",
+    "city": "Santana do Cariri",
+    "summary": "Restaurante de culinária regional junto ao mirante do Geossítio Pontal da Santa Cruz, conhecido pelo baião cremoso.",
+    "address": "Geossítio Pontal da Santa Cruz (Vila do Pontal), a 4 km da sede de Santana do Cariri",
+    "source": "Prefeitura de Santana do Cariri — https://www.santanadocariri.ce.gov.br/pontosturisticos.php?id=7",
+    "verified_at": null,
+    "description": "Localizado na área do mirante do Pontal da Santa Cruz, no topo da Chapada do Araripe, o restaurante serve pratos típicos da região aos visitantes do geossítio. A página oficial da Prefeitura de Santana do Cariri destaca o baião cremoso como referência da casa, em um espaço que conta também com área infantil segundo o Geopark Araripe.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "restaurante",
+      "baião cremoso",
+      "comida regional",
+      "pontal da santa cruz",
+      "santana do cariri"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1734",
+        "excerpt": "No Restaurante Pontal é tradição servir pratos típicos aos turistas que visitam o Geossítio",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://www.santanadocariri.ce.gov.br/pontosturisticos.php?id=7",
+        "excerpt": "pratos típicos do restaurante e provar o famoso e delicioso Baião Cremoso",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Páginas da Prefeitura e do Geopark Araripe sem data de publicação: confirmar por telefone se o restaurante segue aberto, dias e horários de funcionamento (diretórios de nível 3 divergem entre 11h–15h e abertura à tarde), telefone/WhatsApp oficial, Instagram, formato de atendimento e preços em reais."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Grupo de Rendeiras de Bilro de Santana do Cariri",
+    "category": "cultura",
+    "city": "Santana do Cariri",
+    "summary": "Coletivo de artesãs instalado no Casarão Cultural Coronel Felinto da Cruz Neves que produz redes e passarelas em renda de bilro de linha grossa.",
+    "address": "Museu Histórico Casarão Cultural Coronel Felinto da Cruz Neves, Centro",
+    "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+    "verified_at": null,
+    "description": "Em funcionamento desde 2009 em duas salas do Casarão Cultural Coronel Felinto da Cruz Neves, o grupo preserva uma variação local da renda de bilro feita com linha mais grossa do que a tradicional do litoral cearense. As artesãs produzem redes completas — do preparo da linha aos cordões e varandas — e passarelas, em um processo manual que pode levar até três meses por peça.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+5588996090142",
+    "whatsapp": null,
+    "instagram": "https://www.instagram.com/redescesarina/",
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "renda de bilro",
+      "rendeiras",
+      "casarão cultural",
+      "artesanato",
+      "redes",
+      "santana do cariri"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+        "excerpt": "Em duas salas do Museu Histórico Casarão Cultural Coronel Felinto da Cruz Neves",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+        "excerpt": "coordenadora do grupo que existe desde 2009, Luiza Lacerda",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+        "excerpt": "Telefone: (88) 99609-0142",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "instagram",
+        "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+        "excerpt": "Instagram: @redescesarina",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Rotas CeART (SPS/CE) sem data de publicação: confirmar rua e número do Casarão Cultural, horários de visitação, se o telefone +5588996090142 e o Instagram @redescesarina seguem ativos e se a visitação é gratuita."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Santuário da Menina Benigna",
+    "category": "fe",
+    "city": "Santana do Cariri",
+    "summary": "Memorial e espaço de peregrinação no distrito de Inhumas dedicado à mártir Benigna Cardoso da Silva.",
+    "address": "Distrito de Inhumas, a 2 km da Igreja Matriz de Senhora Santana",
+    "source": "Diocese de Crato — https://diocesedecrato.org/salve-a-serva-de-deus-benigna-cardoso-de-santana-do-cariri/",
+    "verified_at": null,
+    "description": "Erguido no local do martírio de Benigna Cardoso da Silva (1928–1941), no distrito de Inhumas, o memorial acolhe romeiros que prestam homenagens à jovem reconhecida como mártir da pureza e da castidade. Todos os anos, em 24 de outubro, ocorre a romaria diocesana entre o memorial e a Igreja Matriz de Senhora Santana.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "menina benigna",
+      "santuário",
+      "romaria",
+      "inhumas",
+      "fé",
+      "santana do cariri"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/salve-a-serva-de-deus-benigna-cardoso-de-santana-do-cariri/",
+        "excerpt": "local onde acontecera o martírio (distrito de Inhumas, a 2 km da Igreja Matriz",
+        "published_at": "2017-11-06",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://diocesedecrato.org/salve-a-serva-de-deus-benigna-cardoso-de-santana-do-cariri/",
+        "excerpt": "devotos se reúnem anualmente, em romaria, no dia 24 de outubro",
+        "published_at": "2017-11-06",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Matéria da Diocese de Crato publicada em 2017 (mais de 12 meses) e página turística da Prefeitura sem data: confirmar status atual das obras/estrutura do santuário, horário de abertura ao público, acesso e contatos paroquiais."
+    ]
+  },
+  {
+    "status": "novo",
+    "name": "Oficina Griffe do Vaqueiro (André Rocha Cardoso)",
+    "category": "cultura",
+    "city": "Crato",
+    "summary": "Oficina e espaço expositivo de artesanato em couro em Crato, onde visitantes acompanham a produção de sandálias e móveis sertanejos.",
+    "address": "Avenida JPB de Menezes, 526, Asa",
+    "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+    "verified_at": null,
+    "description": "Criado pelo artesão André Rocha Cardoso, inspirado na estética sertaneja e no couro natural popularizado por Luiz Gonzaga, o espaço reúne oficina e exposição de sandálias, cadeiras, bancos e baús em couro. O próprio artesão relata receber visitantes para acompanhar a produção das sandálias na hora.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+5588999270967",
+    "whatsapp": null,
+    "instagram": "https://www.instagram.com/andre.griffedovaqueiro/",
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "oficina",
+      "couro",
+      "sandália",
+      "artesanato",
+      "vaqueiro",
+      "crato"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+        "excerpt": "Endereço: Av. JPB de Menezes, 526, ASA",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+        "excerpt": "O visitante pode andar pela loja e ver a sandália sendo produzida na hora",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+        "excerpt": "Telefone: (88) 99927-0967",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "instagram",
+        "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+        "excerpt": "Instagram: @andre.griffedovaqueiro",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Página do Rotas CeART (SPS/CE) sem data de publicação: confirmar dias e horários de visitação, se o endereço e o telefone seguem ativos e confirmar nome oficial completo da avenida (Av. José Pinheiro Bezerra de Menezes, abreviada na fonte como JPB de Menezes)."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Budega Cariri",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Bar e restaurante em Juazeiro do Norte (sem fonte de nível 1 aberta e verificada para confirmar endereço, horários e contato).",
+    "address": null,
+    "source": null,
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "budega cariri",
+      "bar",
+      "restaurante",
+      "juazeiro do norte",
+      "comida"
+    ],
+    "evidence": [],
+    "photo_candidates": [],
+    "review_notes": [
+      "Nenhuma fonte de nível 1 (site oficial ou perfil aberto sem login) ou nível 2 foi localizada e lida. O Instagram não pôde ser aberto para leitura automatizada sem login.",
+      "Em diretórios de nível 3 (não usados como fonte de dados), consta na Av. Plácido Aderaldo Castelo, 552, Lagoa Seca, com citações a @budegacaririoficial / @budegacariri. Conferir perfil oficial manualmente e confirmar por telefone se segue em funcionamento, horários, cardápio, formato de atendimento e faixa de preço."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Caktus Restaurante",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Restaurante, hamburgueria e pizzaria no bairro Lagoa Seca, em Juazeiro do Norte (sem canal oficial de nível 1 lido para horários e contato).",
+    "address": null,
+    "source": "G1 Ceará (nível 2) — https://g1.globo.com/ce/ceara/noticia/2023/01/13/bolsonaro-gastou-r-25-mil-no-cartao-corporativo-em-uma-unica-ida-a-uma-hamburgueria-no-ceara.ghtml",
+    "verified_at": null,
+    "description": "Em reportagem do G1 Ceará de janeiro de 2023, o estabelecimento é identificado como Caktus Restaurante, Hamburgueria e Pizzaria, situado no bairro Lagoa Seca, em Juazeiro do Norte. Na ocasião, o restaurante relatou por assessoria jurídica ter fornecido café da manhã, almoço, jantar e kits de lanche para uma comitiva em fevereiro de 2022.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "caktus",
+      "restaurante",
+      "hamburgueria",
+      "pizzaria",
+      "lagoa seca",
+      "juazeiro do norte"
+    ],
+    "evidence": [
+      {
+        "field": "description",
+        "url": "https://g1.globo.com/ce/ceara/noticia/2023/01/13/bolsonaro-gastou-r-25-mil-no-cartao-corporativo-em-uma-unica-ida-a-uma-hamburgueria-no-ceara.ghtml",
+        "excerpt": "Caktus Restaurante, Hamburgueria e Pizzaria, no Bairro Lagoa Seca, em Juazeiro do Norte",
+        "published_at": "2023-01-13",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Sem fonte de nível 1 aberta e verificada: apenas reportagem de nível 2 (G1 Ceará, 13/01/2023, mais de 12 meses). Por isso endereço exato, telefone, horários, preço e formato de atendimento permanecem null.",
+      "Em diretórios de nível 3 (não usados como fonte), aparece na Av. Plácido Aderaldo Castelo, 740, Lagoa Seca. Confirmar canal oficial, situação atual de funcionamento, horários, cardápio e valores diretamente com o restaurante."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Churrascaria Mão de Vaca",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Churrascaria tradicional no bairro Santa Tereza em Juazeiro do Norte, dedicada a churrasco e culinária nordestina.",
+    "address": "Rua Rui Barbosa, 25, Santa Tereza",
+    "source": "Site oficial — https://churrascariamaodevaca.com.br/",
+    "verified_at": null,
+    "description": "Apresentada em seu site oficial como uma churrascaria com 35 anos de atuação em Juazeiro do Norte, a casa é voltada ao churrasco e à culinária nordestina, com destaque para o prato que dá nome ao estabelecimento.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835121704",
+    "whatsapp": "+5588988657741",
+    "instagram": null,
+    "website": "https://churrascariamaodevaca.com.br/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "11:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Fecha às terças-feiras (conforme dados publicados no site oficial).",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "churrascaria",
+      "mão de vaca",
+      "culinária nordestina",
+      "churrasco",
+      "santa tereza",
+      "juazeiro do norte"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "Rua Rui Barbosa, 25 - Santa Tereza",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "Há 35 anos oferecendo o melhor churrasco e a autêntica Mão de Vaca",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "(88) 3512-1704",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "(88) 98865-7741",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "website",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "Churrascaria Mão de Vaca | Tradição e Sabor há 35 Anos em Juazeiro do Norte",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "Segunda-feira 11h às 15h; Terça-feira Fechado; Quarta-feira 11h às 15h • 18h às 23h",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://churrascariamaodevaca.com.br/",
+        "excerpt": "Terça-feira Fechado",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Site oficial é uma SPA React (Lovable) sem data de publicação; os dados de endereço, telefone, WhatsApp e horários foram lidos diretamente no bundle público carregado pelo site (/assets/index-CPY0nz9k.js), onde aparecem como valores padrão antes da chamada de API. Abrir no navegador e confirmar por telefone.",
+      "Alguns diretórios externos citam o número 23 da Rua Rui Barbosa em vez de 25: confirmar numeração, formato de atendimento (mesa/self-service/balcão), Instagram oficial, link de cardápio (Anota AI retornou HTML vazio sem renderização JS) e preços atuais em reais."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Flambeé Cariri",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Pizzaria e restaurante na Lagoa Seca, com mais de dez anos de operação, pizzas de massa fina, pratos à la carte e adega.",
+    "address": "Avenida Plácido Aderaldo Castelo, 552 B, Lagoa Seca",
+    "source": "Site oficial — https://flambee.com.br/",
+    "verified_at": null,
+    "description": "Há mais de dez anos na Lagoa Seca, em Juazeiro do Norte, o Flambeé Cariri serve pizzas de massa fina (mais de vinte sabores salgados e opções doces), pratos à la carte como filé à parmegiana, carne de sol e lasanha de mignon, além de carta de vinhos em salão climatizado. A casa também oferece retirada no balcão e entrega em bairros de Juazeiro do Norte, Crato e Barbalha.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": "+5588997970055",
+    "instagram": "https://www.instagram.com/flambeecariri/",
+    "website": "https://flambee.com.br/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Segunda-feira fechado.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": "mesa",
+    "menu_url": "https://flambee.com.br/menu/",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "flambeé cariri",
+      "pizzaria",
+      "restaurante",
+      "à la carte",
+      "adega",
+      "lagoa seca",
+      "juazeiro do norte"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://flambee.com.br/",
+        "excerpt": "Av. Plácido Aderaldo Castelo, 552 B — Lagoa Seca Juazeiro do Norte — CE",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://flambee.com.br/",
+        "excerpt": "São mais de dez anos de forno aceso, servindo pizza de massa fina assada",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://flambee.com.br/contato/",
+        "excerpt": "Pedidos e reservas (88) 99797-0055 Chamar no WhatsApp",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "instagram",
+        "url": "https://flambee.com.br/contato/",
+        "excerpt": "Instagram do Flambeé Cariri (link para instagram.com/flambeecariri)",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "website",
+        "url": "https://flambee.com.br/",
+        "excerpt": "Flambeé Cariri - Pizzaria e restaurante em Juazeiro do Norte",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://flambee.com.br/",
+        "excerpt": "Terça a domingo, das 18h às 23h · Segunda-feira fechado",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://flambee.com.br/",
+        "excerpt": "Segunda-feira fechado",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "service_format",
+        "url": "https://flambee.com.br/",
+        "excerpt": "O salão continua o mesmo: luz baixa, quadros nas paredes, mesa redonda",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "menu_url",
+        "url": "https://flambee.com.br/menu/",
+        "excerpt": "O cardápio Pizza de massa fina assada na hora, pratos à la carte",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Site oficial WordPress ativo (assets de 2026), mas sem data explícita nas páginas: confirmar por telefone/WhatsApp se o horário (terça a domingo, 18h–23h) permanece vigente e consultar preços em reais para preencher price_level/price_note (a página /menu/ não exibe valores).",
+      "As subpáginas /a-casa/ e /localizacao/ retornaram HTTP 403 em acesso automatizado por Python urllib, mas /, /menu/ e /contato/ abriram normalmente via curl.",
+      "Sem foto de licença livre localizada no Wikimedia Commons."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Memorial Padre Cícero",
+    "category": "cultura",
+    "city": "Juazeiro do Norte",
+    "summary": "Museu municipal gratuito no Largo do Socorro dedicado à memória do Padre Cícero, reinaugurado em março de 2026 após reforma.",
+    "address": "Praça do Cinqüentenário, s/n, Largo do Socorro, Socorro",
+    "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+    "verified_at": null,
+    "description": "Criado em 1988 e mantido pela Prefeitura de Juazeiro do Norte, o museu preserva objetos ligados ao Padre Cícero Romão Batista e à história local. Após um período fechado para reforma, foi reinaugurado em 24 de março de 2026 e reaberto ao público em 20 de abril de 2026, com estrutura restaurada, biblioteca, auditório e melhorias de acessibilidade.",
+    "latitude": -7.2012274,
+    "longitude": -39.3206457,
+    "phone": "+5588998211231",
+    "whatsapp": null,
+    "instagram": "https://www.instagram.com/memorialpadrecicero/",
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita (conforme cadastro MuseusBr / Ibram).",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": "Rampa de acesso, corrimão nas escadas e rampas e sanitário adaptado (conforme cadastro MuseusBr / Ibram).",
+    "safety": null,
+    "keywords": [
+      "memorial padre cícero",
+      "museu",
+      "padre cícero",
+      "largo do socorro",
+      "juazeiro do norte",
+      "cultura"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Praça do Cinqüentenário Número s/n Complemento Largo do Socorro Bairro Socorro CEP 63010-220",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://jornaldocariri.com.br/memorial-padre-cicero-e-reinaugurado-e-reabre-ao-publico-em-juazeiro-do-norte/",
+        "excerpt": "O Memorial Padre Cícero foi reinaugurado nesta terça-feira (24)",
+        "published_at": "2026-03-25",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://anoticiadoceara.com.br/memorial-padre-cicero-e-liberado-para-visitacao-do-publico/",
+        "excerpt": "O Memorial Padre Cícero reabre para recepção de romeiros e visitantes nesta segunda-feira, dia 20",
+        "published_at": "2026-04-20",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "latitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Localização -7.2012274 , -39.3206457",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "longitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Localização -7.2012274 , -39.3206457",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://visite.museus.gov.br/instituicoes/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Telefone para visitante (88) 998211231",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "instagram",
+        "url": "https://visite.museus.gov.br/instituicoes/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Instagram https://www.instagram.com/memorialpadrecicero/",
+        "published_at": null,
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_level",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "accessibility",
+        "url": "https://cadastro.museus.gov.br/museus/museu-da-fundacao-memorial-padre-cicero/",
+        "excerpt": "Corrimão nas escadas e rampas | Rampa de acesso | Sanitário adaptado",
+        "published_at": "2024-04-22",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "REFORMA CONFIRMADA: segundo Jornal do Cariri (25/03/2026) e A Notícia do Ceará (20/04/2026), o Memorial foi reinaugurado em 24/03/2026 e reaberto ao público em 20/04/2026. O cadastro MuseusBr (22/04/2024) ainda aparece desatualizado como 'Fechado'.",
+      "DIVERGÊNCIA GRAVE DE HORÁRIOS (por isso opening_hours = null): (1) MuseusBr (2024): ter–sex 7h30–17h30, sáb–dom 7h–17h; (2) Visite Museus (sem data): ter–sex 8h–16h, sáb–dom 8h–16h; (3) Jornal do Cariri (25/03/2026): diariamente 8h–12h e 13h–16h; (4) A Notícia do Ceará (20/04/2026): seg–dom 8h–18h (biblioteca/adm seg–sex 8h–17h); (5) News Cariri (23/12/2026): seg–sex 8h–12h e 13h–17h (e horário especial nas festas de fim de ano). Confirmar o horário definitivo diretamente no memorial.",
+      "A Notícia do Ceará (20/04/2026) também lista regras (sem alimentos, bebidas, animais exceto cães-guia, fumar, flash ou tocar nas peças); não preenchidas em rules por falta de confirmação de nível 1 pós-reforma.",
+      "Confirmar se o telefone (88) 99821-1231 e a gratuidade seguem vigentes após a reinauguração.",
+      "O link antigo do site institucional listado no MuseusBr (http://www.juazeiro.ce.gov.br/secretarias/menorialpadrecicero/) contém erro de digitação ('menorial') e não foi incluído em website."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Ponto do Peixe",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Restaurante especializado em peixes em Juazeiro do Norte (sem fonte de nível 1 ou nível 2 localizada para confirmar dados).",
+    "address": null,
+    "source": null,
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "ponto do peixe",
+      "peixe",
+      "restaurante",
+      "juazeiro do norte",
+      "comida"
+    ],
+    "evidence": [],
+    "photo_candidates": [],
+    "review_notes": [
+      "Nenhuma fonte de nível 1 (site/perfil oficial aberto, prefeitura) ou nível 2 foi localizada. Todos os campos factuais permanecem null.",
+      "Em diretórios de nível 3 (não usados como fonte de dados), consta na Rua Francisca Paula Bezerra, bairro Pirajá, e há menções a estabelecimentos homônimos na região (inclusive em Barbalha). Localizar o perfil oficial do estabelecimento e confirmar endereço, funcionamento, horários e preços por telefone."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Restaurante Central da Picanha",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Churrascaria na Lagoa Seca, em Juazeiro do Norte, especializada em carnes assadas na brasa e acompanhamentos.",
+    "address": "Avenida Plácido Aderaldo Castelo, 180, Lagoa Seca",
+    "source": "CAACE / OAB-CE (convênio institucional) — https://caace.org.br/central-da-picanha/",
+    "verified_at": null,
+    "description": "Em página de convênio da Caixa de Assistência dos Advogados do Ceará (CAACE) publicada em julho de 2021, o restaurante é descrito como casa de carnes assadas na brasa e acompanhamentos tradicionais, em ambiente rústico e arejado com playground.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835718912",
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "central da picanha",
+      "churrascaria",
+      "picanha",
+      "lagoa seca",
+      "juazeiro do norte",
+      "comida"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://caace.org.br/central-da-picanha/",
+        "excerpt": "Av. Plácido Aderaldo Castelo, 180 – Lagoa Seca – Juazeiro do Norte/CE, 63040-540",
+        "published_at": "2021-07-05",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "description",
+        "url": "https://caace.org.br/central-da-picanha/",
+        "excerpt": "Carnes assadas na brasa, além de acompanhamentos tradicionais, em ambiente rústico",
+        "published_at": "2021-07-05",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "phone",
+        "url": "https://caace.org.br/central-da-picanha/",
+        "excerpt": "Contato: (88) 3571-8912 / (88) 9 96570531",
+        "published_at": "2021-07-05",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "A fonte encontrada (convênio CAACE/OAB-CE) tem mais de 12 meses (05/07/2021) e não é o canal próprio do restaurante: confirmar diretamente com o estabelecimento se segue aberto no endereço, se o telefone +558835718912 e o celular (88) 99657-0531 seguem ativos, horários, formato de atendimento, cardápio e faixa de preço."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Restaurante Coisas do Sertão",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Restaurante de comida regional nordestina em Juazeiro do Norte (sem fonte de nível 1 ou nível 2 aberta para confirmar dados).",
+    "address": null,
+    "source": null,
+    "verified_at": null,
+    "description": null,
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "coisas do sertão",
+      "comida regional",
+      "nordestina",
+      "juazeiro do norte",
+      "comida"
+    ],
+    "evidence": [],
+    "photo_candidates": [],
+    "review_notes": [
+      "Nenhuma fonte de nível 1 (site oficial ou perfil aberto sem login) ou nível 2 foi localizada e lida. Todos os campos factuais permanecem null.",
+      "Em diretórios de nível 3 (não usados como fonte de dados), aparece na Av. Padre Cícero, 3018 (ou 3020), bairro Triângulo, com Instagram citado como @sertaocoisas e telefone (88) 3571-7676. Conferir perfil oficial manualmente e confirmar por telefone endereço, horários, formato de atendimento e preços."
+    ]
+  },
+  {
+    "status": "rascunho_existente",
+    "name": "Top Grill Steakhouse",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Churrascaria de rodízio em Juazeiro do Norte com carnes, saladas, sushis e sobremesa (sem canal oficial de nível 1 aberto).",
+    "address": null,
+    "source": "No Cariri Tem (nível 2) — https://nocariritem.com.br/9875-2/",
+    "verified_at": null,
+    "description": "Segundo matéria do portal No Cariri Tem de maio de 2022, a churrascaria Top Grill Cariri trabalha com rodízio de carnes (como picanha, alcatra, maminha, contrafilé, cupim e costela) acompanhado de buffet de saladas, sushis e sobremesa.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": null,
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": "rodizio",
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "top grill",
+      "steakhouse",
+      "churrascaria",
+      "rodízio",
+      "sushi",
+      "juazeiro do norte"
+    ],
+    "evidence": [
+      {
+        "field": "description",
+        "url": "https://nocariritem.com.br/9875-2/",
+        "excerpt": "completo rodízio de carnes passa a contar com sobremesa inclusa no buffet",
+        "published_at": "2022-05-15",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "field": "service_format",
+        "url": "https://nocariritem.com.br/9875-2/",
+        "excerpt": "completo rodízio de carnes",
+        "published_at": "2022-05-15",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "photo_candidates": [],
+    "review_notes": [
+      "Apenas fonte de nível 2 de 15/05/2022 (mais de 12 meses), sem confirmação de nível 1: por isso endereço, telefone, horários e preços de 2022 (R$ 39,90–59,90) NÃO foram preenchidos. O Instagram citado na matéria é @topgrillcariri.",
+      "Em diretórios de nível 3 (não usados como fonte), aparece na Av. Leão Sampaio, 1590, Lagoa Seca. Confirmar diretamente se segue aberto, endereço, horários, valores atuais e contato oficial."
+    ]
+  }
+]
