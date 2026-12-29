@@ -1,0 +1,6 @@
+.next
+
+# Documentos e arquivos gerados pelo Spec Kit
+.claude
+.specify
+*.md
