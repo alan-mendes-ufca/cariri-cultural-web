@@ -26,7 +26,7 @@ export default function PageLayout({
     if (redirect && router.isReady) router.replace(loginPath(router.asPath));
   }, [redirect, router]);
   return (
-    <>
+    <div className={styles.shell}>
       <Head>
         <title>
           {title ? title + " | Cariri Cultural" : "Cariri Cultural"}
@@ -36,19 +36,57 @@ export default function PageLayout({
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link href="/" className={styles.logo}>
+            <span className={styles.mark} aria-hidden="true" />
             Cariri Cultural
           </Link>
           {user ? (
             <nav aria-label="Navegação principal" className={styles.nav}>
-              <Link href="/">Lugares</Link>
-              <span aria-disabled="true" title="Agenda em preparação">
+              <Link
+                href="/"
+                className={styles.navItem}
+                aria-current={
+                  router.pathname === "/" ||
+                  router.pathname.startsWith("/lugares/")
+                    ? "page"
+                    : undefined
+                }
+              >
+                Lugares
+              </Link>
+              <Link
+                href="/agenda"
+                className={styles.navItem}
+                aria-current={
+                  router.pathname.startsWith("/agenda") ? "page" : undefined
+                }
+              >
                 Agenda
-              </span>
-              <Link href="/conta">Conta</Link>
-              {curator && <Link href="/curadoria/convites">Curadoria</Link>}
+              </Link>
+              <Link
+                href="/conta"
+                className={styles.navItem}
+                aria-current={router.pathname === "/conta" ? "page" : undefined}
+              >
+                Conta
+              </Link>
+              {curator && (
+                <Link
+                  href="/curadoria"
+                  className={styles.navItem}
+                  aria-current={
+                    router.pathname.startsWith("/curadoria")
+                      ? "page"
+                      : undefined
+                  }
+                >
+                  Curadoria
+                </Link>
+              )}
             </nav>
           ) : (
-            <Link href="/entrar">Entrar</Link>
+            <Link href="/entrar" className={styles.signIn}>
+              Entrar <span aria-hidden="true">↗</span>
+            </Link>
           )}
         </div>
       </header>
@@ -70,9 +108,11 @@ export default function PageLayout({
           children
         )}
       </main>
+      <div className={styles.bunting} aria-hidden="true" />
       <footer className={styles.footer}>
+        <span>Cariri Cultural</span>
         <Link href="/privacidade">Privacidade</Link>
       </footer>
-    </>
+    </div>
   );
 }

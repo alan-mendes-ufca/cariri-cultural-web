@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useRouter } from "next/router";
 import { useSWRConfig } from "swr";
-import PageLayout from "components/PageLayout";
+import AccessLayout from "components/AccessLayout";
 import useApi, { api } from "components/useApi";
 import ApiState, { ApiError } from "components/ApiState";
 import Button from "components/ui/Button";
@@ -46,8 +46,7 @@ export default function Convite() {
   }
   const invalid = request.error?.status === 404 || error?.status === 404;
   return (
-    <PageLayout title="Aceitar convite">
-      <h1>Aceitar convite</h1>
+    <AccessLayout title="Aceitar convite">
       {invalid ? (
         <Notice variant="error">
           Este convite não vale mais. Peça um novo a quem te convidou.
@@ -56,7 +55,7 @@ export default function Convite() {
         <Skeleton />
       ) : (
         <ApiState request={request}>
-          <form className="panel" onSubmit={submit}>
+          <form onSubmit={submit}>
             <TextField
               label="Nome de usuário"
               autoComplete="username"
@@ -87,6 +86,6 @@ export default function Convite() {
           </form>
         </ApiState>
       )}
-    </PageLayout>
+    </AccessLayout>
   );
 }

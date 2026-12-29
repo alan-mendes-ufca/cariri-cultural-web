@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useRouter } from "next/router";
 import { useSWRConfig } from "swr";
-import PageLayout from "components/PageLayout";
+import AccessLayout from "components/AccessLayout";
 import { api, safeNext } from "components/useApi";
 import { ApiError } from "components/ApiState";
 import Button from "components/ui/Button";
@@ -30,9 +30,8 @@ export default function Entrar() {
     }
   }
   return (
-    <PageLayout title="Entrar">
-      <h1>Entrar</h1>
-      <form className="panel" onSubmit={submit}>
+    <AccessLayout title="Entrar">
+      <form onSubmit={submit}>
         <TextField
           label="E-mail"
           type="email"
@@ -49,8 +48,8 @@ export default function Entrar() {
         <Button type="submit" disabled={busy}>
           {busy ? "Entrando…" : "Entrar"}
         </Button>
-        <p>Esqueceu a senha? Fale com quem te convidou.</p>
+        <p className="formNote">Esqueceu a senha? Fale com quem te convidou.</p>
       </form>
-    </PageLayout>
+    </AccessLayout>
   );
 }

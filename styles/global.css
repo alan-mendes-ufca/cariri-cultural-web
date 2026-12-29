@@ -53,12 +53,14 @@ h1 {
   font-size: 26px;
   line-height: 32px;
   font-weight: 500;
+  letter-spacing: -0.045em;
   margin: 0 0 16px;
 }
 h2 {
   font-size: 20px;
   line-height: 28px;
-  font-weight: 500;
+  font-weight: 550;
+  letter-spacing: -0.025em;
   margin: 0 0 12px;
 }
 p {
@@ -76,7 +78,7 @@ img {
 form,
 .stack {
   display: grid;
-  gap: 16px;
+  gap: 22px;
 }
 .row {
   display: flex;
@@ -88,7 +90,7 @@ form,
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 16px;
+  padding: clamp(16px, 3vw, 28px);
   min-width: 0;
 }
 .muted {
@@ -119,4 +121,41 @@ section {
 dd {
   margin-inline-start: 0;
   margin-bottom: 12px;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+.pageHeading {
+  display: grid;
+  gap: 6px;
+  padding-bottom: 4px;
+}
+.pageHeading h1,
+.pageHeading p {
+  margin: 0;
+}
+.pageHeading p {
+  color: var(--text-secondary);
+}
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.sectionHeading h2,
+.sectionHeading p {
+  margin: 0;
+}
+.formNote {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 20px;
+  margin: 0;
 }

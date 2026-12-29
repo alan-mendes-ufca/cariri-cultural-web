@@ -1,0 +1,33 @@
+/* As cores são as da gravura e não mudam com o tema. */
+.banner {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  min-height: 180px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #3d1a10;
+  color: #f7e3c4;
+}
+.copy {
+  padding: clamp(18px, 4vw, 36px);
+  display: grid;
+  align-content: center;
+  gap: 8px;
+}
+.copy h1,
+.copy p {
+  margin: 0;
+}
+.art {
+  position: relative;
+}
+.art img {
+  object-fit: cover;
+  object-position: 50% 24%;
+}
+@media (max-width: 560px) {
+  .banner {
+    grid-template-columns: 3fr 2fr;
+    min-height: 150px;
+  }
+}

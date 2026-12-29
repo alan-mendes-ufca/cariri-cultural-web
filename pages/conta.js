@@ -6,7 +6,9 @@ import { api, loginPath } from "components/useApi";
 import { ApiError } from "components/ApiState";
 import Button from "components/ui/Button";
 import Notice from "components/ui/Notice";
+import ReportButton from "components/ReportButton";
 import PasswordField from "components/PasswordField";
+import styles from "components/AccountViews.module.css";
 function Account({ user }) {
   const router = useRouter();
   const { mutate } = useSWRConfig();
@@ -42,18 +44,29 @@ function Account({ user }) {
   }
   return (
     <div className="stack">
-      <h1>Conta</h1>
-      <section className="panel">
-        <h2>Seus dados</h2>
-        <dl>
-          <dt>Nome de usuário</dt>
-          <dd>{user.username}</dd>
-          <dt>E-mail</dt>
-          <dd>{user.email}</dd>
+      <header className="pageHeading">
+        <h1>Conta</h1>
+      </header>
+      <section className={["panel", styles.profile].join(" ")}>
+        <div className={styles.profileHeader}>
+          <span className={styles.avatar} aria-hidden="true">
+            {user.username.slice(0, 1).toUpperCase()}
+          </span>
+          <h2>Seus dados</h2>
+        </div>
+        <dl className={styles.data}>
+          <div>
+            <dt>Nome de usuário</dt>
+            <dd>{user.username}</dd>
+          </div>
+          <div>
+            <dt>E-mail</dt>
+            <dd>{user.email}</dd>
+          </div>
         </dl>
       </section>
       <form className="panel" onSubmit={act}>
-        <h2>Trocar senha</h2>
+        <h2 className={styles.formTitle}>Trocar senha</h2>
         <PasswordField
           newPassword
           value={password}
@@ -61,11 +74,14 @@ function Account({ user }) {
         />
         {success && <Notice variant="success">Senha alterada.</Notice>}
         {error && <ApiError error={error} />}
-        <Button type="submit" disabled={busy}>
-          Trocar senha
-        </Button>
+        <div className={styles.actions}>
+          <Button type="submit" disabled={busy}>
+            Trocar senha
+          </Button>
+        </div>
       </form>
-      <div>
+      <div className={styles.actions}>
+        <ReportButton kind="feedback">Enviar um comentário</ReportButton>
         <Button
           variant="secondary"
           disabled={busy}

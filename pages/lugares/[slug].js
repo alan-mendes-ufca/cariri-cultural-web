@@ -1,33 +1,42 @@
 import { useRouter } from "next/router";
-import Image from "next/image";
+import Link from "next/link";
 import PageLayout from "components/PageLayout";
 import useApi from "components/useApi";
 import ApiState from "components/ApiState";
 import Button from "components/ui/Button";
 import TextLink from "components/ui/TextLink";
+import Icon from "components/Icon";
+import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
 import OpenStatus from "components/OpenStatus";
 import PriceLevel from "components/PriceLevel";
-import { categories } from "components/placeOptions";
-import styles from "components/PlaceCard.module.css";
-const weekdays = [
-  "Domingo",
-  "Segunda-feira",
-  "Terça-feira",
-  "Quarta-feira",
-  "Quinta-feira",
-  "Sexta-feira",
-  "Sábado",
-];
-const formats = {
-  mesa: "À mesa",
-  self_service: "Self-service",
-  rodizio: "Rodízio",
-  balcao: "Balcão",
-};
-function Missing() {
-  return <span>Não informado</span>;
+import ReportButton from "components/ReportButton";
+import Verification from "components/Verification";
+import EventItem from "components/EventItem";
+import { formatShortDay, lastsDays } from "components/dates";
+import { categories, serviceFormats, weekdays } from "components/placeOptions";
+import detail from "components/PlaceDetails.module.css";
+function AskForData({ place }) {
+  // Um rascunho não pode ser alvo de relato.
+  if (!place.published_at) return null;
+  return (
+    <ReportButton variant="link" kind="wrong_data" placeSlug={place.slug}>
+      Você sabe? Conte pra gente
+    </ReportButton>
+  );
 }
-function Details({ place }) {
+function Missing({ place }) {
+  return (
+    <div>
+      Não informado <AskForData place={place} />
+    </div>
+  );
+}
+// Sem o 55, o WhatsApp leria o DDD como código de país.
+function getWhatsappUrl(phone) {
+  const digits = phone.replace(/\D/g, "");
+  return "https://wa.me/" + (digits.length <= 11 ? "55" : "") + digits;
+}
+function Details({ place, canEdit }) {
   const destination =
     place.latitude != null && place.longitude != null
       ? place.latitude + "," + place.longitude
@@ -37,10 +46,7 @@ function Details({ place }) {
     encodeURIComponent(destination);
   const contact = [
     ["Telefone", place.phone && "tel:" + place.phone],
-    [
-      "WhatsApp",
-      place.whatsapp && "https://wa.me/" + place.whatsapp.replace(/\D/g, ""),
-    ],
+    ["WhatsApp", place.whatsapp && getWhatsappUrl(place.whatsapp)],
     [
       "Instagram",
       place.instagram &&
@@ -50,78 +56,111 @@ function Details({ place }) {
     ],
     ["Site", place.website],
   ].filter(([, url]) => url);
+  const [cover, ...photos] = place.photos || [];
   return (
     <article className="stack">
-      <header>
+      <header className={detail.heading}>
+        <Link href="/" className={detail.back}>
+          ← Lugares
+        </Link>
         <h1>{place.name}</h1>
-        <p className="muted">
-          {categories[place.category]} · {place.city}
+        <p className={detail.kind}>
+          <span>
+            <Icon name={place.category} />
+            {categories[place.category]}
+          </span>
+          <span>
+            <Icon name="pin" />
+            {place.city}
+          </span>
+          {canEdit && (
+            <TextLink href={"/curadoria/lugares/" + place.slug}>
+              Editar
+            </TextLink>
+          )}
         </p>
+        {cover && <CoverPhoto photo={cover} />}
       </header>
-      <section className="panel stack">
-        <h2>Agora</h2>
-        <OpenStatus status={place.open_status} closedNote={place.closed_note} />
-        <h2>Preço</h2>
-        <PriceLevel level={place.price_level} />
-        {place.price_note && <p>{place.price_note}</p>}
-        <Button href={map}>Como chegar</Button>
-        {place.address && <small>{place.address}</small>}
-      </section>
-      {place.photos?.map((photo) => (
-        <figure key={photo.path} className={styles.figure}>
-          <Image
-            src={photo.path}
-            alt={photo.alt || ""}
-            width={900}
-            height={600}
+      <section className={detail.facts} aria-label="Informações para a visita">
+        <div className={detail.fact}>
+          <h2>
+            <Icon name="clock" />
+            Agora
+          </h2>
+          <OpenStatus
+            status={place.open_status}
+            closedNote={place.closed_note}
           />
-          <figcaption>
-            <small>
-              {photo.credit} · {photo.license}
-              {photo.source_url && (
-                <>
-                  {" "}
-                  · <TextLink href={photo.source_url}>Fonte</TextLink>
-                </>
-              )}
-            </small>
-          </figcaption>
-        </figure>
-      ))}
+          {place.missing_fields.includes("opening_hours") && (
+            <AskForData place={place} />
+          )}
+        </div>
+        <div className={detail.fact}>
+          <h2>
+            <Icon name="price" />
+            Preço por pessoa
+          </h2>
+          <PriceLevel level={place.price_level} />
+          {place.price_note && <p>{place.price_note}</p>}
+          {place.missing_fields.includes("price") && (
+            <AskForData place={place} />
+          )}
+        </div>
+        <div className={detail.directions}>
+          {place.address && <small>{place.address}</small>}
+          <Button href={map}>
+            Como chegar <span aria-hidden="true">↗</span>
+          </Button>
+        </div>
+      </section>
+      {photos.length > 0 && <PlacePhotos photos={photos} />}
       {(place.summary || place.description) && (
-        <section>
+        <section className={detail.section}>
           <h2>Sobre</h2>
-          <p>{place.summary}</p>
+          <p className={detail.lead}>{place.summary}</p>
           {place.description && <p>{place.description}</p>}
         </section>
       )}
       <section className="panel">
         <h2>Antes de ir</h2>
-        {place.rules && (
-          <p>
-            <strong>Regras</strong> · {place.rules}
-          </p>
-        )}
-        <p>
-          <strong>Acessibilidade</strong> · {place.accessibility || <Missing />}
-        </p>
-        {place.safety && (
-          <p>
-            <strong>Segurança</strong> · {place.safety}
-          </p>
-        )}
-        {place.service_format && (
-          <p>
-            <strong>Atendimento</strong> · {formats[place.service_format]}
-          </p>
-        )}
-        {place.menu_url && <TextLink href={place.menu_url}>Cardápio</TextLink>}
+        <dl className={detail.dataRows}>
+          {place.rules && (
+            <div>
+              <dt>Regras</dt>
+              <dd>{place.rules}</dd>
+            </div>
+          )}
+          <div>
+            <dt>Acessibilidade</dt>
+            <dd>{place.accessibility || <Missing place={place} />}</dd>
+          </div>
+          {place.safety && (
+            <div>
+              <dt>Segurança</dt>
+              <dd>{place.safety}</dd>
+            </div>
+          )}
+          {place.service_format && (
+            <div>
+              <dt>Atendimento</dt>
+              <dd>{serviceFormats[place.service_format]}</dd>
+            </div>
+          )}
+          {place.menu_url && (
+            <div>
+              <dt>Cardápio</dt>
+              <dd>
+                <TextLink href={place.menu_url}>Ver cardápio</TextLink>
+              </dd>
+            </div>
+          )}
+        </dl>
       </section>
       {(place.opening_hours?.length > 0 || place.opening_note) && (
-        <section>
+        <section className="panel">
           <h2>Horários da semana</h2>
           {place.opening_hours?.length > 0 && (
-            <dl>
+            <dl className={[detail.dataRows, detail.hours].join(" ")}>
               {weekdays.map((day, index) => (
                 <div key={day}>
                   <dt>{day}</dt>
@@ -143,41 +182,45 @@ function Details({ place }) {
           <small>Em feriados, confirme antes.</small>
         </section>
       )}
-      <section>
+      <section className={detail.section}>
         <h2>Contato</h2>
         {contact.length ? (
-          <ul>
+          <ul className={detail.contacts}>
             {contact.map(([label, url]) => (
               <li key={label}>
                 <TextLink href={url}>{label}</TextLink>
+                <span aria-hidden="true">↗</span>
               </li>
             ))}
           </ul>
         ) : (
-          <Missing />
+          <Missing place={place} />
         )}
       </section>
-      <section>
-        <h2>Verificação</h2>
-        {place.verified_at && (
-          <p>
-            Verificado em{" "}
-            {new Date(place.verified_at).toLocaleDateString("pt-BR", {
-              timeZone: "UTC",
-            })}{" "}
-            · {place.source}
-          </p>
-        )}
-        {place.is_outdated && (
-          <p>
-            <strong>Pode ter mudado</strong>
-          </p>
-        )}
-      </section>
+      {place.upcoming_events.length > 0 && (
+        <section className={detail.section}>
+          <h2>Próximos eventos aqui</h2>
+          {place.upcoming_events.map((event) => (
+            <EventItem
+              key={event.slug}
+              event={event}
+              showDate={!lastsDays(event) && formatShortDay(event.starts_at)}
+            />
+          ))}
+        </section>
+      )}
+      <Verification item={place} />
+      {place.published_at && (
+        <div>
+          <ReportButton kind="wrong_data" placeSlug={place.slug}>
+            Algo errado aqui?
+          </ReportButton>
+        </div>
+      )}
     </article>
   );
 }
-function Place() {
+function Place({ user }) {
   const router = useRouter();
   const request = useApi(
     typeof router.query.slug === "string"
@@ -186,14 +229,19 @@ function Place() {
   );
   return (
     <ApiState request={request}>
-      {request.data && <Details place={request.data} />}
+      {request.data && (
+        <Details
+          place={request.data}
+          canEdit={user.features.includes("update:place")}
+        />
+      )}
     </ApiState>
   );
 }
 export default function Lugar() {
   return (
     <PageLayout title="Lugar" access="account">
-      <Place />
+      {(user) => <Place user={user} />}
     </PageLayout>
   );
 }

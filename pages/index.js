@@ -1,6 +1,9 @@
 import { useEffect } from "react";
 import { useRouter } from "next/router";
 import PageLayout, { useCurrentUser } from "components/PageLayout";
+import { Presentation } from "components/AccessLayout";
+import ReportButton from "components/ReportButton";
+import Banner from "components/Banner";
 import useApi, { loginPath } from "components/useApi";
 import ApiState, { ApiError } from "components/ApiState";
 import Button from "components/ui/Button";
@@ -40,64 +43,78 @@ function Places() {
   const all = { value: "", label: "Todos" };
   return (
     <div className="stack">
-      <h1>Lugares</h1>
-      <form
-        onSubmit={(event) => {
-          event.preventDefault();
-          change("q", new FormData(event.currentTarget).get("q"));
-        }}
+      <Banner title="Lugares">
+        Cultura, fé, natureza e comida para descobrir no Cariri.
+      </Banner>
+      <section
+        className={styles.discovery}
+        aria-label="Buscar e filtrar lugares"
       >
-        <TextField
-          label="Busque por nome, cidade ou assunto"
-          key={filters.q || ""}
-          name="q"
-          defaultValue={filters.q || ""}
-          maxLength={60}
-        />
-        <div>
-          <Button type="submit">Buscar</Button>
-        </div>
-      </form>
-      <div className={styles.filters}>
-        <Select
-          label="Cidade"
-          value={filters.city || ""}
-          onChange={(e) => change("city", e.target.value)}
-          options={[
-            all,
-            ...cities.map((city) => ({ value: city, label: city })),
-          ]}
-        />
-        <Select
-          label="Tipo"
-          value={filters.category || ""}
-          onChange={(e) => change("category", e.target.value)}
-          options={[
-            all,
-            ...Object.entries(categories).map(([value, label]) => ({
-              value,
-              label,
-            })),
-          ]}
-        />
-        <Select
-          label="Preço"
-          value={filters.max_price || ""}
-          onChange={(e) => change("max_price", e.target.value)}
-          options={[
-            all,
-            ...prices.map((label, index) => ({ value: String(index), label })),
-          ]}
-        />
-        <FilterToggle
-          active={filters.open_now === "true"}
-          onClick={() => change("open_now", filters.open_now ? "" : "true")}
+        <form
+          className={styles.searchForm}
+          onSubmit={(event) => {
+            event.preventDefault();
+            change("q", new FormData(event.currentTarget).get("q"));
+          }}
         >
-          Aberto agora
-        </FilterToggle>
-      </div>
+          <TextField
+            label="Busque por nome, cidade ou assunto"
+            variant="search"
+            placeholder="Ex.: museu, Crato, trilha"
+            key={filters.q || ""}
+            name="q"
+            defaultValue={filters.q || ""}
+            maxLength={60}
+          />
+          <Button type="submit">Buscar</Button>
+        </form>
+        <div className={styles.filters}>
+          <Select
+            filter
+            label="Cidade"
+            value={filters.city || ""}
+            onChange={(e) => change("city", e.target.value)}
+            options={[
+              all,
+              ...cities.map((city) => ({ value: city, label: city })),
+            ]}
+          />
+          <Select
+            filter
+            label="Tipo"
+            value={filters.category || ""}
+            onChange={(e) => change("category", e.target.value)}
+            options={[
+              all,
+              ...Object.entries(categories).map(([value, label]) => ({
+                value,
+                label,
+              })),
+            ]}
+          />
+          <Select
+            filter
+            label="Preço"
+            value={filters.max_price || ""}
+            onChange={(e) => change("max_price", e.target.value)}
+            options={[
+              all,
+              ...prices.map((label, index) => ({
+                value: String(index),
+                label,
+              })),
+            ]}
+          />
+          <FilterToggle
+            active={filters.open_now === "true"}
+            onClick={() => change("open_now", filters.open_now ? "" : "true")}
+          >
+            Aberto agora
+          </FilterToggle>
+        </div>
+      </section>
       <ApiState request={request}>
-        <div className="row">
+        <div className={styles.resultsHeader}>
           <p role="status">
             {request.data?.length ?? 0}{" "}
             {request.data?.length === 1 ? "lugar" : "lugares"}
@@ -125,6 +142,16 @@ function Places() {
                 Tentar de novo
               </Button>
             )}
+            {filters.q && (
+              <ReportButton
+                key={filters.q}
+                variant="link"
+                kind="missing_place"
+                initialMessage={filters.q}
+              >
+                Sugerir este lugar
+              </ReportButton>
+            )}
           </EmptyState>
         ) : (
           <div className={styles.grid}>
@@ -146,7 +173,7 @@ export default function Home() {
       router.replace(loginPath(router.asPath));
   }, [session.expired, router]);
   return (
-    <PageLayout wide={Boolean(session.data)}>
+    <PageLayout wide>
       {session.loading || session.expired ? (
         <Skeleton />
       ) : session.data && !session.error ? (
@@ -154,17 +181,7 @@ export default function Home() {
       ) : session.error && !anonymous ? (
         <ApiError error={session.error} retry={session.mutate} />
       ) : (
-        <div className="stack">
-          <h1>Descubra o Cariri Cultural</h1>
-          <p>
-            Encontre lugares e eventos no Cariri com informação verificada para
-            decidir aonde ir.
-          </p>
-          <p>O beta é só para pessoas convidadas.</p>
-          <div>
-            <Button href="/entrar">Entrar</Button>
-          </div>
-        </div>
+        <Presentation />
       )}
     </PageLayout>
   );

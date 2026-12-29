@@ -9,7 +9,9 @@ export default function FilterToggle({ children, active, onClick }) {
         .filter(Boolean)
         .join(" ")}
     >
-      {active ? "✓ " : ""}
+      <span className={styles.toggleMark} aria-hidden="true">
+        {active ? "✓" : ""}
+      </span>
       {children}
     </button>
   );

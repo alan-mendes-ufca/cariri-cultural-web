@@ -1,0 +1,131 @@
+.profile {
+  display: grid;
+  gap: 18px;
+}
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+.profileHeader h2 {
+  margin: 0;
+}
+.avatar {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--border, #eae2dd);
+  background: var(--bg, #faf8f6);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  font-weight: 550;
+  flex: none;
+}
+.data {
+  display: grid;
+  gap: 0;
+  margin: 0;
+}
+.data > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.65fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  border-top: 1px solid var(--border, #eae2dd);
+  padding: 14px 0;
+}
+.data dt {
+  color: var(--text-secondary, #695955);
+  font-size: 14px;
+}
+.data dd {
+  margin: 0;
+  font-weight: 500;
+}
+.formTitle {
+  margin: 0;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.invitation {
+  display: grid;
+  gap: 14px;
+}
+.invitation h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.invitation small {
+  display: block;
+}
+.status {
+  border: 1px solid var(--border, #eae2dd);
+  border-radius: 999px;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 550;
+  max-width: 100%;
+}
+.status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.available {
+  color: var(--success, #15803d);
+}
+.expired {
+  color: var(--warning, #92400e);
+}
+.invitationLink {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border, #eae2dd);
+}
+.invitationLink > button {
+  min-height: 44px;
+}
+.policy {
+  display: grid;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #eae2dd);
+  border-radius: 16px;
+  padding: clamp(18px, 4vw, 32px);
+}
+.policy section + section {
+  border-top: 1px solid var(--border, #eae2dd);
+  padding-top: 24px;
+  margin-top: 24px;
+}
+.policy section p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 450px) {
+  .data > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .invitationLink {
+    grid-template-columns: 1fr;
+  }
+  .invitationLink > button {
+    justify-self: start;
+  }
+}

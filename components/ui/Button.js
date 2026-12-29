@@ -8,7 +8,7 @@ export default function Button({
   onClick,
   disabled,
 }) {
-  const style = [styles.button, variant === "secondary" && styles.secondary]
+  const style = [styles.button, variant !== "primary" && styles[variant]]
     .filter(Boolean)
     .join(" ");
   return href ? (

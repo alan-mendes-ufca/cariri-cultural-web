@@ -7,6 +7,7 @@ export default function TextArea({
   onChange,
   maxLength,
   required,
+  hint,
 }) {
   const id = useId();
   return (
@@ -19,8 +20,10 @@ export default function TextArea({
         onChange={onChange}
         maxLength={maxLength}
         required={required}
+        aria-describedby={hint ? id + "-hint" : undefined}
         className={styles.input}
       />
+      {hint && <small id={id + "-hint"}>{hint}</small>}
     </div>
   );
 }
