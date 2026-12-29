@@ -102,6 +102,67 @@ function filterOutput(user, feature, resource) {
     });
   }
 
+  // Uma lista traz o resumo de cada lugar; um lugar sozinho vem completo.
+  if (feature === "read:place" && Array.isArray(resource)) {
+    return resource.map((place) => {
+      const output = {
+        slug: place.slug,
+        name: place.name,
+        category: place.category,
+        city: place.city,
+        summary: place.summary,
+        price_level: place.price_level,
+        open_status: place.open_status,
+        photo: place.photos[0] || null,
+      };
+
+      if (can(user, "read:place:unpublished")) {
+        output.published_at = place.published_at;
+        output.verified_at = place.verified_at;
+        output.missing_fields = place.missing_fields;
+        output.missing_required_fields = place.missing_required_fields;
+      }
+
+      return output;
+    });
+  }
+
+  if (feature === "read:place") {
+    return {
+      slug: resource.slug,
+      name: resource.name,
+      category: resource.category,
+      city: resource.city,
+      summary: resource.summary,
+      address: resource.address,
+      source: resource.source,
+      verified_at: resource.verified_at,
+      description: resource.description,
+      latitude: resource.latitude,
+      longitude: resource.longitude,
+      phone: resource.phone,
+      whatsapp: resource.whatsapp,
+      instagram: resource.instagram,
+      website: resource.website,
+      opening_hours: resource.opening_hours,
+      opening_note: resource.opening_note,
+      closed_note: resource.closed_note,
+      price_level: resource.price_level,
+      price_note: resource.price_note,
+      service_format: resource.service_format,
+      menu_url: resource.menu_url,
+      rules: resource.rules,
+      accessibility: resource.accessibility,
+      safety: resource.safety,
+      keywords: resource.keywords,
+      photos: resource.photos,
+      published_at: resource.published_at,
+      open_status: resource.open_status,
+      missing_fields: resource.missing_fields,
+      is_outdated: resource.is_outdated,
+    };
+  }
+
   if (feature === "read:migration") {
     return resource.map((migration) => {
       return {

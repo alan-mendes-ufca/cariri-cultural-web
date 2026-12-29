@@ -1,5 +1,14 @@
-import { Client } from "pg";
+import pg from "pg";
 import { ServiceError } from "./errors.js";
+
+const { Client, types } = pg;
+
+// `date` não tem hora. Sem isto, o `pg` criaria uma data à meia-noite do fuso
+// do servidor, que pode virar o dia anterior ao sair em UTC.
+types.setTypeParser(types.builtins.DATE, (value) => value);
+
+// `numeric` chega como texto. Aqui só guarda coordenadas, que cabem em um número.
+types.setTypeParser(types.builtins.NUMERIC, Number);
 
 async function query(queryObject) {
   let client;

@@ -5,6 +5,7 @@ import database from "infra/database.js";
 import features from "models/features.js";
 import invitation from "models/invitation.js";
 import migrator from "models/migrator.js";
+import place from "models/place.js";
 import user from "models/user.js";
 import session from "models/session.js";
 import webserver from "infra/webserver.js";
@@ -61,6 +62,21 @@ async function createCurator(userObject) {
   return await addFeaturesToUser(createdUser, curatorFeatures);
 }
 
+// Sem valores, cria um lugar publicado só com o mínimo.
+async function createPlace(placeObject) {
+  return await place.create({
+    name: `Lugar ${faker.string.alphanumeric(10)}`,
+    category: "cultura",
+    city: "Crato",
+    summary: "O que é e por que ir",
+    address: "Rua de teste, 1, Centro",
+    source: "Visita",
+    verified_at: "2026-12-01",
+    published_at: new Date(),
+    ...placeObject,
+  });
+}
+
 async function createSession(userObject) {
   return await session.create(userObject.id);
 }
@@ -77,6 +93,7 @@ const orchestrator = {
   createInvitation,
   createUser,
   createCurator,
+  createPlace,
   createSession,
   addFeaturesToUser,
 };

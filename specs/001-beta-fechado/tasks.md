@@ -22,10 +22,10 @@ description: "Tarefas de implementação do beta fechado"
 
 **Purpose**: projeto rodando, com lint, testes e CI
 
-- [ ] T001 Copiar da referência `.editorconfig`, `.gitignore`, `.nvmrc`, `.prettierignore`, `.husky/`, `commitlint.config.js`, `eslint.config.mjs`, `jest.config.js` e `jsconfig.json` para a raiz
-- [ ] T002 Criar `package.json` a partir do da referência: trocar nome e descrição, remover `nodemailer`, acrescentar `joi` 18 e os scripts `invitation:create`, `curator:add`, `seed:dev` e `places:import` (`node --env-file=.env.development infra/scripts/<arquivo>.js`)
-- [ ] T003 [P] Criar `infra/compose.yaml` só com o Postgres 16 e `.env.development` sem as variáveis de e-mail
-- [ ] T004 [P] Criar `THIRD_PARTY_LICENSES.md` com o aviso MIT do clone-tabnews
+- [X] T001 Copiar da referência `.editorconfig`, `.gitignore`, `.nvmrc`, `.prettierignore`, `.husky/`, `commitlint.config.js`, `eslint.config.mjs`, `jest.config.js` e `jsconfig.json` para a raiz
+- [X] T002 Criar `package.json` a partir do da referência: trocar nome e descrição, remover `nodemailer`, acrescentar `joi` 18 e os scripts `invitation:create`, `curator:add`, `seed:dev` e `places:import` (`node --env-file=.env.development infra/scripts/<arquivo>.js`)
+- [X] T003 [P] Criar `infra/compose.yaml` só com o Postgres 16 e `.env.development` sem as variáveis de e-mail
+- [X] T004 [P] Criar `THIRD_PARTY_LICENSES.md` com o aviso MIT do clone-tabnews
 - [ ] T005 [P] Copiar `.github/workflows/linting.yaml` e `.github/workflows/tests.yaml`; se o repositório ficar no GitLab, escrever o equivalente em `.gitlab-ci.yml`
 
 ---
@@ -38,15 +38,15 @@ description: "Tarefas de implementação do beta fechado"
 
 ### Servidor
 
-- [ ] T006 Copiar da referência `infra/controller.js`, `infra/database.js`, `infra/errors.js`, `infra/webserver.js` e `infra/scripts/wait-for-postgres.js`, trocando o endereço de produção em `infra/webserver.js`
-- [ ] T007 Copiar `models/migrator.js`, `pages/api/v1/status/index.js`, `pages/api/v1/migrations/index.js` e os testes dessas rotas em `tests/integration/api/v1/`
-- [ ] T008 Copiar `tests/orchestrator.js` sem as funções de e-mail e de ativação
-- [ ] T009 Criar as migrations de `users` e `sessions` em `infra/migrations/`, com as restrições de `data-model.md` para `users.username`, `users.email`, `users.password`, `users.features`, `sessions.token` e `sessions.user_id`, incluindo índice único em `lower(username)` e `lower(email)`
-- [ ] T010 [P] Criar `models/features.js` só com as três listas de permissões de `contracts/api.md`, sem nenhum `import`, para que os scripts também possam usá-lo
-- [ ] T011 [P] Copiar `models/password.js`, `models/session.js`, `models/authentication.js` e `models/user.js`
-- [ ] T012 Adaptar `models/authorization.js` com as features do projeto e `filterOutput` para `read:user`, `read:user:self` e `read:session`, sem expor `email` a outras pessoas; testar em `tests/unit/models/authorization.test.js`
-- [ ] T013 Criar `models/validateRequest.js` com Joi, com as regras de `data-model.md` para `users.username`, `users.email` e senha (8 a 72 caracteres)
-- [ ] T014 Copiar `pages/api/v1/sessions/index.js` e `pages/api/v1/user/index.js` com os testes em `tests/integration/api/v1/sessions/` e `tests/integration/api/v1/user/`
+- [X] T006 Copiar da referência `infra/controller.js`, `infra/database.js`, `infra/errors.js`, `infra/webserver.js` e `infra/scripts/wait-for-postgres.js`, trocando o endereço de produção em `infra/webserver.js`
+- [X] T007 Copiar `models/migrator.js`, `pages/api/v1/status/index.js`, `pages/api/v1/migrations/index.js` e os testes dessas rotas em `tests/integration/api/v1/`
+- [X] T008 Copiar `tests/orchestrator.js` sem as funções de e-mail e de ativação
+- [X] T009 Criar as migrations de `users` e `sessions` em `infra/migrations/`, com as restrições de `data-model.md` para `users.username`, `users.email`, `users.password`, `users.features`, `sessions.token` e `sessions.user_id`, incluindo índice único em `lower(username)` e `lower(email)`
+- [X] T010 [P] Criar `models/features.js` só com as três listas de permissões de `contracts/api.md`, sem nenhum `import`, para que os scripts também possam usá-lo
+- [X] T011 [P] Copiar `models/password.js`, `models/session.js`, `models/authentication.js` e `models/user.js`
+- [X] T012 Adaptar `models/authorization.js` com as features do projeto e `filterOutput` para `read:user`, `read:user:self` e `read:session`, sem expor `email` a outras pessoas; testar em `tests/unit/models/authorization.test.js`
+- [X] T013 Criar `models/validateRequest.js` com Joi, com as regras de `data-model.md` para `users.username`, `users.email` e senha (8 a 72 caracteres)
+- [X] T014 Copiar `pages/api/v1/sessions/index.js` e `pages/api/v1/user/index.js` com os testes em `tests/integration/api/v1/sessions/` e `tests/integration/api/v1/user/`
 
 ### Interface
 
@@ -72,18 +72,18 @@ description: "Tarefas de implementação do beta fechado"
 
 ### Tests for User Story 1 ⚠️
 
-- [ ] T021 [P] [US1] Testar criar, listar e consultar convites em `tests/integration/api/v1/invitations/`: testador recebe 403; usado, vencido e inexistente recebem o mesmo 404
-- [ ] T022 [P] [US1] Testar o cadastro em `tests/integration/api/v1/users/post.test.js`: convite válido, convite usado, e-mail repetido sem gastar o convite e dois pedidos simultâneos com o mesmo convite
-- [ ] T023 [P] [US1] Testar `tests/integration/api/v1/users/[username]/`: 403 para anônimo e para quem altera outra conta, resposta sem `email` nem `password`, troca da própria senha
+- [X] T021 [P] [US1] Testar criar, listar e consultar convites em `tests/integration/api/v1/invitations/`: testador recebe 403; usado, vencido e inexistente recebem o mesmo 404
+- [X] T022 [P] [US1] Testar o cadastro em `tests/integration/api/v1/users/post.test.js`: convite válido, convite usado, e-mail repetido sem gastar o convite e dois pedidos simultâneos com o mesmo convite
+- [X] T023 [P] [US1] Testar `tests/integration/api/v1/users/[username]/`: 403 para anônimo e para quem altera outra conta, resposta sem `email` nem `password`, troca da própria senha
 
 ### Implementation for User Story 1
 
-- [ ] T024 [US1] Criar a migration de `invitations` em `infra/migrations/`, conforme `data-model.md`: `invitations.note`, `invitations.created_by`, `invitations.used_by`, `invitations.used_at` e `invitations.expires_at`
-- [ ] T025 [US1] Criar `models/invitation.js` com `create`, `findAll` e `findOneValidById`
-- [ ] T026 [US1] Trocar `create` em `models/user.js` por `createFromInvitation`, com a instrução única de `data-model.md` (Aceitar um convite), e atualizar `createUser` em `tests/orchestrator.js`
-- [ ] T027 [US1] Criar `pages/api/v1/invitations/index.js` e `pages/api/v1/invitations/[id]/index.js`
-- [ ] T028 [US1] Adaptar `pages/api/v1/users/index.js`, que também abre a sessão, e copiar `pages/api/v1/users/[username]/index.js`
-- [ ] T029 [P] [US1] Criar `infra/scripts/create-invitation.js` e `infra/scripts/make-curator.js`, importando só por caminho relativo `infra/database.js`, `infra/webserver.js` e `models/features.js` (os outros models usam caminhos absolutos, que o Node não resolve fora do Next.js)
+- [X] T024 [US1] Criar a migration de `invitations` em `infra/migrations/`, conforme `data-model.md`: `invitations.note`, `invitations.created_by`, `invitations.used_by`, `invitations.used_at` e `invitations.expires_at`
+- [X] T025 [US1] Criar `models/invitation.js` com `create`, `findAll` e `findOneValidById`
+- [X] T026 [US1] Trocar `create` em `models/user.js` por `createFromInvitation`, com a instrução única de `data-model.md` (Aceitar um convite), e atualizar `createUser` em `tests/orchestrator.js`
+- [X] T027 [US1] Criar `pages/api/v1/invitations/index.js` e `pages/api/v1/invitations/[id]/index.js`
+- [X] T028 [US1] Adaptar `pages/api/v1/users/index.js`, que também abre a sessão, e copiar `pages/api/v1/users/[username]/index.js`
+- [X] T029 [P] [US1] Criar `infra/scripts/create-invitation.js` e `infra/scripts/make-curator.js`, importando só por caminho relativo `infra/database.js`, `infra/webserver.js` e `models/features.js` (os outros models usam caminhos absolutos, que o Node não resolve fora do Next.js)
 - [ ] T030 [P] [US1] Criar `pages/entrar.js` e `pages/convite/[id].js`, com "Mostrar senha" e formulário que mantém o que foi digitado
 - [ ] T031 [P] [US1] Criar `pages/conta.js` e `pages/privacidade.js`
 - [ ] T032 [US1] Criar `pages/index.js` com a apresentação para quem não tem sessão
@@ -101,16 +101,16 @@ description: "Tarefas de implementação do beta fechado"
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T034 [P] [US2] Testar "aberto agora" em `tests/unit/models/place.test.js` com todos os casos de `data-model.md` (Aberto agora), além de campos ausentes e informação antiga
-- [ ] T035 [P] [US2] Testar `GET /places` em `tests/integration/api/v1/places/get.test.js`: 403 para anônimo, busca sem acento e fora de ordem, cada filtro, filtros combinados, valor inválido e lista vazia
-- [ ] T036 [P] [US2] Testar `GET /places/[slug]` em `tests/integration/api/v1/places/[slug]/get.test.js`: completo, só com o mínimo, inexistente, e rascunho com 404 para testador
+- [X] T034 [P] [US2] Testar "aberto agora" em `tests/unit/models/place.test.js` com todos os casos de `data-model.md` (Aberto agora), além de campos ausentes e informação antiga
+- [X] T035 [P] [US2] Testar `GET /places` em `tests/integration/api/v1/places/get.test.js`: 403 para anônimo, busca sem acento e fora de ordem, cada filtro, filtros combinados, valor inválido e lista vazia
+- [X] T036 [P] [US2] Testar `GET /places/[slug]` em `tests/integration/api/v1/places/[slug]/get.test.js`: completo, só com o mínimo, inexistente, e rascunho com 404 para testador
 
 ### Implementation for User Story 2
 
-- [ ] T037 [US2] Criar a migration de `places` com `unaccent` em `infra/migrations/`, conforme `data-model.md`: unicidade de `places.slug`; tamanhos de `places.name` e `places.summary`; valores de `places.category`, `places.city`, `places.price_level` e `places.service_format`; `places.latitude` e `places.longitude` juntas; e o mínimo de `places.published_at`
-- [ ] T038 [US2] Criar `models/place.js` com `create`, `findOneBySlug`, `search`, `getOpenStatus`, `getMissingFields` e `isOutdated`
-- [ ] T039 [US2] Acrescentar `read:place` a `filterOutput` em `models/authorization.js` e `createPlace` a `tests/orchestrator.js`
-- [ ] T040 [US2] Criar `pages/api/v1/places/index.js` e `pages/api/v1/places/[slug]/index.js`, só com GET, e as regras dos parâmetros de busca em `models/validateRequest.js`
+- [X] T037 [US2] Criar a migration de `places` com `unaccent` em `infra/migrations/`, conforme `data-model.md`: unicidade de `places.slug`; tamanhos de `places.name` e `places.summary`; valores de `places.category`, `places.city`, `places.price_level` e `places.service_format`; `places.latitude` e `places.longitude` juntas; e o mínimo de `places.published_at`
+- [X] T038 [US2] Criar `models/place.js` com `create`, `findOneBySlug`, `search`, `getOpenStatus`, `getMissingFields` e `isOutdated`
+- [X] T039 [US2] Acrescentar `read:place` a `filterOutput` em `models/authorization.js` e `createPlace` a `tests/orchestrator.js`
+- [X] T040 [US2] Criar `pages/api/v1/places/index.js` e `pages/api/v1/places/[slug]/index.js`, só com GET, e as regras dos parâmetros de busca em `models/validateRequest.js`
 - [ ] T041 [P] [US2] Criar `infra/scripts/seed-dev.js` com cinco lugares fictícios (completo, só o mínimo, nome longo, fechado por tempo indeterminado, aberto após a meia-noite), recusando-se a rodar em produção
 - [ ] T042 [P] [US2] Criar `components/OpenStatus.js`, `components/PriceLevel.js` e `components/PlaceCard.js`, com versão sem foto
 - [ ] T043 [US2] Mostrar em `pages/index.js`, para quem tem sessão, busca, filtros guardados no endereço da página, contagem, "Limpar filtros" e busca vazia

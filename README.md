@@ -2,7 +2,7 @@
 
 Catálogo de lugares e agenda de eventos do Cariri, com informação verificada para a pessoa decidir aonde ir.
 
-**Situação**: especificação pronta; API de contas e convites implementada, ainda sem telas. O objetivo atual é um beta fechado com pessoas próximas.
+**Situação**: especificação pronta; API de contas, convites e consulta de lugares implementada, ainda sem telas. O objetivo atual é um beta fechado com pessoas próximas.
 
 ## Documentação
 

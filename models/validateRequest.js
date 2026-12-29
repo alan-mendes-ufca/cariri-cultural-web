@@ -1,4 +1,5 @@
 import Joi from "joi";
+import place from "models/place.js";
 import { ValidationError } from "infra/errors.js";
 
 const username = Joi.string().alphanum().min(3).max(30).messages({
@@ -42,6 +43,17 @@ const schemas = {
     }),
   }),
 
+  "search:places": Joi.object({
+    q: Joi.string().trim().max(60).allow("").label("busca").messages({
+      "string.max": "A busca pode ter no máximo 60 caracteres.",
+    }),
+    city: Joi.valid(...place.CITIES).label("cidade"),
+    category: Joi.valid(...place.CATEGORIES).label("tipo"),
+    max_price: Joi.number().integer().min(0).max(3).label("preço"),
+    open_now: Joi.boolean().valid(true).label("aberto agora"),
+    unpublished: Joi.boolean().valid(true).label("rascunhos"),
+  }),
+
   "update:user": Joi.object({
     username: username.label("nome de usuário"),
     email: email.label("e-mail"),
@@ -50,6 +62,11 @@ const schemas = {
 };
 
 const defaultMessages = {
+  "any.only": "Este valor não é aceito: {#label}.",
+  "number.base": "Este valor não é aceito: {#label}.",
+  "number.integer": "Este valor não é aceito: {#label}.",
+  "number.min": "Este valor não é aceito: {#label}.",
+  "number.max": "Este valor não é aceito: {#label}.",
   "any.required": "Falta preencher: {#label}.",
   "string.empty": "Falta preencher: {#label}.",
   "string.base": "O valor enviado não é um texto: {#label}.",
