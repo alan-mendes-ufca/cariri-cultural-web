@@ -30,6 +30,12 @@ async function waitForAllServices() {
 }
 
 async function clearDatabase() {
+  // Apaga tudo. Sem esta trava, um teste levaria junto o catálogo e as contas
+  // do banco de desenvolvimento.
+  if (process.env.POSTGRES_DB !== "test_db") {
+    throw new Error("Os testes só podem limpar `test_db`. Rode `npm test`.");
+  }
+
   await database.query("drop schema public cascade; create schema public;");
 }
 
