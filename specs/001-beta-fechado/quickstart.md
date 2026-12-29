@@ -20,6 +20,8 @@ npm run curator:add -- voce@exemplo.com      # depois de criar a conta
 npm run seed:dev                             # lugares e eventos fictícios, só em desenvolvimento
 ```
 
+Os testes apagam o banco inteiro a cada arquivo. Por isso usam um banco só deles, `test_db`, e a porta 3001. Pare o `npm run dev` antes: o Next.js não abre dois servidores na mesma pasta. Para repetir os testes a cada alteração, deixe `npm run test:server` em um terminal e `npm run test:watch` em outro.
+
 **A fundação está pronta quando** `curl localhost:3000/api/v1/status` responde 200 e `npm test` passa.
 
 ## Validar cada história
