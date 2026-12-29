@@ -50,10 +50,10 @@ description: "Tarefas de implementação do beta fechado"
 
 ### Interface
 
-- [ ] T015 Criar `styles/global.css` com as cores e medidas de `contracts/ui.md`, nos temas claro e escuro, e `pages/_app.js` e `pages/_document.js` com a fonte Inter e `lang="pt-BR"`
-- [ ] T016 [P] Criar `components/ui/Button.js`, `TextLink.js`, `TextField.js`, `TextArea.js`, `Select.js` e `FilterToggle.js`, sem aceitar `className` nem `style`
-- [ ] T017 [P] Criar `components/ui/Notice.js`, `EmptyState.js`, `Skeleton.js` e `Dialog.js`, este sobre o elemento `<dialog>`
-- [ ] T018 Criar `components/useApi.js`, que busca com `swr` e distingue carregando, vazio, erro e sessão vencida, e `components/PageLayout.js`, com a navegação com texto e o desvio para `/entrar?next=`
+- [X] T015 Criar `styles/global.css` com as cores e medidas de `contracts/ui.md`, nos temas claro e escuro, e `pages/_app.js` e `pages/_document.js` com a fonte Inter e `lang="pt-BR"`
+- [X] T016 [P] Criar `components/ui/Button.js`, `TextLink.js`, `TextField.js`, `TextArea.js`, `Select.js` e `FilterToggle.js`, sem aceitar `className` nem `style`
+- [X] T017 [P] Criar `components/ui/Notice.js`, `EmptyState.js`, `Skeleton.js` e `Dialog.js`, este sobre o elemento `<dialog>`
+- [X] T018 Criar `components/useApi.js`, que busca com `swr` e distingue carregando, vazio, erro e sessão vencida, e `components/PageLayout.js`, com a navegação com texto e o desvio para `/entrar?next=`
 
 ### Publicação
 
@@ -84,10 +84,10 @@ description: "Tarefas de implementação do beta fechado"
 - [X] T027 [US1] Criar `pages/api/v1/invitations/index.js` e `pages/api/v1/invitations/[id]/index.js`
 - [X] T028 [US1] Adaptar `pages/api/v1/users/index.js`, que também abre a sessão, e copiar `pages/api/v1/users/[username]/index.js`
 - [X] T029 [P] [US1] Criar `infra/scripts/create-invitation.js` e `infra/scripts/make-curator.js`, importando só por caminho relativo `infra/database.js`, `infra/webserver.js` e `models/features.js` (os outros models usam caminhos absolutos, que o Node não resolve fora do Next.js)
-- [ ] T030 [P] [US1] Criar `pages/entrar.js` e `pages/convite/[id].js`, com "Mostrar senha" e formulário que mantém o que foi digitado
-- [ ] T031 [P] [US1] Criar `pages/conta.js` e `pages/privacidade.js`
-- [ ] T032 [US1] Criar `pages/index.js` com a apresentação para quem não tem sessão
-- [ ] T033 [US1] Criar `pages/curadoria/convites.js`: criar, copiar o link e ver quais foram usados
+- [X] T030 [P] [US1] Criar `pages/entrar.js` e `pages/convite/[id].js`, com "Mostrar senha" e formulário que mantém o que foi digitado
+- [X] T031 [P] [US1] Criar `pages/conta.js` e `pages/privacidade.js`
+- [X] T032 [US1] Criar `pages/index.js` com a apresentação para quem não tem sessão
+- [X] T033 [US1] Criar `pages/curadoria/convites.js`: criar, copiar o link e ver quais foram usados
 
 **Checkpoint**: alguém de fora abre um convite no celular, cria a conta e entra, sem ajuda.
 
@@ -112,9 +112,9 @@ description: "Tarefas de implementação do beta fechado"
 - [X] T039 [US2] Acrescentar `read:place` a `filterOutput` em `models/authorization.js` e `createPlace` a `tests/orchestrator.js`
 - [X] T040 [US2] Criar `pages/api/v1/places/index.js` e `pages/api/v1/places/[slug]/index.js`, só com GET, e as regras dos parâmetros de busca em `models/validateRequest.js`
 - [ ] T041 [P] [US2] Criar `infra/scripts/seed-dev.js` com cinco lugares fictícios (completo, só o mínimo, nome longo, fechado por tempo indeterminado, aberto após a meia-noite), recusando-se a rodar em produção
-- [ ] T042 [P] [US2] Criar `components/OpenStatus.js`, `components/PriceLevel.js` e `components/PlaceCard.js`, com versão sem foto
-- [ ] T043 [US2] Mostrar em `pages/index.js`, para quem tem sessão, busca, filtros guardados no endereço da página, contagem, "Limpar filtros" e busca vazia
-- [ ] T044 [US2] Criar `pages/lugares/[slug].js` na ordem de `contracts/ui.md`, com "Como chegar", "Não informado", fonte, data e crédito das fotos
+- [X] T042 [P] [US2] Criar `components/OpenStatus.js`, `components/PriceLevel.js` e `components/PlaceCard.js`, com versão sem foto
+- [X] T043 [US2] Mostrar em `pages/index.js`, para quem tem sessão, busca, filtros guardados no endereço da página, contagem, "Limpar filtros" e busca vazia
+- [X] T044 [US2] Criar `pages/lugares/[slug].js` na ordem de `contracts/ui.md`, com "Como chegar", "Não informado", fonte, data e crédito das fotos
 
 **Checkpoint**: o MVP pode ser mostrado a alguém com dados fictícios.
 
