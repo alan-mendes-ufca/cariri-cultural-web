@@ -2,6 +2,7 @@ import retry from "async-retry";
 import { faker } from "@faker-js/faker";
 
 import database from "infra/database.js";
+import event from "models/event.js";
 import features from "models/features.js";
 import invitation from "models/invitation.js";
 import migrator from "models/migrator.js";
@@ -83,6 +84,21 @@ async function createPlace(placeObject) {
   });
 }
 
+// Sem valores, cria um evento publicado que começa em uma hora.
+async function createEvent(eventObject) {
+  return await event.create({
+    title: `Evento ${faker.string.alphanumeric(10)}`,
+    city: "Crato",
+    summary: "O que é e por que ir",
+    starts_at: new Date(Date.now() + 60 * 60 * 1000),
+    address: "Praça de teste, Centro",
+    source: "Instagram da organização",
+    verified_at: "2026-12-01",
+    published_at: new Date(),
+    ...eventObject,
+  });
+}
+
 async function createSession(userObject) {
   return await session.create(userObject.id);
 }
@@ -100,6 +116,7 @@ const orchestrator = {
   createUser,
   createCurator,
   createPlace,
+  createEvent,
   createSession,
   addFeaturesToUser,
 };

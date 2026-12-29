@@ -121,6 +121,7 @@ function filterOutput(user, feature, resource) {
         output.verified_at = place.verified_at;
         output.missing_fields = place.missing_fields;
         output.missing_required_fields = place.missing_required_fields;
+        output.is_outdated = place.is_outdated;
       }
 
       return output;
@@ -160,6 +161,63 @@ function filterOutput(user, feature, resource) {
       open_status: resource.open_status,
       missing_fields: resource.missing_fields,
       is_outdated: resource.is_outdated,
+      upcoming_events: filterOutput(
+        user,
+        "read:event",
+        resource.upcoming_events || [],
+      ),
+    };
+  }
+
+  // Como nos lugares: a lista traz o resumo; um evento sozinho vem completo.
+  if (feature === "read:event" && Array.isArray(resource)) {
+    return resource.map((event) => {
+      const output = getEventSummary(user, event);
+
+      if (can(user, "read:event:unpublished")) {
+        output.published_at = event.published_at;
+        output.verified_at = event.verified_at;
+        output.missing_required_fields = event.missing_required_fields;
+        output.is_outdated = event.is_outdated;
+      }
+
+      return output;
+    });
+  }
+
+  if (feature === "read:event") {
+    return {
+      ...getEventSummary(user, resource),
+      address: resource.address,
+      description: resource.description,
+      link_url: resource.link_url,
+      photos: resource.photos,
+      source: resource.source,
+      verified_at: resource.verified_at,
+      published_at: resource.published_at,
+      is_over: resource.is_over,
+      is_outdated: resource.is_outdated,
+    };
+  }
+
+  if (feature === "read:report" && Array.isArray(resource)) {
+    return resource.map((report) => filterOutput(user, feature, report));
+  }
+
+  if (feature === "read:report") {
+    return {
+      id: resource.id,
+      kind: resource.kind,
+      message: resource.message,
+      username: resource.username,
+      place: resource.place_slug
+        ? { slug: resource.place_slug, name: resource.place_name }
+        : null,
+      event: resource.event_slug
+        ? { slug: resource.event_slug, title: resource.event_title }
+        : null,
+      created_at: resource.created_at,
+      resolved_at: resource.resolved_at,
     };
   }
 
@@ -191,6 +249,28 @@ function filterOutput(user, feature, resource) {
 
     return output;
   }
+}
+
+function getEventSummary(user, event) {
+  // Um lugar que voltou a ser rascunho só existe para a curadoria.
+  const canReadPlace =
+    event.place_published_at || can(user, "read:place:unpublished");
+
+  return {
+    slug: event.slug,
+    title: event.title,
+    summary: event.summary,
+    city: event.city,
+    starts_at: event.starts_at,
+    ends_at: event.ends_at,
+    price_level: event.price_level,
+    price_note: event.price_note,
+    photo: event.photos[0] || null,
+    place:
+      event.place_slug && canReadPlace
+        ? { slug: event.place_slug, name: event.place_name }
+        : null,
+  };
 }
 
 function validateUser(user) {

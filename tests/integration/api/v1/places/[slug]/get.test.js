@@ -82,6 +82,7 @@ describe("GET /api/v1/places/[slug]", () => {
         open_status: { status: "closed", changes_at: null },
         missing_fields: [],
         is_outdated: true,
+        upcoming_events: [],
       });
     });
 

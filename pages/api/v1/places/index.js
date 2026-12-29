@@ -8,6 +8,7 @@ import validateRequest from "models/validateRequest.js";
 export default createRouter()
   .use(controller.injectAnonymousOrUser)
   .get(controller.canRequest("read:place"), getHandler)
+  .post(controller.canRequest("create:place"), postHandler)
   .handler(controller.errorHandlers);
 
 async function getHandler(request, response) {
@@ -33,4 +34,22 @@ async function getHandler(request, response) {
   );
 
   return response.status(200).json(secureOutputValues);
+}
+
+async function postHandler(request, response) {
+  const userTryingToPost = request.context.user;
+  const userInputValues = validateRequest(request.body, "create:place");
+
+  const newPlace = await place.create({
+    ...userInputValues,
+    updated_by: userTryingToPost.id,
+  });
+
+  const secureOutputValues = authorization.filterOutput(
+    userTryingToPost,
+    "read:place",
+    newPlace,
+  );
+
+  return response.status(201).json(secureOutputValues);
 }

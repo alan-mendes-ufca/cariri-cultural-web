@@ -1,48 +1,26 @@
 import database from "infra/database.js";
-import { NotFoundError } from "infra/errors.js";
+import catalog from "models/catalog.js";
+import { NotFoundError, ValidationError } from "infra/errors.js";
 
 const CATEGORIES = ["cultura", "fe", "natureza", "comida"];
 
-const CITIES = [
-  "Barbalha",
-  "Caririaçu",
-  "Crato",
-  "Farias Brito",
-  "Jardim",
-  "Juazeiro do Norte",
-  "Missão Velha",
-  "Nova Olinda",
-  "Santana do Cariri",
-];
-
 const REQUIRED_FIELDS = ["summary", "address", "source", "verified_at"];
-const DAYS_UNTIL_OUTDATED = 180;
 
 const MINUTE_IN_MILLISECONDS = 60 * 1000;
-const DAY_IN_MILLISECONDS = 24 * 60 * MINUTE_IN_MILLISECONDS;
-
-// America/Fortaleza é sempre UTC-3: não tem horário de verão.
-const FORTALEZA_OFFSET_IN_MILLISECONDS = 3 * 60 * MINUTE_IN_MILLISECONDS;
+const { DAY_IN_MILLISECONDS, FORTALEZA_OFFSET_IN_MILLISECONDS } = catalog;
 
 async function create(placeValues) {
-  const baseSlug = generateSlug(placeValues.name);
+  const values = prepareValues(placeValues);
 
-  // Quem decide se o slug está livre é o índice único, e não uma consulta
-  // antes: assim, dois cadastros simultâneos também funcionam.
-  for (let attempt = 1; ; attempt++) {
-    const slug = attempt === 1 ? baseSlug : `${baseSlug}-${attempt}`;
+  const newPlace = await catalog.insertWithUniqueSlug(
+    values.name,
+    "places_slug_key",
+    (slug) => runInsertQuery(slug, values),
+  );
 
-    try {
-      const newPlace = await runInsertQuery({ ...placeValues, slug });
-      return injectCalculatedFields(newPlace);
-    } catch (error) {
-      if (error.cause?.constraint !== "places_slug_key") {
-        throw error;
-      }
-    }
-  }
+  return injectCalculatedFields(newPlace);
 
-  async function runInsertQuery(values) {
+  async function runInsertQuery(slug, values) {
     const results = await database.query({
       text: `
         INSERT INTO
@@ -61,42 +39,105 @@ async function create(placeValues) {
         RETURNING
           *
       ;`,
-      values: [
-        values.slug,
-        values.name,
-        values.category,
-        values.city,
-        values.summary,
-        values.address,
-        values.source,
-        values.verified_at,
-        values.description,
-        values.latitude,
-        values.longitude,
-        values.phone,
-        values.whatsapp,
-        values.instagram,
-        values.website,
-        // O `pg` transformaria a lista em array do Postgres, e não em JSON.
-        values.opening_hours ? JSON.stringify(values.opening_hours) : null,
-        values.opening_note,
-        values.closed_note,
-        values.price_level,
-        values.price_note,
-        values.service_format,
-        values.menu_url,
-        values.rules,
-        values.accessibility,
-        values.safety,
-        values.keywords || [],
-        JSON.stringify(values.photos || []),
-        values.published_at,
-        values.updated_by,
-      ],
+      values: [slug, ...getColumnValues(values)],
     });
 
     return results.rows[0];
   }
+}
+
+async function update(slug, placeValues) {
+  const currentPlace = await findOneBySlug(slug, { includeUnpublished: true });
+  const values = prepareValues({ ...currentPlace, ...placeValues });
+
+  const updatedPlace = await runUpdateQuery(slug, values);
+  return injectCalculatedFields(updatedPlace);
+
+  async function runUpdateQuery(slug, values) {
+    const results = await database.query({
+      text: `
+        UPDATE
+          places
+        SET
+          name = $2, category = $3, city = $4, summary = $5, address = $6,
+          source = $7, verified_at = $8, description = $9, latitude = $10,
+          longitude = $11, phone = $12, whatsapp = $13, instagram = $14,
+          website = $15, opening_hours = $16, opening_note = $17,
+          closed_note = $18, price_level = $19, price_note = $20,
+          service_format = $21, menu_url = $22, rules = $23,
+          accessibility = $24, safety = $25, keywords = $26, photos = $27,
+          published_at = $28, updated_by = $29,
+          updated_at = NOW()
+        WHERE
+          slug = $1
+        RETURNING
+          *
+      ;`,
+      values: [slug, ...getColumnValues(values)],
+    });
+
+    return results.rows[0];
+  }
+}
+
+function prepareValues(placeValues) {
+  const values = catalog.applyPublication(
+    placeValues,
+    getMissingRequiredFields,
+  );
+
+  if (
+    ((values.latitude ?? null) === null) !==
+    ((values.longitude ?? null) === null)
+  ) {
+    throw new ValidationError({
+      message: "Latitude e longitude precisam ser informadas juntas.",
+      action: "Preencha as duas ou deixe as duas vazias.",
+    });
+  }
+
+  // Um lugar que deixa de ser de comida não fica com cardápio escondido.
+  if (values.category !== "comida") {
+    values.service_format = null;
+    values.menu_url = null;
+  }
+
+  return values;
+}
+
+// Na ordem das colunas de `create` e `update`, depois do slug.
+function getColumnValues(values) {
+  return [
+    values.name,
+    values.category,
+    values.city,
+    values.summary,
+    values.address,
+    values.source,
+    values.verified_at,
+    values.description,
+    values.latitude,
+    values.longitude,
+    values.phone,
+    values.whatsapp,
+    values.instagram,
+    values.website,
+    // O `pg` transformaria a lista em array do Postgres, e não em JSON.
+    values.opening_hours?.length ? JSON.stringify(values.opening_hours) : null,
+    values.opening_note,
+    values.closed_note,
+    values.price_level,
+    values.price_note,
+    values.service_format,
+    values.menu_url,
+    values.rules,
+    values.accessibility,
+    values.safety,
+    values.keywords || [],
+    JSON.stringify(values.photos || []),
+    values.published_at,
+    values.updated_by,
+  ];
 }
 
 async function findOneBySlug(slug, { includeUnpublished = false } = {}) {
@@ -208,7 +249,7 @@ function getOpenStatus(place, now = new Date()) {
 // Transforma o horário semanal em períodos com data, de ontem (que pode ter
 // passado da meia-noite) até o mesmo dia da semana que vem.
 function getPeriodsAround(openingHours, now) {
-  const today = getStartOfDayInFortaleza(now);
+  const today = catalog.getStartOfDayInFortaleza(now);
   const periods = [];
 
   for (let offset = -1; offset <= 8; offset++) {
@@ -254,12 +295,6 @@ function mergeTouchingPeriods(periods) {
   return merged;
 }
 
-// A data de Fortaleza, representada como se fosse meia-noite em UTC.
-function getStartOfDayInFortaleza(date) {
-  const localTime = date.getTime() - FORTALEZA_OFFSET_IN_MILLISECONDS;
-  return Math.floor(localTime / DAY_IN_MILLISECONDS) * DAY_IN_MILLISECONDS;
-}
-
 function getMissingFields(place) {
   const isFilled = {
     opening_hours: place.opening_hours?.length || place.closed_note,
@@ -276,49 +311,27 @@ function getMissingRequiredFields(place) {
   return REQUIRED_FIELDS.filter((field) => !place[field]);
 }
 
-function isOutdated(place, now = new Date()) {
-  if (!place.verified_at) {
-    return false;
-  }
-
-  const daysSinceVerification =
-    (getStartOfDayInFortaleza(now) - Date.parse(place.verified_at)) /
-    DAY_IN_MILLISECONDS;
-
-  return daysSinceVerification > DAYS_UNTIL_OUTDATED;
-}
-
 function injectCalculatedFields(place) {
   return {
     ...place,
     open_status: getOpenStatus(place),
     missing_fields: getMissingFields(place),
     missing_required_fields: getMissingRequiredFields(place),
-    is_outdated: isOutdated(place),
+    is_outdated: catalog.isOutdated(place),
   };
-}
-
-function generateSlug(name) {
-  const slug = name
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-
-  return slug || "lugar";
 }
 
 const place = {
   create,
+  update,
   findOneBySlug,
   search,
   getOpenStatus,
   getMissingFields,
   getMissingRequiredFields,
-  isOutdated,
+  isOutdated: catalog.isOutdated,
   CATEGORIES,
-  CITIES,
+  CITIES: catalog.CITIES,
 };
 
 export default place;
