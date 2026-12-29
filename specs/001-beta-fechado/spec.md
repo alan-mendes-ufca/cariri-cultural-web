@@ -239,7 +239,7 @@ Se SC-005 e SC-006 falharem, o próximo passo é rever o conteúdo e a proposta,
 | Avaliações e comentários | Ficariam vazias com 20 pessoas e exigem moderação | Quando houver uso recorrente |
 | Mapa e "Perto de mim" | A cidade já filtra bem dezenas de lugares | Se quem testar pedir |
 | Roteiros | Nome e finalidade confundiram nos testes | Depois de "Salvar lugares" |
-| Acesso para responsáveis pelos lugares | Nenhum foi ouvido | Depois de conversar com três |
+| Acesso para responsáveis pelos lugares | Nenhum foi ouvido; o catálogo é de curadoria própria ([ADR 0001](../../docs/adr/0001-catalogo-com-curadoria-propria.md)) | Depois de conversar com três |
 | Assistente conversacional | Busca, filtros e agenda respondem às dúvidas mais citadas | Sem previsão |
 
 Mais detalhes em [Ideias para depois](../../../cariri-cultural-web.wiki/dominio/ideias-para-depois.md).
