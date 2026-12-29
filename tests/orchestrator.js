@@ -2,6 +2,8 @@ import retry from "async-retry";
 import { faker } from "@faker-js/faker";
 
 import database from "infra/database.js";
+import features from "models/features.js";
+import invitation from "models/invitation.js";
 import migrator from "models/migrator.js";
 import user from "models/user.js";
 import session from "models/session.js";
@@ -34,13 +36,29 @@ async function runPendingMigrations() {
   await migrator.runPendingMigrations();
 }
 
+async function createInvitation(invitationObject) {
+  return await invitation.create(invitationObject);
+}
+
 async function createUser(userObject) {
-  return await user.create({
+  const invitationId =
+    userObject?.invitation_id || (await createInvitation()).id;
+
+  return await user.createFromInvitation(invitationId, {
     username:
       userObject?.username || faker.internet.username().replace(/[_.-]/g, ""),
     email: userObject?.email || faker.internet.email(),
     password: userObject?.password || "validpassword",
   });
+}
+
+async function createCurator(userObject) {
+  const createdUser = await createUser(userObject);
+  const curatorFeatures = features.curator.filter(
+    (feature) => !createdUser.features.includes(feature),
+  );
+
+  return await addFeaturesToUser(createdUser, curatorFeatures);
 }
 
 async function createSession(userObject) {
@@ -56,7 +74,9 @@ const orchestrator = {
   waitForAllServices,
   clearDatabase,
   runPendingMigrations,
+  createInvitation,
   createUser,
+  createCurator,
   createSession,
   addFeaturesToUser,
 };

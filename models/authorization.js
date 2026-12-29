@@ -73,6 +73,35 @@ function filterOutput(user, feature, resource) {
     }
   }
 
+  if (feature === "create:invitation") {
+    return {
+      id: resource.id,
+      url: resource.url,
+      expires_at: resource.expires_at,
+    };
+  }
+
+  if (feature === "read:invitation") {
+    return {
+      id: resource.id,
+      expires_at: resource.expires_at,
+    };
+  }
+
+  if (feature === "read:invitation:all") {
+    return resource.map((invitation) => {
+      return {
+        id: invitation.id,
+        note: invitation.note,
+        url: invitation.url,
+        created_at: invitation.created_at,
+        expires_at: invitation.expires_at,
+        used_at: invitation.used_at,
+        used_by: invitation.used_by_username,
+      };
+    });
+  }
+
   if (feature === "read:migration") {
     return resource.map((migration) => {
       return {

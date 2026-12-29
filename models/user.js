@@ -1,5 +1,7 @@
+import crypto from "node:crypto";
 import database from "infra/database.js";
 import features from "models/features.js";
+import invitation from "models/invitation.js";
 import password from "models/password.js";
 import { ValidationError, NotFoundError } from "infra/errors.js";
 
@@ -96,31 +98,70 @@ async function findOneByEmail(email) {
   }
 }
 
-async function create(userInputValues) {
+async function createFromInvitation(invitationId, userInputValues) {
+  // O convite vem antes da unicidade: quem não foi convidado não descobre
+  // quais e-mails têm conta.
+  await invitation.findOneValidById(invitationId);
   await validateUniqueUsername(userInputValues.username);
   await validateUniqueEmail(userInputValues.email);
-  await hashPasswordInObject(userInputValues);
 
-  const newUser = await runInsertQuery(userInputValues);
+  const hashedPassword = await password.hash(userInputValues.password);
+
+  const newUser = await runClaimAndInsertQuery({
+    ...userInputValues,
+    id: crypto.randomUUID(),
+    password: hashedPassword,
+    features: features.tester,
+  });
   return newUser;
 
-  async function runInsertQuery(userInputValues) {
-    const results = await database.query({
-      text: `
-        INSERT INTO
-          users (username, email, password, features)
-        VALUES
-          ($1, $2, $3, $4)
-        RETURNING
-          *
-        ;`,
-      values: [
-        userInputValues.username,
-        userInputValues.email,
-        userInputValues.password,
-        features.tester,
-      ],
-    });
+  // Uma só instrução: ou o convite é gasto e a conta criada, ou nada acontece.
+  async function runClaimAndInsertQuery(userValues) {
+    let results;
+
+    try {
+      results = await database.query({
+        text: `
+          WITH claimed AS (
+            UPDATE
+              invitations
+            SET
+              used_at = NOW(),
+              used_by = $2,
+              updated_at = NOW()
+            WHERE
+              id = $1
+              AND used_at IS NULL
+              AND expires_at > NOW()
+            RETURNING
+              id
+          )
+          INSERT INTO
+            users (id, username, email, password, features)
+          SELECT
+            $2, $3, $4, $5, $6
+          FROM
+            claimed
+          RETURNING
+            *
+          ;`,
+        values: [
+          invitationId,
+          userValues.id,
+          userValues.username,
+          userValues.email,
+          userValues.password,
+          userValues.features,
+        ],
+      });
+    } catch (error) {
+      throwIfDuplicated(error);
+      throw error;
+    }
+
+    if (results.rowCount === 0) {
+      throw invitation.createInvalidInvitationError();
+    }
 
     return results.rows[0];
   }
@@ -278,7 +319,7 @@ async function addFeatures(userId, features) {
 }
 
 const user = {
-  create,
+  createFromInvitation,
   findOneById,
   findOneByUsername,
   findOneByEmail,

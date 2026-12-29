@@ -29,6 +29,19 @@ const schemas = {
     password: Joi.string().required().label("senha"),
   }),
 
+  "create:user": Joi.object({
+    invitation_id: Joi.string().required().label("convite"),
+    username: username.required().label("nome de usuário"),
+    email: email.required().label("e-mail"),
+    password: password.required().label("senha"),
+  }),
+
+  "create:invitation": Joi.object({
+    note: Joi.string().trim().max(60).allow("", null).messages({
+      "string.max": "A anotação pode ter no máximo 60 caracteres.",
+    }),
+  }),
+
   "update:user": Joi.object({
     username: username.label("nome de usuário"),
     email: email.label("e-mail"),
