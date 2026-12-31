@@ -1,0 +1,96 @@
+{
+  "lugares": [
+    {
+      "slug": "budega-cariri",
+      "name": "Budega Cariri",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Wanderlog (agregador de viagens), consultado em 30/11/2026"
+    },
+    {
+      "slug": "caktus-restaurante",
+      "name": "Caktus Restaurante",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Tripadvisor, Facebook e Instagram do restaurante (consultados em 01/12/2026; telefones divergem)"
+    },
+    {
+      "slug": "churrascaria-mao-de-vaca",
+      "name": "Churrascaria Mão de Vaca",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Wanderlog (agregador de viagens), consultado em 30/11/2026; Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024)"
+    },
+    {
+      "slug": "flambee-cariri",
+      "name": "Flambeé Cariri",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor (consultado em 01/12/2026)"
+    },
+    {
+      "slug": "point-do-papai",
+      "name": "Point do Papai",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Restaurant Guru e cardapio.menu (consultados em 01/12/2026; horários divergem entre as fontes)"
+    },
+    {
+      "slug": "ponto-do-peixe",
+      "name": "Ponto do Peixe",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Wanderlog e cardapio.menu (consultados em 01/12/2026); situação cadastral incerta (Econodata)"
+    },
+    {
+      "slug": "restaurante-central-da-picanha",
+      "name": "Restaurante Central da Picanha",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor e Trip.com (consultados em 01/12/2026)"
+    },
+    {
+      "slug": "restaurante-coisas-do-sertao",
+      "name": "Restaurante Coisas do Sertão",
+      "reason": "Sem fonte direta suficiente para verificar as informações de funcionamento, endereço e/ou situação atual; manter rascunho original. Não excluir.",
+      "previous_source": "Wanderlog (agregador de viagens), consultado em 30/11/2026"
+    }
+  ],
+  "eventos": [
+    {
+      "name": "RUA — Palavra de Gênero Feminino",
+      "dates": "11–16/01",
+      "city": "Juazeiro do Norte",
+      "url": "https://cultura.fooba.com.br/agenda/rua-palavra-de-genero-feminino-chega-a-juazeiro-do-norte/",
+      "missing": "hora de cada sessão; grátis informado"
+    },
+    {
+      "name": "Jardim — 211 anos",
+      "dates": "03/01",
+      "city": "Jardim",
+      "url": "https://cultura.fooba.com.br/agenda/jardim-comemora-211-anos-com-waldonys-rey-vaqueiro-e-queridos-da-pisadinha/",
+      "missing": "horário e preço"
+    },
+    {
+      "name": "Crato da Tradição",
+      "dates": "10/01",
+      "city": "Crato",
+      "url": "https://mail.crato.ce.gov.br/site/conteudo/2/1797452891_1.pdf#page=32",
+      "missing": "horário e percurso"
+    },
+    {
+      "name": "Tributos System of a Down e Linkin Park",
+      "dates": "23/01",
+      "city": "Juazeiro do Norte",
+      "url": "https://cultura.fooba.com.br/agenda/tributos-a-system-of-a-down-e-linkin-park-no-cangaco-bar/",
+      "missing": "hora anunciada"
+    },
+    {
+      "name": "57 Anos Não São 57KM",
+      "dates": "17/01",
+      "city": "Juazeiro do Norte",
+      "url": "https://cronoscariri.com.br/event/-57-anos-nao-sao-57km",
+      "missing": "inscrições encerradas em novembro (não tratada como oportunidade aberta)"
+    },
+    {
+      "name": "Romaria das Candeias",
+      "dates": "fora da janela inicial ou data detalhada pendente",
+      "city": "Juazeiro do Norte",
+      "url": "https://diocesedecrato.org/",
+      "missing": "programação detalhada 2027 verificada"
+    }
+  ]
+}

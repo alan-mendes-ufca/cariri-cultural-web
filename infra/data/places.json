@@ -6,12 +6,12 @@
     "city": "Barbalha",
     "summary": "Parque aquático na encosta da Chapada do Araripe, com piscinas, toboáguas e atividades de lazer.",
     "address": "Sítios Farias e Santo Antônio, s/n, Distrito de Arajara",
-    "source": "Site oficial do Arajara Park — https://arajarapark.com.br/index.php?Itemid=46&id=2&option=com_contact&view=contact",
-    "verified_at": "2026-12-28",
+    "source": "Site oficial Arajara Park — https://www.arajarapark.com.br/",
+    "verified_at": "2026-12-30",
     "description": "O parque oferece piscinas, toboáguas, atividades de aventura e serviços de alimentação.",
     "latitude": null,
     "longitude": null,
-    "phone": null,
+    "phone": "(88) 3532-3232",
     "whatsapp": null,
     "instagram": null,
     "website": "https://www.arajarapark.com.br/",
@@ -27,10 +27,10 @@
         "weekday": 6
       }
     ],
-    "opening_note": "Também abre em feriados nacionais; confira as datas especiais no calendário oficial.",
+    "opening_note": "Horário regular sábados, domingos e feriados nacionais, 9h–17h. Em janeiro há abertura excepcional nas sextas; confira calendário oficial antes da visita.",
     "closed_note": null,
-    "price_level": null,
-    "price_note": "Preços variam conforme a data e a compra. Consulte o site oficial antes de ir.",
+    "price_level": 2,
+    "price_note": "Janeiro de 2027: ingressos comprados online a partir de R$ 39,90, sujeitos a data e antecedência. Sextas de janeiro: criança até 11 anos grátis acompanhada de responsável pagante. Consulte o calendário e condições.",
     "service_format": null,
     "menu_url": null,
     "rules": null,
@@ -68,14 +68,14 @@
     "city": "Barbalha",
     "summary": "Balneário com águas minerais, piscinas e áreas verdes ao pé da Chapada do Araripe.",
     "address": "Estância Mineral do Caldas, 80, Distrito do Caldas",
-    "source": "Site oficial do Balneário Termas do Caldas — https://balneariodocaldas.com.br/",
-    "verified_at": "2026-12-28",
+    "source": "Site oficial Balneário Termas do Caldas — https://balneariodocaldas.com.br/",
+    "verified_at": "2026-12-30",
     "description": "Espaço de lazer com água da nascente, piscinas e áreas de descanso.",
     "latitude": null,
     "longitude": null,
     "phone": null,
-    "whatsapp": null,
-    "instagram": null,
+    "whatsapp": "5588981733502",
+    "instagram": "https://www.instagram.com/balneariodocaldas.oficial/",
     "website": "https://balneariodocaldas.com.br/",
     "opening_hours": [
       {
@@ -114,13 +114,13 @@
         "weekday": 6
       }
     ],
-    "opening_note": null,
+    "opening_note": "Diariamente das 8h às 17h. Alterações de feriados são comunicadas no site.",
     "closed_note": null,
     "price_level": 1,
-    "price_note": "Inteira R$ 20; meia R$ 10. Crianças até 7 anos acompanhadas têm entrada gratuita.",
+    "price_note": "Até 31/12/2026: inteira R$ 20, meia R$ 10. A partir de 01/01/2027: inteira R$ 25, meia R$ 12,50. Crianças até 7 anos acompanhadas e aniversariante do dia entram gratuitamente. Consulte critérios e comprovantes de meia/gratuidade no site.",
     "service_format": null,
     "menu_url": null,
-    "rules": null,
+    "rules": "Alimentos, água e suco são permitidos sem garrafa de vidro; não são permitidos bebidas alcoólicas, refrigerantes ou caixas de som.",
     "accessibility": null,
     "safety": null,
     "keywords": [
@@ -169,17 +169,17 @@
     "city": "Juazeiro do Norte",
     "summary": "Santuário da padroeira de Juazeiro do Norte e ponto de encontro das romarias.",
     "address": "Rua Padre Cícero, 147, Centro",
-    "source": "Site da Basílica Santuário Mãe das Dores — https://maedasdoresjuazeiro.com/inicio",
-    "verified_at": "2026-12-28",
+    "source": "Basílica Santuário Mãe das Dores — https://maedasdoresjuazeiro.com/inicio ; Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=11",
+    "verified_at": "2026-12-30",
     "description": "Santuário católico dedicado a Nossa Senhora das Dores, no centro da cidade.",
     "latitude": null,
     "longitude": null,
     "phone": "(88) 3572-3850",
-    "whatsapp": null,
+    "whatsapp": "5588997320071",
     "instagram": null,
     "website": "https://maedasdoresjuazeiro.com/",
     "opening_hours": null,
-    "opening_note": "Missas: segunda a sábado às 6h, 9h, 12h e 19h; domingo às 5h, 9h, 12h, 16h e 19h.",
+    "opening_note": "Missas: seg–sáb 6h, 9h, 12h e 19h; dom 5h, 9h, 12h, 16h e 19h. Horários de visitação não divulgados; confira a programação especial de Natal e Ano-Novo.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -278,7 +278,7 @@
     "summary": "Sé da Diocese do Crato, templo histórico dedicado a Nossa Senhora da Penha.",
     "address": "Praça da Sé, 624, Centro",
     "source": "Diocese de Crato — https://diocesedecrato.org/se-catedral-nossa-senhora-da-penha/",
-    "verified_at": "2026-12-28",
+    "verified_at": "2026-12-30",
     "description": "Catedral e sede da paróquia de Nossa Senhora da Penha, no centro do Crato.",
     "latitude": null,
     "longitude": null,
@@ -287,7 +287,7 @@
     "instagram": null,
     "website": "https://diocesedecrato.org/se-catedral-nossa-senhora-da-penha/",
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "Horário de visitação não divulgado. Consulte a paróquia para horários de celebrações e visitas.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -333,9 +333,9 @@
     "category": "cultura",
     "city": "Crato",
     "summary": "Centro cultural-parque com galerias, biblioteca, espaços de formação e áreas de lazer no Crato.",
-    "address": "Avenida Joaquim Pinheiro Bezerra de Menezes, Gizélia Pinheiro (Batateiras), Parque Recreio",
-    "source": "Mapa Cultural do Ceará — https://mapacultural.secult.ce.gov.br/espaco/5855/; https://centroculturaldocariri.cultura.ce.gov.br/",
-    "verified_at": "2026-12-28",
+    "address": "Av. Joaquim Pinheiro Bezerra de Menezes, nº 1, Gizélia Pinheiro (Batateiras)",
+    "source": "Instituto Mirante / Centro Cultural do Cariri — https://centroculturaldocariri.cultura.ce.gov.br/ ; https://centroculturaldocariri.cultura.ce.gov.br/centro-cultural-do-cariri-realiza-mostra-de-performance-integrada-a-exposicao-cariri-corpo-terra-e-cultura/",
+    "verified_at": "2026-12-30",
     "description": "Equipamento da Secretaria da Cultura do Ceará, gerido com o Instituto Mirante. Tem espaços de arte, cultura e atividades ao ar livre.",
     "latitude": null,
     "longitude": null,
@@ -343,11 +343,32 @@
     "whatsapp": null,
     "instagram": null,
     "website": "https://centroculturaldocariri.cultura.ce.gov.br/",
-    "opening_hours": null,
-    "opening_note": "Consulte a programação oficial: o funcionamento varia por espaço e programação.",
+    "opening_hours": [
+      {
+        "weekday": 4,
+        "opens": "15:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "15:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 0,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    ],
+    "opening_note": "Horário geral no site do equipamento. Galerias, biblioteca, teatro e planetário podem ter horários próprios ou exigir agendamento; confira a programação.",
     "closed_note": null,
-    "price_level": null,
-    "price_note": null,
+    "price_level": 0,
+    "price_note": "O centro informa que suas programações são gratuitas; atividades específicas podem exigir agendamento ou ingresso solidário.",
     "service_format": null,
     "menu_url": null,
     "rules": null,
@@ -369,8 +390,8 @@
     "city": "Juazeiro do Norte",
     "summary": "Ateliês e espaço de venda de artesanato tradicional produzido por mestres e artesãos do Cariri.",
     "address": "Rua São Luiz, 93, Centro",
-    "source": "Site do Centro Mestre Noza — https://www.mestrenoza.com.br/",
-    "verified_at": "2026-12-28",
+    "source": "Prefeitura de Juazeiro do Norte — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=19 ; site da Associação — https://www.mestrenoza.com.br/mestre-noza",
+    "verified_at": "2026-12-30",
     "description": "O espaço reúne trabalhos em madeira, barro, xilogravura, cordel, bordado e outras expressões da cultura popular.",
     "latitude": null,
     "longitude": null,
@@ -405,7 +426,7 @@
         "weekday": 5
       }
     ],
-    "opening_note": null,
+    "opening_note": "Seg–sex 8h–17h, sujeito a alterações. Compras de peças dependem de cada artesão.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -468,8 +489,8 @@
     "city": "Barbalha",
     "summary": "Complexo de turismo ambiental com teleférico, borboletário e centro de interpretação na Chapada do Araripe.",
     "address": "Rua Daniel Cordeiro das Neves, s/n",
-    "source": "Instituto Dragão do Mar (gestor) — https://www.idm.org.br/equipamentos/complexo-ambiental-mirante-do-caldas/",
-    "verified_at": "2026-12-28",
+    "source": "Instituto Dragão do Mar — https://www.idm.org.br/equipamentos/complexo-ambiental-mirante-do-caldas/ ; página institucional anterior (tarifa de referência) — https://sites.google.com/idm.org.br/instituto-drago-do-mar/servicos/CAMC",
+    "verified_at": "2026-12-30",
     "description": "O equipamento integra educação ambiental e turismo na Chapada. Também oferece borboletário, café e centro de interpretação.",
     "latitude": null,
     "longitude": null,
@@ -504,14 +525,14 @@
         "weekday": 6
       }
     ],
-    "opening_note": "Horário do teleférico. Bilheteria encerra antes do último embarque; segunda e terça há manutenção.",
+    "opening_note": "Teleférico: qua–sex, bilheteria até 16h e último embarque 16h30; sáb–dom e feriados, bilheteria até 17h e último embarque 17h20. Segunda e terça fechados, inclusive feriados. Confirme horários especiais com o operador.",
     "closed_note": null,
     "price_level": null,
-    "price_note": null,
+    "price_note": "Tabela anterior do IDM indicava inteira R$ 20 e meia R$ 10. Valor vigente não confirmado; consultar administração antes da visita.",
     "service_format": null,
     "menu_url": null,
     "rules": null,
-    "accessibility": "Trilha ecológica inclusiva com terreno plano, cordões-guia e sinalização em Braille e Libras.",
+    "accessibility": "O IDM descreve uma trilha ecológica inclusiva, de terreno plano, com cordões-guia e sinalização em Braille e Libras; condições de embarque no teleférico não confirmadas.",
     "safety": null,
     "keywords": [
       "mirante",
@@ -529,8 +550,8 @@
     "city": "Juazeiro do Norte",
     "summary": "Monumento religioso na Colina do Horto, com mirante para o Vale do Cariri.",
     "address": "Colina do Horto, Rua do Horto, 2112",
-    "source": "Geopark Araripe (URCA) — https://geoparkararipe.urca.br/?page_id=1702; Horto do Padre Cícero — https://hortodopadrecicero.net.br/contato/",
-    "verified_at": "2026-12-28",
+    "source": "Geopark Araripe (URCA) — https://geoparkararipe.urca.br/?page_id=1702 ; administração salesiana — https://hortodopadrecicero.net.br/contato/ ; Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=1",
+    "verified_at": "2026-12-30",
     "description": "O geossítio reúne o monumento do Padre Cícero, o Museu Vivo, a igreja do Bom Jesus e a trilha do Santo Sepulcro.",
     "latitude": null,
     "longitude": null,
@@ -539,7 +560,7 @@
     "instagram": null,
     "website": "https://hortodopadrecicero.net.br/",
     "opening_hours": null,
-    "opening_note": "Confirme a visita com a administração. Os horários publicados na página de contato podem estar desatualizados.",
+    "opening_note": "A Prefeitura informa visita diária 6h–19h; a administração salesiana indica 7h–12h e 14h–17h, com avisos antigos da pandemia. Confirme por telefone antes de ir; o teleférico tem horário próprio.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -616,20 +637,20 @@
     "city": "Nova Olinda",
     "summary": "Memorial de arqueologia e cultura Kariri, com formação cultural de crianças e jovens.",
     "address": "Avenida Jeremias Pereira, 444, Passeio Público Cultural Dra. Rosiane Limaverde, Centro",
-    "source": "Visite Museus (Ibram), cadastro institucional — https://visite.museus.gov.br/instituicoes/fundacao-casa-grande-memorial-do-homem-kariri/",
-    "verified_at": "2026-12-28",
+    "source": "Cadastro institucional Visite Museus/Ibram — https://visite.museus.gov.br/instituicoes/fundacao-casa-grande-memorial-do-homem-kariri/",
+    "verified_at": "2026-12-30",
     "description": "Memorial dedicado à arqueologia e à mitologia do povo Kariri. A fundação desenvolve atividades de formação e memória cultural.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -7.091052,
+    "longitude": -39.680624,
     "phone": "(88) 3546-1333",
     "whatsapp": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/fundacaocasagrande/",
     "website": "https://blogfundacaocasagrande.wordpress.com/",
     "opening_hours": null,
-    "opening_note": "A instituição informa atendimento das 9h às 17h, sem especificar os dias. Confirme antes da visita.",
+    "opening_note": "9h–17h segundo cadastro institucional, sem especificar dias. Confirme com a fundação.",
     "closed_note": null,
     "price_level": null,
-    "price_note": null,
+    "price_note": "Preço de visitação não informado no cadastro.",
     "service_format": null,
     "menu_url": null,
     "rules": null,
@@ -652,25 +673,25 @@
     "category": "cultura",
     "city": "Juazeiro do Norte",
     "summary": "Memorial dedicado à memória do Padre Cícero, em Juazeiro do Norte.",
-    "address": "Praça do Cinquentenário, s/n",
-    "source": "O Povo; Diário do Nordeste (situação da reforma)",
-    "verified_at": null,
+    "address": "Praça do Cinquentenário, s/n, Largo do Socorro, Centro",
+    "source": "Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=3 ; reabertura — https://www.juazeirodonorte.ce.gov.br/informa.php?id=31985 ; comunicado de 23/12/2026 — https://www.juazeirodonorte.ce.gov.br/informa/33131/memorial-padre-c-cero-ter-funcionamento-reduzido-d",
+    "verified_at": "2026-12-30",
     "description": "Memorial dedicado ao Padre Cícero. Segundo o Diário do Nordeste, está em reforma iniciada em dezembro de 2022.",
     "latitude": null,
     "longitude": null,
-    "phone": null,
+    "phone": "(88) 99821-1231",
     "whatsapp": null,
     "instagram": null,
-    "website": null,
+    "website": "https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=3",
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "Reinaugurado em 24/03/2026. A notícia de 23/12 informa seg–sex 8h–12h e 13h–17h; o guia municipal informa diariamente 8h–12h e 13h–16h. Em 31/12 funciona até 12h e em 01/01/2027 fecha. Confirme horário regular por telefone.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
     "service_format": null,
     "menu_url": null,
     "rules": null,
-    "accessibility": null,
+    "accessibility": "A reforma incluiu plataforma elevatória para o primeiro pavimento e adequação do auditório.",
     "safety": null,
     "keywords": ["padre cícero", "memorial", "acervo"],
     "photos": [
@@ -697,14 +718,14 @@
     "city": "Santana do Cariri",
     "summary": "Museu da URCA com fósseis da Bacia do Araripe, incluindo plantas e animais pré-históricos.",
     "address": "Rua Plácido Cidade Nuvens, 326, Centro",
-    "source": "Museu de Paleontologia / URCA — https://museudepaleontologiaplacidocidadenuvens.urca.br/contato/; https://geoparkararipe.urca.br/?page_id=1591",
-    "verified_at": "2026-12-28",
+    "source": "URCA — https://museudepaleontologiaplacidocidadenuvens.urca.br/contato/ ; cadastro Ibram — https://visite.museus.gov.br/instituicoes/museu-de-paleontologia-placido-cidade-nuvens/",
+    "verified_at": "2026-12-30",
     "description": "O acervo reúne fósseis da Chapada do Araripe e apoia pesquisa, ciência e educação.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -7.186121,
+    "longitude": -39.736197,
     "phone": "(88) 3545-1206",
     "whatsapp": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/museudepaleontologia/",
     "website": "https://museudepaleontologiaplacidocidadenuvens.urca.br/",
     "opening_hours": [
       {
@@ -738,10 +759,10 @@
         "weekday": 0
       }
     ],
-    "opening_note": "Feriados das 9h às 14h, segundo o museu.",
+    "opening_note": "Ter–sáb 9h–16h; domingos e feriados 9h–14h, segundo o próprio museu. Confirme feriados e eventuais alterações.",
     "closed_note": null,
     "price_level": null,
-    "price_note": null,
+    "price_note": "Tarifa atual não informada nas fontes institucionais consultadas.",
     "service_format": null,
     "menu_url": null,
     "rules": "Visitas em grupo precisam de agendamento prévio.",
@@ -792,25 +813,25 @@
     "category": "natureza",
     "city": "Crato",
     "summary": "Unidade de conservação no Crato com mata, trilhas e patrimônio histórico.",
-    "address": "Rua José Franca Alencar, s/n - Seminário",
-    "source": "Diário do Nordeste (reportagens sobre o parque e a Trilha dos Sentidos)",
-    "verified_at": null,
+    "address": "Sítio Fundão, bairro Seminário, Crato (ponto de apoio na R. Jeferson da Franca Alencar, s/n, segundo a SEMA)",
+    "source": "SEMA Ceará — https://www.sema.ce.gov.br/gestao-de-ucs/unidades-de-conservacao-de-protecao-integral/parques/parque-estadual-sitio-fundao_/ ; Governo do Ceará (31/10/2025) — https://www.ce.gov.br/2025/10/31/parque-estadual-sitio-fundao-recebe-rede-de-abastecimento-de-agua/ ; Geopark — https://geoparkararipe.urca.br/?page_id=1686",
+    "verified_at": "2026-12-30",
     "description": "Unidade de conservação estadual criada em 2008 e administrada pela Semace, com trilhas na mata, cânion e ruínas históricas, como a casa de taipa e o engenho. Recebeu cerca de 21 mil visitantes em 2022.",
     "latitude": null,
     "longitude": null,
     "phone": null,
     "whatsapp": null,
     "instagram": null,
-    "website": null,
+    "website": "https://www.sema.ce.gov.br/gestao-de-ucs/unidades-de-conservacao-de-protecao-integral/parques/parque-estadual-sitio-fundao_/",
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "A SEMA informa atividades recreativas e educativas; página do Geopark menciona autorização prévia. Horário e condições atuais de acesso precisam de confirmação com a gestão. Não ir sem conferir.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
     "service_format": null,
     "menu_url": null,
-    "rules": null,
-    "accessibility": null,
+    "rules": "Respeite as regras da unidade de conservação; não retire material natural e confirme autorização para trilhas.",
+    "accessibility": "A SEMA descreve a Trilha dos Sentidos e recursos de inclusão via EcoMapss; confirme condições atuais de acessibilidade.",
     "safety": null,
     "keywords": [
       "trilha",
@@ -986,22 +1007,58 @@
     "city": "Juazeiro do Norte",
     "summary": "Restaurante especializado em frutos do mar no bairro Lagoa Seca, em Juazeiro do Norte.",
     "address": "Rua Arnóbio Barcelar Caneca, 820, Lagoa Seca",
-    "source": "Site oficial do Sirigado do Pedro — https://sirigadodopedro.com.br/",
-    "verified_at": "2026-12-28",
-    "description": "Restaurante de frutos do mar e gastronomia regional.",
+    "source": "Site e cardápio oficiais — https://sirigadodopedro.com.br/ ; https://sirigadodopedro.com.br/cardapio",
+    "verified_at": "2026-12-30",
+    "description": "Restaurante de mesa com peixes, frutos do mar, grelhados e massas, na Lagoa Seca.",
     "latitude": null,
     "longitude": null,
-    "phone": null,
-    "whatsapp": null,
+    "phone": "(88) 3571-2662",
+    "whatsapp": "5588988432662",
     "instagram": null,
     "website": "https://sirigadodopedro.com.br/",
-    "opening_hours": null,
+    "opening_hours": [
+      {
+        "weekday": 1,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 0,
+        "opens": "11:00",
+        "closes": "15:00"
+      }
+    ],
     "opening_note": null,
     "closed_note": null,
-    "price_level": null,
-    "price_note": null,
+    "price_level": 2,
+    "price_note": "Exemplos do cardápio: Salada do Pedro, para uma pessoa, R$ 62,90; salada de camarões R$ 65,90. Há pratos superiores a R$ 80 e opções compartilhadas. Valores podem variar.",
     "service_format": "mesa",
-    "menu_url": null,
+    "menu_url": "https://sirigadodopedro.com.br/cardapio",
     "rules": null,
     "accessibility": null,
     "safety": null,
@@ -1016,31 +1073,404 @@
   },
   {
     "slug": "top-grill-steakhouse",
-    "name": "Top Grill Steakhouse",
+    "name": "Top Grill Cariri",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Churrascaria com carnes, sushi e pratos quentes.",
+    "summary": "Churrascaria com rodízio de carnes, acompanhamentos e massas preparadas na hora.",
     "address": "Av. Leão Sampaio, 1590 - Lagoa Seca, CEP 63040-000",
-    "source": "Wanderlog (consultado em 01/12/2026); No Cariri Tem (30/03/2022, preços da inauguração)",
-    "verified_at": null,
-    "description": "Churrascaria de rodízio com mais de 20 cortes de carne bovina, suína e de cordeiro, sushi, saladas e pratos quentes, no almoço e no jantar.",
+    "source": "Loja oficial — https://topgrillcariri.com/ ; rodízio — https://topgrillcariri.com/products/rodizio-para-duas-pessoas-copia ; endereço corroborado em https://www.locaisdobrasil.com.br/encontre/churrascarias/juazeiro-do-norte-ce/top-grill-cariri/67488a5f5ae9a9104b50861f",
+    "verified_at": "2026-12-30",
+    "description": "Rodízio no jantar e buffet de acompanhamentos; bebidas e sobremesas têm cobrança separada.",
     "latitude": null,
     "longitude": null,
     "phone": null,
     "whatsapp": null,
     "instagram": null,
-    "website": null,
+    "website": "https://topgrillcariri.com/",
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "Horário habitual não confirmado em fonte direta. A página do voucher indica uso no jantar todos os dias, exceto datas especiais; confirme antes de ir.",
     "closed_note": null,
     "price_level": null,
-    "price_note": null,
-    "service_format": null,
-    "menu_url": null,
+    "price_note": "Voucher individual do jantar publicado por R$ 69,90 (preço de referência R$ 79,90), mas aparecia esgotado. Confirme preço vigente na casa; bebidas e sobremesas à parte.",
+    "service_format": "rodizio",
+    "menu_url": "https://topgrillcariri.com/products/rodizio-para-duas-pessoas-copia",
     "rules": null,
     "accessibility": null,
     "safety": null,
     "keywords": ["churrasco", "rodízio", "picanha", "sushi", "carnes"],
     "photos": []
+  },
+  {
+    "description": "Cardápio inclui pratos executivos e petiscos, com programação musical e reservas.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "(88) 3085-8858",
+    "whatsapp": null,
+    "instagram": "https://www.instagram.com/mais88gastrobar/",
+    "website": "https://www.mais88gastrobar.com.br/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "17:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "17:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "17:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "17:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "17:00",
+        "closes": "01:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "17:00",
+        "closes": "01:00"
+      }
+    ],
+    "opening_note": "Horário regular. Eventos e feriados podem alterar horário e exigir reserva.",
+    "closed_note": null,
+    "price_level": 2,
+    "price_note": "Pratos executivos no cardápio oficial: talharim com frango R$ 39, filé de peixe R$ 44, risoto de camarão R$ 54. Cardápio prevê taxa de serviço de 10% e couvert artístico por pessoa; consulte valor do couvert.",
+    "service_format": "mesa",
+    "menu_url": "https://www.mais88gastrobar.com.br/_files/ugd/734d3f_d65ece957f174fe2adb0afae7f658d9c.pdf",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["bar", "música ao vivo", "jantar", "petiscos", "gastrobar"],
+    "photos": [],
+    "slug": "mais-88-gastrobar",
+    "name": "+88 Gastrobar",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Bar e restaurante com pratos, petiscos, música ao vivo e jardim para encontros.",
+    "address": "Av. Maria Ednir Bezerra Mendonça, 60A, José Geraldo da Cruz",
+    "source": "Site e cardápio oficiais — https://www.mais88gastrobar.com.br/ ; https://www.mais88gastrobar.com.br/_files/ugd/734d3f_d65ece957f174fe2adb0afae7f658d9c.pdf",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "description": "A cozinha é compartilhada com a Brocca Pizza Shop; serve hambúrgueres, pizzas e acompanhamentos.",
+    "latitude": -7.24329,
+    "longitude": -39.31592,
+    "phone": null,
+    "whatsapp": "5588988279490",
+    "instagram": null,
+    "website": "https://www.567burger.com.br/lojas/juazeiro-do-norte.html",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 1,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:59"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "23:59"
+      }
+    ],
+    "opening_note": "Atendimento por ordem de chegada, sem reserva. Confirme feriados.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": "Cardápio oficial orienta confirmar os preços com a loja.",
+    "service_format": "mesa",
+    "menu_url": "https://www.567burger.com.br/cardapio/juazeiro-do-norte.html",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["hambúrguer", "pizza", "vegetariano", "jantar", "defumados"],
+    "photos": [],
+    "slug": "567-burger-juazeiro-do-norte",
+    "name": "567 Burger e Brocca Pizza Shop",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Hamburgueria de carnes defumadas e pizzas de longa fermentação, com opções vegetarianas.",
+    "address": "Rua Dr. Mauro Sampaio, 700A, Lagoa Seca",
+    "source": "Página oficial da unidade — https://www.567burger.com.br/lojas/juazeiro-do-norte.html ; https://www.567burger.com.br/cardapio/juazeiro-do-norte.html",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "description": "Criada em 1965, preserva a produção familiar de doces de leite, frutas, amendoim e gergelim.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=46",
+    "opening_hours": [
+      {
+        "weekday": 1,
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "weekday": 2,
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "weekday": 3,
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "weekday": 4,
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "weekday": 5,
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "weekday": 6,
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    ],
+    "opening_note": "Horários publicados pela Prefeitura, sujeitos a alterações. Preço dos doces não divulgado.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": "balcao",
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "doces",
+      "gastronomia",
+      "museu orgânico",
+      "tradição",
+      "doceria"
+    ],
+    "photos": [],
+    "slug": "casa-do-doce-joao-martins",
+    "name": "Casa do Doce João Martins (Museu Orgânico)",
+    "category": "comida",
+    "city": "Juazeiro do Norte",
+    "summary": "Casa tradicional de doces caseiros da região, reconhecida como museu orgânico de gastronomia.",
+    "address": "Rua Santa Luzia, 545, Centro",
+    "source": "Prefeitura de Juazeiro do Norte — https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=46 (página intitulada Museu Casa do Doce Madeilton; descrição confirma Casa do Doce João Martins)",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "description": "O cardápio informa serviço no local, retirada e entrega; opções de hambúrguer artesanal e de forno.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://chef-hamburgueiro.ola.click/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "00:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "00:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "00:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "00:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "17:30",
+        "closes": "00:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "17:30",
+        "closes": "00:00"
+      }
+    ],
+    "opening_note": "Fechado segunda-feira. Número da rua não consta no cardápio; o link de mapa mostra a localização.",
+    "closed_note": null,
+    "price_level": 1,
+    "price_note": "Hambúrgueres artesanais publicados entre R$ 12 e R$ 28; itens à parte e taxas de entrega não inclusos.",
+    "service_format": null,
+    "menu_url": "https://chef-hamburgueiro.ola.click/products",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["hambúrguer", "pizza", "esfirra", "lanches"],
+    "photos": [],
+    "slug": "chef-hamburgueiro-crato",
+    "name": "Chef Hamburgueiro",
+    "category": "comida",
+    "city": "Crato",
+    "summary": "Lanchonete com hambúrgueres artesanais, esfirras e pizzas, atendimento no local e entrega.",
+    "address": "Av. Teodorico Teles, Centro (localização no mapa do cardápio oficial)",
+    "source": "Cardápio digital do estabelecimento — https://chef-hamburgueiro.ola.click/info ; https://chef-hamburgueiro.ola.click/products",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "description": "O cardápio digital inclui sanduíches e combos de hambúrguer com fritas e bebida.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://limasburguer.ola.click/",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Fechado terça-feira; endereço conforme mapa do próprio cardápio.",
+    "closed_note": null,
+    "price_level": 1,
+    "price_note": "Combo solteiro publicado por R$ 28,90; sanduíches entre R$ 11,90 e R$ 28,90 nos exemplos do cardápio. Confirme valores.",
+    "service_format": null,
+    "menu_url": "https://limasburguer.ola.click/products",
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["hambúrguer", "smash", "lanches", "jantar"],
+    "photos": [],
+    "slug": "limas-burger-barbalha",
+    "name": "Lima’s Burger",
+    "category": "comida",
+    "city": "Barbalha",
+    "summary": "Hamburgueria com smash burgers e combos, que atende no local, por retirada e por entrega.",
+    "address": "Av. José Bernardino, 148–198, Alto da Alegria",
+    "source": "Cardápio digital do estabelecimento — https://limasburguer.ola.click/info ; https://limasburguer.ola.click/products",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "description": "Equipamento cultural com atividades de arte e cultura e ambientes em vários pavimentos.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "(88) 3587-7950",
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://bnb.gov.br/cultura/banco-do-nordeste-cultural-cariri",
+    "opening_hours": [
+      {
+        "weekday": 2,
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "12:00",
+        "closes": "20:00"
+      }
+    ],
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Programação cultural gratuita; confira disponibilidade e regras de cada atividade.",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "arte",
+      "exposição",
+      "teatro",
+      "oficina",
+      "biblioteca",
+      "CCBNB"
+    ],
+    "photos": [],
+    "slug": "centro-cultural-banco-do-nordeste-cariri",
+    "name": "Centro Cultural Banco do Nordeste Cariri",
+    "category": "cultura",
+    "city": "Juazeiro do Norte",
+    "summary": "Centro cultural com exposições, espetáculos, oficinas e biblioteca, com programação gratuita.",
+    "address": "Rua São Pedro, 337, Centro",
+    "source": "Banco do Nordeste — https://bnb.gov.br/cultura/banco-do-nordeste-cultural-cariri ; https://bnb.gov.br/banco-do-nordeste-cultural-cariri/contatos",
+    "verified_at": "2026-12-30"
   }
 ]

@@ -1,0 +1,325 @@
+[
+  {
+    "slug": "sirigado-do-pedro",
+    "expected_before": {
+      "source": "Site oficial do Sirigado do Pedro — https://sirigadodopedro.com.br/",
+      "verified_at": "2026-12-28",
+      "description": "Restaurante de frutos do mar e gastronomia regional.",
+      "phone": null,
+      "whatsapp": null,
+      "opening_hours": null,
+      "price_level": null,
+      "price_note": null,
+      "menu_url": null
+    },
+    "changes": {
+      "source": "Site e cardápio oficiais — https://sirigadodopedro.com.br/ ; https://sirigadodopedro.com.br/cardapio",
+      "verified_at": "2026-12-30",
+      "description": "Restaurante de mesa com peixes, frutos do mar, grelhados e massas, na Lagoa Seca.",
+      "phone": "(88) 3571-2662",
+      "whatsapp": "5588988432662",
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 2,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 0,
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      ],
+      "price_level": 2,
+      "price_note": "Exemplos do cardápio: Salada do Pedro, para uma pessoa, R$ 62,90; salada de camarões R$ 65,90. Há pratos superiores a R$ 80 e opções compartilhadas. Valores podem variar.",
+      "menu_url": "https://sirigadodopedro.com.br/cardapio"
+    }
+  },
+  {
+    "slug": "top-grill-steakhouse",
+    "expected_before": {
+      "name": "Top Grill Steakhouse",
+      "summary": "Churrascaria com carnes, sushi e pratos quentes.",
+      "source": "Wanderlog (consultado em 01/12/2026); No Cariri Tem (30/03/2022, preços da inauguração)",
+      "verified_at": null,
+      "description": "Churrascaria de rodízio com mais de 20 cortes de carne bovina, suína e de cordeiro, sushi, saladas e pratos quentes, no almoço e no jantar.",
+      "website": null,
+      "opening_note": null,
+      "price_note": null,
+      "service_format": null,
+      "menu_url": null
+    },
+    "changes": {
+      "name": "Top Grill Cariri",
+      "summary": "Churrascaria com rodízio de carnes, acompanhamentos e massas preparadas na hora.",
+      "source": "Loja oficial — https://topgrillcariri.com/ ; rodízio — https://topgrillcariri.com/products/rodizio-para-duas-pessoas-copia ; endereço corroborado em https://www.locaisdobrasil.com.br/encontre/churrascarias/juazeiro-do-norte-ce/top-grill-cariri/67488a5f5ae9a9104b50861f",
+      "verified_at": "2026-12-30",
+      "description": "Rodízio no jantar e buffet de acompanhamentos; bebidas e sobremesas têm cobrança separada.",
+      "website": "https://topgrillcariri.com/",
+      "opening_note": "Horário habitual não confirmado em fonte direta. A página do voucher indica uso no jantar todos os dias, exceto datas especiais; confirme antes de ir.",
+      "price_note": "Voucher individual do jantar publicado por R$ 69,90 (preço de referência R$ 79,90), mas aparecia esgotado. Confirme preço vigente na casa; bebidas e sobremesas à parte.",
+      "service_format": "rodizio",
+      "menu_url": "https://topgrillcariri.com/products/rodizio-para-duas-pessoas-copia"
+    }
+  },
+  {
+    "slug": "centro-cultural-do-cariri-servulo-esmeraldo",
+    "expected_before": {
+      "address": "Avenida Joaquim Pinheiro Bezerra de Menezes, Gizélia Pinheiro (Batateiras), Parque Recreio",
+      "source": "Mapa Cultural do Ceará — https://mapacultural.secult.ce.gov.br/espaco/5855/; https://centroculturaldocariri.cultura.ce.gov.br/",
+      "verified_at": "2026-12-28",
+      "opening_hours": null,
+      "opening_note": "Consulte a programação oficial: o funcionamento varia por espaço e programação.",
+      "price_level": null,
+      "price_note": null
+    },
+    "changes": {
+      "address": "Av. Joaquim Pinheiro Bezerra de Menezes, nº 1, Gizélia Pinheiro (Batateiras)",
+      "source": "Instituto Mirante / Centro Cultural do Cariri — https://centroculturaldocariri.cultura.ce.gov.br/ ; https://centroculturaldocariri.cultura.ce.gov.br/centro-cultural-do-cariri-realiza-mostra-de-performance-integrada-a-exposicao-cariri-corpo-terra-e-cultura/",
+      "verified_at": "2026-12-30",
+      "opening_hours": [
+        {
+          "weekday": 4,
+          "opens": "15:00",
+          "closes": "20:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "15:00",
+          "closes": "20:00"
+        },
+        {
+          "weekday": 0,
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "08:00",
+          "closes": "20:00"
+        }
+      ],
+      "opening_note": "Horário geral no site do equipamento. Galerias, biblioteca, teatro e planetário podem ter horários próprios ou exigir agendamento; confira a programação.",
+      "price_level": 0,
+      "price_note": "O centro informa que suas programações são gratuitas; atividades específicas podem exigir agendamento ou ingresso solidário."
+    }
+  },
+  {
+    "slug": "centro-de-cultura-popular-mestre-noza",
+    "expected_before": {
+      "source": "Site do Centro Mestre Noza — https://www.mestrenoza.com.br/",
+      "verified_at": "2026-12-28",
+      "opening_note": null
+    },
+    "changes": {
+      "source": "Prefeitura de Juazeiro do Norte — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=19 ; site da Associação — https://www.mestrenoza.com.br/mestre-noza",
+      "verified_at": "2026-12-30",
+      "opening_note": "Seg–sex 8h–17h, sujeito a alterações. Compras de peças dependem de cada artesão."
+    }
+  },
+  {
+    "slug": "fundacao-casa-grande-memorial-do-homem-kariri",
+    "expected_before": {
+      "source": "Visite Museus (Ibram), cadastro institucional — https://visite.museus.gov.br/instituicoes/fundacao-casa-grande-memorial-do-homem-kariri/",
+      "verified_at": "2026-12-28",
+      "latitude": null,
+      "longitude": null,
+      "instagram": null,
+      "opening_note": "A instituição informa atendimento das 9h às 17h, sem especificar os dias. Confirme antes da visita.",
+      "price_note": null
+    },
+    "changes": {
+      "source": "Cadastro institucional Visite Museus/Ibram — https://visite.museus.gov.br/instituicoes/fundacao-casa-grande-memorial-do-homem-kariri/",
+      "verified_at": "2026-12-30",
+      "latitude": -7.091052,
+      "longitude": -39.680624,
+      "instagram": "https://www.instagram.com/fundacaocasagrande/",
+      "opening_note": "9h–17h segundo cadastro institucional, sem especificar dias. Confirme com a fundação.",
+      "price_note": "Preço de visitação não informado no cadastro."
+    }
+  },
+  {
+    "slug": "memorial-padre-cicero",
+    "expected_before": {
+      "address": "Praça do Cinquentenário, s/n",
+      "source": "O Povo; Diário do Nordeste (situação da reforma)",
+      "verified_at": null,
+      "phone": null,
+      "website": null,
+      "opening_note": null,
+      "accessibility": null
+    },
+    "changes": {
+      "address": "Praça do Cinquentenário, s/n, Largo do Socorro, Centro",
+      "source": "Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=3 ; reabertura — https://www.juazeirodonorte.ce.gov.br/informa.php?id=31985 ; comunicado de 23/12/2026 — https://www.juazeirodonorte.ce.gov.br/informa/33131/memorial-padre-c-cero-ter-funcionamento-reduzido-d",
+      "verified_at": "2026-12-30",
+      "phone": "(88) 99821-1231",
+      "website": "https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=3",
+      "opening_note": "Reinaugurado em 24/03/2026. A notícia de 23/12 informa seg–sex 8h–12h e 13h–17h; o guia municipal informa diariamente 8h–12h e 13h–16h. Em 31/12 funciona até 12h e em 01/01/2027 fecha. Confirme horário regular por telefone.",
+      "accessibility": "A reforma incluiu plataforma elevatória para o primeiro pavimento e adequação do auditório."
+    }
+  },
+  {
+    "slug": "museu-de-paleontologia-placido-cidade-nuvens",
+    "expected_before": {
+      "source": "Museu de Paleontologia / URCA — https://museudepaleontologiaplacidocidadenuvens.urca.br/contato/; https://geoparkararipe.urca.br/?page_id=1591",
+      "verified_at": "2026-12-28",
+      "latitude": null,
+      "longitude": null,
+      "instagram": null,
+      "opening_note": "Feriados das 9h às 14h, segundo o museu.",
+      "price_note": null
+    },
+    "changes": {
+      "source": "URCA — https://museudepaleontologiaplacidocidadenuvens.urca.br/contato/ ; cadastro Ibram — https://visite.museus.gov.br/instituicoes/museu-de-paleontologia-placido-cidade-nuvens/",
+      "verified_at": "2026-12-30",
+      "latitude": -7.186121,
+      "longitude": -39.736197,
+      "instagram": "https://www.instagram.com/museudepaleontologia/",
+      "opening_note": "Ter–sáb 9h–16h; domingos e feriados 9h–14h, segundo o próprio museu. Confirme feriados e eventuais alterações.",
+      "price_note": "Tarifa atual não informada nas fontes institucionais consultadas."
+    }
+  },
+  {
+    "slug": "basilica-santuario-nossa-senhora-das-dores",
+    "expected_before": {
+      "source": "Site da Basílica Santuário Mãe das Dores — https://maedasdoresjuazeiro.com/inicio",
+      "verified_at": "2026-12-28",
+      "whatsapp": null,
+      "opening_note": "Missas: segunda a sábado às 6h, 9h, 12h e 19h; domingo às 5h, 9h, 12h, 16h e 19h."
+    },
+    "changes": {
+      "source": "Basílica Santuário Mãe das Dores — https://maedasdoresjuazeiro.com/inicio ; Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=11",
+      "verified_at": "2026-12-30",
+      "whatsapp": "5588997320071",
+      "opening_note": "Missas: seg–sáb 6h, 9h, 12h e 19h; dom 5h, 9h, 12h, 16h e 19h. Horários de visitação não divulgados; confira a programação especial de Natal e Ano-Novo."
+    }
+  },
+  {
+    "slug": "catedral-nossa-senhora-da-penha-se-do-crato",
+    "expected_before": {
+      "verified_at": "2026-12-28",
+      "opening_note": null
+    },
+    "changes": {
+      "verified_at": "2026-12-30",
+      "opening_note": "Horário de visitação não divulgado. Consulte a paróquia para horários de celebrações e visitas."
+    }
+  },
+  {
+    "slug": "estatua-do-padre-cicero-colina-do-horto",
+    "expected_before": {
+      "source": "Geopark Araripe (URCA) — https://geoparkararipe.urca.br/?page_id=1702; Horto do Padre Cícero — https://hortodopadrecicero.net.br/contato/",
+      "verified_at": "2026-12-28",
+      "opening_note": "Confirme a visita com a administração. Os horários publicados na página de contato podem estar desatualizados."
+    },
+    "changes": {
+      "source": "Geopark Araripe (URCA) — https://geoparkararipe.urca.br/?page_id=1702 ; administração salesiana — https://hortodopadrecicero.net.br/contato/ ; Prefeitura — https://www.juazeirodonorte.ce.gov.br/pontosturisticos.php?id=1",
+      "verified_at": "2026-12-30",
+      "opening_note": "A Prefeitura informa visita diária 6h–19h; a administração salesiana indica 7h–12h e 14h–17h, com avisos antigos da pandemia. Confirme por telefone antes de ir; o teleférico tem horário próprio."
+    }
+  },
+  {
+    "slug": "arajara-park",
+    "expected_before": {
+      "source": "Site oficial do Arajara Park — https://arajarapark.com.br/index.php?Itemid=46&id=2&option=com_contact&view=contact",
+      "verified_at": "2026-12-28",
+      "phone": null,
+      "opening_note": "Também abre em feriados nacionais; confira as datas especiais no calendário oficial.",
+      "price_level": null,
+      "price_note": "Preços variam conforme a data e a compra. Consulte o site oficial antes de ir."
+    },
+    "changes": {
+      "source": "Site oficial Arajara Park — https://www.arajarapark.com.br/",
+      "verified_at": "2026-12-30",
+      "phone": "(88) 3532-3232",
+      "opening_note": "Horário regular sábados, domingos e feriados nacionais, 9h–17h. Em janeiro há abertura excepcional nas sextas; confira calendário oficial antes da visita.",
+      "price_level": 2,
+      "price_note": "Janeiro de 2027: ingressos comprados online a partir de R$ 39,90, sujeitos a data e antecedência. Sextas de janeiro: criança até 11 anos grátis acompanhada de responsável pagante. Consulte o calendário e condições."
+    }
+  },
+  {
+    "slug": "balneario-do-caldas",
+    "expected_before": {
+      "source": "Site oficial do Balneário Termas do Caldas — https://balneariodocaldas.com.br/",
+      "verified_at": "2026-12-28",
+      "whatsapp": null,
+      "instagram": null,
+      "opening_note": null,
+      "price_note": "Inteira R$ 20; meia R$ 10. Crianças até 7 anos acompanhadas têm entrada gratuita.",
+      "rules": null
+    },
+    "changes": {
+      "source": "Site oficial Balneário Termas do Caldas — https://balneariodocaldas.com.br/",
+      "verified_at": "2026-12-30",
+      "whatsapp": "5588981733502",
+      "instagram": "https://www.instagram.com/balneariodocaldas.oficial/",
+      "opening_note": "Diariamente das 8h às 17h. Alterações de feriados são comunicadas no site.",
+      "price_note": "Até 31/12/2026: inteira R$ 20, meia R$ 10. A partir de 01/01/2027: inteira R$ 25, meia R$ 12,50. Crianças até 7 anos acompanhadas e aniversariante do dia entram gratuitamente. Consulte critérios e comprovantes de meia/gratuidade no site.",
+      "rules": "Alimentos, água e suco são permitidos sem garrafa de vidro; não são permitidos bebidas alcoólicas, refrigerantes ou caixas de som."
+    }
+  },
+  {
+    "slug": "complexo-mirante-do-caldas-teleferico",
+    "expected_before": {
+      "source": "Instituto Dragão do Mar (gestor) — https://www.idm.org.br/equipamentos/complexo-ambiental-mirante-do-caldas/",
+      "verified_at": "2026-12-28",
+      "opening_note": "Horário do teleférico. Bilheteria encerra antes do último embarque; segunda e terça há manutenção.",
+      "price_note": null,
+      "accessibility": "Trilha ecológica inclusiva com terreno plano, cordões-guia e sinalização em Braille e Libras."
+    },
+    "changes": {
+      "source": "Instituto Dragão do Mar — https://www.idm.org.br/equipamentos/complexo-ambiental-mirante-do-caldas/ ; página institucional anterior (tarifa de referência) — https://sites.google.com/idm.org.br/instituto-drago-do-mar/servicos/CAMC",
+      "verified_at": "2026-12-30",
+      "opening_note": "Teleférico: qua–sex, bilheteria até 16h e último embarque 16h30; sáb–dom e feriados, bilheteria até 17h e último embarque 17h20. Segunda e terça fechados, inclusive feriados. Confirme horários especiais com o operador.",
+      "price_note": "Tabela anterior do IDM indicava inteira R$ 20 e meia R$ 10. Valor vigente não confirmado; consultar administração antes da visita.",
+      "accessibility": "O IDM descreve uma trilha ecológica inclusiva, de terreno plano, com cordões-guia e sinalização em Braille e Libras; condições de embarque no teleférico não confirmadas."
+    }
+  },
+  {
+    "slug": "parque-estadual-sitio-fundao",
+    "expected_before": {
+      "address": "Rua José Franca Alencar, s/n - Seminário",
+      "source": "Diário do Nordeste (reportagens sobre o parque e a Trilha dos Sentidos)",
+      "verified_at": null,
+      "website": null,
+      "opening_note": null,
+      "rules": null,
+      "accessibility": null
+    },
+    "changes": {
+      "address": "Sítio Fundão, bairro Seminário, Crato (ponto de apoio na R. Jeferson da Franca Alencar, s/n, segundo a SEMA)",
+      "source": "SEMA Ceará — https://www.sema.ce.gov.br/gestao-de-ucs/unidades-de-conservacao-de-protecao-integral/parques/parque-estadual-sitio-fundao_/ ; Governo do Ceará (31/10/2025) — https://www.ce.gov.br/2025/10/31/parque-estadual-sitio-fundao-recebe-rede-de-abastecimento-de-agua/ ; Geopark — https://geoparkararipe.urca.br/?page_id=1686",
+      "verified_at": "2026-12-30",
+      "website": "https://www.sema.ce.gov.br/gestao-de-ucs/unidades-de-conservacao-de-protecao-integral/parques/parque-estadual-sitio-fundao_/",
+      "opening_note": "A SEMA informa atividades recreativas e educativas; página do Geopark menciona autorização prévia. Horário e condições atuais de acesso precisam de confirmação com a gestão. Não ir sem conferir.",
+      "rules": "Respeite as regras da unidade de conservação; não retire material natural e confirme autorização para trilhas.",
+      "accessibility": "A SEMA descreve a Trilha dos Sentidos e recursos de inclusão via EcoMapss; confirme condições atuais de acessibilidade."
+    }
+  }
+]
