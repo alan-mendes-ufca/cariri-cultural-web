@@ -10,9 +10,7 @@ export default function PlaceCard({ place }) {
   return (
     <Link
       href={"/lugares/" + encodeURIComponent(place.slug)}
-      className={[styles.card, !place.photo && styles.withoutPhoto]
-        .filter(Boolean)
-        .join(" ")}
+      className={styles.card}
     >
       <div className={styles.media}>
         {place.photo ? (
@@ -21,7 +19,7 @@ export default function PlaceCard({ place }) {
             src={place.photo.path}
             alt=""
             fill
-            sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 340px"
+            sizes="(max-width: 560px) 300px, (max-width: 900px) 50vw, 340px"
             className={styles.photo}
             data-focus={place.photo.focus || undefined}
           />

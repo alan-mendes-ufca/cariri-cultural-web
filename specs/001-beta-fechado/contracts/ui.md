@@ -35,7 +35,7 @@ De cima para baixo, depois de uma faixa com o título e a gravura do projeto:
 
 Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar funcione.
 
-**Cartão**: foto (ou o desenho do tipo), tipo e cidade, nome, resumo, aberto/fechado, preço e autor da foto. O cartão inteiro é um só link. No celular, o cartão sem foto é horizontal: o desenho vira uma faixa ao lado do texto.
+**Cartão**: foto (ou o desenho do tipo), tipo e cidade, nome, resumo, aberto/fechado, preço e autor da foto. O cartão inteiro é um só link. No celular, todo cartão é horizontal, com ou sem foto: a imagem é uma faixa ao lado do texto.
 
 **Busca vazia**: "Não encontramos 'casa de farinha'." Oferece limpar os filtros e "Sugerir este lugar", com o termo já preenchido no relato.
 
@@ -57,7 +57,7 @@ A ordem segue o que as pessoas disseram procurar primeiro.
 12. "Compartilhar", que usa o menu do aparelho ou copia o link.
 13. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
 
-O HTML já chega com o conteúdo público e com título, resumo e foto para a prévia em aplicativos de mensagem. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
+O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
 
 Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
 
@@ -94,12 +94,14 @@ Toda tela que busca dados trata quatro estados: carregando (contorno do conteúd
 | `--text-secondary` | `#695955` | `#b0a8a4` | Texto de apoio |
 | `--border` | `#eae2dd` | `#383432` | Divisões |
 | `--control-border` | `#8f7f7a` | `#8a817d` | Caixa de marcação, foco |
-| `--brand` | `#d9480f` | `#d9480f` | Filtro ativo, detalhe do logo |
+| `--brand` | `#d9480f` | `#d9480f` | Filtro ativo, página atual |
 | `--success` | `#15803d` | `#4ade80` | "Aberto" |
 | `--warning` | `#92400e` | `#fde68a` | "Pode ter mudado" |
 | `--error` | `#b3261e` | `#ffb4ab` | Erro |
 
-Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica perto de 4:1: **não usar em texto**. O tema segue o do sistema; não há botão de troca no MVP.
+Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica perto de 4:1: **não usar em texto**. O tema segue o do sistema até a pessoa usar o botão do cabeçalho. A escolha fica só no navegador dela e vale antes de a página ser desenhada, sem piscar.
+
+**Marca**: um soldadinho-do-araripe, ave que só existe na Chapada do Araripe, nas cores da gravura (`public/logo.svg`). Não muda com o tema e acompanha o nome do projeto.
 
 | Medida | Valor |
 | :--- | :--- |

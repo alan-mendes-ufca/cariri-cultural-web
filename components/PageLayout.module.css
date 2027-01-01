@@ -28,25 +28,8 @@
   gap: 9px;
   align-items: center;
 }
-.mark {
-  width: 27px;
-  height: 27px;
+.logo img {
   flex: none;
-  position: relative;
-  border-radius: 50%;
-  background: var(--brand, #d9480f);
-  overflow: hidden;
-}
-.mark::before,
-.mark::after {
-  content: "";
-  position: absolute;
-  inset: 9px 0 auto;
-  border-top: 2px solid var(--surface, #ffffff);
-  transform: rotate(-25deg);
-}
-.mark::after {
-  inset: 16px 0 auto;
 }
 .nav {
   display: flex;
@@ -128,9 +111,9 @@
     font-size: 19px;
     gap: 7px;
   }
-  .mark {
-    width: 24px;
-    height: 24px;
+  .logo img {
+    width: 30px;
+    height: 30px;
   }
   .nav {
     gap: 2px;
@@ -153,10 +136,18 @@
     min-height: 44px;
   }
 }
-@media (max-width: 350px) {
+/* O nome em duas linhas abre espaço para o botão de tema. */
+@media (max-width: 380px) {
   .logo {
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 17px;
   }
+  .logo span {
+    width: min-content;
+    overflow-wrap: normal;
+  }
+}
+@media (max-width: 350px) {
   .navItem {
     padding-inline: 6px;
   }

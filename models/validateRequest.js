@@ -82,7 +82,7 @@ const photos = Joi.array()
       license: shortText.label("licença da foto"),
       source_url: url.label("fonte da foto"),
       // A parte que não pode ser cortada. Sem valor, é o centro.
-      focus: Joi.valid("top", "bottom", "", null).label(
+      focus: Joi.valid("top", "bottom", "left", "right", "", null).label(
         "enquadramento da foto",
       ),
     }),

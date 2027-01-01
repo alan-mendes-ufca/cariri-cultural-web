@@ -1,11 +1,13 @@
 import { useEffect } from "react";
 import Head from "next/head";
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import useApi, { loginPath } from "./useApi";
 import { ApiError } from "./ApiState";
 import Skeleton from "./ui/Skeleton";
 import Notice from "./ui/Notice";
+import ThemeButton from "./ThemeButton";
 import styles from "./PageLayout.module.css";
 export function useCurrentUser() {
   return useApi("/user");
@@ -44,8 +46,15 @@ export default function PageLayout({
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link href="/" className={styles.logo}>
-            <span className={styles.mark} aria-hidden="true" />
-            Cariri Cultural
+            <Image
+              src="/logo.svg"
+              alt=""
+              width={32}
+              height={32}
+              unoptimized
+              priority
+            />
+            <span>Cariri Cultural</span>
           </Link>
           <nav aria-label="Navegação principal" className={styles.nav}>
             <Link
@@ -89,6 +98,7 @@ export default function PageLayout({
                 Curadoria
               </Link>
             )}
+            <ThemeButton />
           </nav>
         </div>
       </header>

@@ -21,7 +21,7 @@ const scenes = {
       <path className={styles.line} strokeWidth="3" d="M-5 22Q160 78 325 22" />
       <path
         className={styles.accent}
-        d="M14 30l30 9-5 40-13-11-16 5zM66 44l31 5-2 41-15-10-15 7zM122 52h31v41l-15-10-16 10zM178 52l31-3 2 41-16-8-15 11zM232 46l30-7 6 40-16-5-14 11zM284 35l28-10 8 39-16-4-13 13z"
+        d="M2 25l30 10-6 40-13-12-16 4zM48 40l31 6-3 41-15-11-15 7zM96 48l31 3-1 41-15-10-16 9zM145 50h31v41l-15-10-16 10zM194 51l31-3 1 41-16-8-15 11zM242 45l31-6 4 40-16-5-14 12zM289 34l29-10 8 40-16-4-13 13z"
       />
       <path
         className={styles.ink}
@@ -37,7 +37,7 @@ const scenes = {
       <path
         className={styles.line}
         strokeWidth="8"
-        d="M168 130l84-50M152 130L68 80"
+        d="M150 134l74-44M178 138l74-44"
       />
     </>
   ),

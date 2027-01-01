@@ -173,19 +173,16 @@
     grid-template-columns: 1fr;
     gap: 12px;
   }
-  .media {
-    aspect-ratio: 16 / 9;
-  }
-  /* Sem foto não há o que ver: o desenho vira uma faixa ao lado do texto. */
-  .withoutPhoto {
+  /* Todos do mesmo tamanho, com ou sem foto: a imagem é uma faixa ao lado. */
+  .card {
     flex-direction: row;
   }
-  .withoutPhoto .media {
-    flex: 0 0 88px;
+  .media {
+    flex: 0 0 96px;
     aspect-ratio: auto;
     border-bottom: 0;
   }
-  .withoutPhoto .content {
+  .content {
     padding: 14px;
   }
   .filters {

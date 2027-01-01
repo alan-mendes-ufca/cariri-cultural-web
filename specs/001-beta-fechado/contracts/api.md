@@ -92,6 +92,8 @@ Para quem tem `read:place:unpublished`, cada item traz também `published_at`, `
 
 `GET /places/[slug]` traz os campos de [`places`](../data-model.md#places), exceto `updated_by`, mais `open_status`, `missing_fields`, `is_outdated` e `upcoming_events`. Rascunho responde 404 a quem não tem `read:place:unpublished`.
 
+`GET /places/[slug]/preview` e `GET /events/[slug]/preview` devolvem um PNG de 1200 × 630 com a foto de capa e a faixa da marca, para a prévia do link. Rascunho e conteúdo sem foto respondem 404.
+
 `POST` e `PATCH` recebem os mesmos campos, todos opcionais no `PATCH`. Publicar é enviar `{ "published": true }`; o servidor preenche `published_at`. Se faltar o mínimo, responde 400 dizendo o quê:
 
 ```json

@@ -266,7 +266,7 @@ export default function Lugar({ initial, origin }) {
     <PageLayout
       title={place?.name || "Lugar"}
       description={place?.summary}
-      image={getPreviewImage(place?.photos?.[0], origin)}
+      image={getPreviewImage("places", place, origin)}
     >
       {(user) => (
         <ApiState request={request}>
