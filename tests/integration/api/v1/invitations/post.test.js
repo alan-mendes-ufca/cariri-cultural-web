@@ -39,10 +39,22 @@ describe("POST /api/v1/invitations", () => {
   });
 
   describe("Curator", () => {
+    test("Creating an invitation", async () => {
+      const curator = await orchestrator.createCurator();
+      const sessionObject = await orchestrator.createSession(curator);
+
+      const response = await postInvitation({}, sessionObject.token);
+
+      expect(response.status).toBe(403);
+    });
+  });
+
+  describe("With `create:invitation`", () => {
     let sessionObject;
 
     beforeAll(async () => {
       const curator = await orchestrator.createCurator();
+      await orchestrator.addFeaturesToUser(curator, ["create:invitation"]);
       sessionObject = await orchestrator.createSession(curator);
     });
 

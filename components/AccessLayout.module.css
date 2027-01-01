@@ -1,41 +1,7 @@
-.presentation {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 490px;
-  border: 1px solid var(--border, #eae2dd);
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--surface, #ffffff);
-}
-.presentationCopy {
-  padding: clamp(24px, 5vw, 56px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 24px;
-}
-.presentationCopy h1 {
-  font-size: 30px;
-  line-height: 36px;
-  max-width: 14ch;
-  margin: 0;
-}
-.presentationCopy p {
-  color: var(--text-secondary, #695955);
-  max-width: 38ch;
-  margin: 0;
-}
-.betaNote {
-  border-top: 1px solid var(--border, #eae2dd);
-  padding-top: 20px;
-  width: 100%;
-  font-size: 14px;
-  line-height: 20px;
-}
 .artwork {
   position: relative;
-  min-height: 280px;
+  min-height: 460px;
+  border-radius: 16px;
   background: #e8c899;
   overflow: hidden;
 }
@@ -64,77 +30,17 @@
 .accessCopy form {
   gap: 20px;
 }
-.accessArt {
-  border-radius: 16px;
-  min-height: 460px;
-}
-.showcase {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.showcase figure {
-  margin: 0;
-  min-width: 0;
-}
-.showcasePhoto {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--border, #eae2dd);
-}
-.showcasePhoto img {
-  object-fit: cover;
-}
-.showcase figcaption {
-  display: grid;
-  gap: 2px;
-  padding-top: 10px;
-}
-.showcase figcaption span {
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--text-secondary, #695955);
-}
-.showcase figcaption small {
-  font-size: 12px;
-  line-height: 16px;
-  padding-top: 4px;
-}
 @media (max-width: 700px) {
-  .showcase {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-  .presentation {
-    grid-template-columns: 1fr;
-    min-height: initial;
-  }
-  .presentationCopy {
-    padding: 28px 22px;
-    gap: 20px;
-  }
-  .presentationCopy h1 {
-    font-size: 26px;
-    line-height: 32px;
-  }
-  .artwork {
-    min-height: 210px;
-  }
-  .presentation .artwork {
-    grid-row: 2;
-  }
   .access {
     grid-template-columns: 1fr;
     gap: 16px;
   }
-  .accessArt {
+  .artwork {
     min-height: 144px;
     max-height: 180px;
     grid-row: 2;
   }
-  .accessArt img {
+  .artwork img {
     object-position: 50% 35%;
   }
   .accessCopy {

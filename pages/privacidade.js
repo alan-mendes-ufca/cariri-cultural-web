@@ -9,28 +9,23 @@ export default function Privacidade() {
         </header>
         <div className={styles.policy}>
           <section>
-            <h2>O que guardamos</h2>
+            <h2>Para consultar</h2>
             <p>
-              Nome de usuário, e-mail, senha protegida e permissões da conta.
-              Guardamos também os dados da sessão, do convite, os relatos que
-              você envia e as datas de criação e atualização da conta.
+              Ver lugares e eventos não exige conta, e não pedimos dados
+              pessoais de quem só consulta.
             </p>
           </section>
           <section>
-            <h2>Por que guardamos</h2>
+            <h2>Para quem administra</h2>
             <p>
-              Esses dados permitem entrar, controlar o acesso ao beta fechado e
-              entender se as pessoas voltam a usar o Cariri Cultural. O e-mail
-              da conta é visível à própria pessoa.
+              Guardamos nome de usuário, e-mail, senha protegida, permissões,
+              sessões e as datas de criação e atualização da conta. Usamos um
+              cookie de sessão para manter a conta conectada.
             </p>
-            <p>Usamos um cookie de sessão para manter sua conta conectada.</p>
-          </section>
-          <section>
-            <h2>Exclusão da conta</h2>
             <p>
-              Se quiser excluir seus dados, fale com quem te convidou e peça a
-              exclusão da conta. As sessões são apagadas e os convites usados e
-              relatos ficam sem identificação pessoal.
+              Cada tentativa de entrar registra o endereço de IP, para barrar
+              quem tenta adivinhar a senha. O registro é apagado depois de 15
+              minutos, na tentativa seguinte.
             </p>
           </section>
         </div>

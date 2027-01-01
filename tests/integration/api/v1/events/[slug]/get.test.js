@@ -19,7 +19,10 @@ beforeAll(async () => {
 describe("GET /api/v1/events/[slug]", () => {
   test("Anonymous user", async () => {
     const { slug } = await orchestrator.createEvent();
-    expect((await getEvent(slug)).status).toBe(403);
+    const draft = await orchestrator.createEvent({ published_at: null });
+
+    expect((await getEvent(slug)).status).toBe(200);
+    expect((await getEvent(draft.slug)).status).toBe(404);
   });
 
   test("Event that is over", async () => {

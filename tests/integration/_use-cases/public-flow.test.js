@@ -3,13 +3,15 @@ import webserver from "infra/webserver.js";
 
 let curatorToken;
 let testerToken;
-let invitationId;
 let reportId;
 
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
   await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
+
+  const tester = await orchestrator.createUser({ username: "testadora" });
+  testerToken = (await orchestrator.createSession(tester)).token;
 
   const curator = await orchestrator.createCurator();
   curatorToken = (await orchestrator.createSession(curator)).token;
@@ -20,45 +22,28 @@ beforeAll(async () => {
   });
 });
 
-describe("Use case: beta flow", () => {
-  test("Curator invites", async () => {
-    const response = await send("POST", "/invitations", {}, curatorToken);
-
-    expect(response.status).toBe(201);
-    invitationId = (await response.json()).id;
-  });
-
-  test("Person creates the account and is already in", async () => {
-    const response = await send("POST", "/users", {
-      invitation_id: invitationId,
-      username: "convidada",
-      email: "convidada@example.com",
-      password: "senhasegura",
-    });
-
-    expect(response.status).toBe(201);
-    testerToken = response.headers
-      .get("set-cookie")
-      .match(/session_id=([^;]+)/)[1];
-
-    const user = await send("GET", "/user", undefined, testerToken);
-    expect((await user.json()).username).toBe("convidada");
-  });
-
-  test("Person finds a place", async () => {
-    const response = await send(
-      "GET",
-      "/places?q=farinha",
-      undefined,
-      testerToken,
-    );
+describe("Use case: public flow", () => {
+  test("Visitor finds a place without an account", async () => {
+    const response = await send("GET", "/places?q=farinha");
 
     expect((await response.json()).map(({ slug }) => slug)).toEqual([
       "casa-de-farinha",
     ]);
+    expect(await getOpeningNote()).toBe("Abre às 8h");
   });
 
-  test("Person reports wrong data, and nothing changes", async () => {
+  test("Visitor cannot change anything", async () => {
+    const attempts = await Promise.all([
+      send("PATCH", "/places/casa-de-farinha", { opening_note: "Outra" }),
+      send("POST", "/places", { name: "Novo" }),
+      send("POST", "/reports", { kind: "feedback", message: "Oi" }),
+      send("POST", "/invitations", {}),
+    ]);
+
+    expect(attempts.map(({ status }) => status)).toEqual([403, 403, 403, 403]);
+  });
+
+  test("Tester reports wrong data, and nothing changes", async () => {
     const response = await send(
       "POST",
       "/reports",
@@ -80,7 +65,7 @@ describe("Use case: beta flow", () => {
     reportId = report.id;
 
     expect(report).toMatchObject({
-      username: "convidada",
+      username: "testadora",
       place: { slug: "casa-de-farinha" },
     });
 
@@ -107,12 +92,7 @@ describe("Use case: beta flow", () => {
 });
 
 async function getOpeningNote() {
-  const response = await send(
-    "GET",
-    "/places/casa-de-farinha",
-    undefined,
-    testerToken,
-  );
+  const response = await send("GET", "/places/casa-de-farinha");
   return (await response.json()).opening_note;
 }
 

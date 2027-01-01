@@ -232,7 +232,7 @@ function Place({ user }) {
       {request.data && (
         <Details
           place={request.data}
-          canEdit={user.features.includes("update:place")}
+          canEdit={user?.features.includes("update:place")}
         />
       )}
     </ApiState>
@@ -240,8 +240,6 @@ function Place({ user }) {
 }
 export default function Lugar() {
   return (
-    <PageLayout title="Lugar" access="account">
-      {(user) => <Place user={user} />}
-    </PageLayout>
+    <PageLayout title="Lugar">{(user) => <Place user={user} />}</PageLayout>
   );
 }

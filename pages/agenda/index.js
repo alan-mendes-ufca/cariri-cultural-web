@@ -150,7 +150,7 @@ function Agenda() {
 }
 export default function AgendaPage() {
   return (
-    <PageLayout title="Agenda" access="account">
+    <PageLayout title="Agenda">
       <Agenda />
     </PageLayout>
   );

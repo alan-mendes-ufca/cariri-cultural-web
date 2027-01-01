@@ -2,7 +2,7 @@
 
 Catálogo de lugares e agenda de eventos do Cariri, com informação verificada para a pessoa decidir aonde ir.
 
-**Situação**: contas, convites, lugares, agenda, relatos e curadoria funcionam em desenvolvimento. Faltam a publicação na internet e o conteúdo verificado para o beta fechado com pessoas próximas.
+**Situação**: no ar em [cariri-cultural-web.vercel.app](https://cariri-cultural-web.vercel.app). A consulta é pública, e só a curadoria tem conta.
 
 ## Documentação
 
@@ -15,12 +15,26 @@ O projeto usa Spec-Driven Development com o [Spec Kit](https://github.com/github
 | [Plano](specs/001-beta-fechado/plan.md) | Com que tecnologia e em que estrutura? |
 | [Decisões técnicas](specs/001-beta-fechado/research.md) | Por que assim, e o que foi descartado? |
 | [Decisões de produto](docs/adr/0001-catalogo-com-curadoria-propria.md) | Quem preenche o catálogo, e por quê? |
+| [Acesso público](docs/adr/0002-consulta-publica-sem-conta.md) | Quem pode ver o quê, e por que os convites estão desligados? |
 | [Modelo de dados](specs/001-beta-fechado/data-model.md) | Que tabelas, regras e consultas? |
 | [API](specs/001-beta-fechado/contracts/api.md) e [telas](specs/001-beta-fechado/contracts/ui.md) | O que cada rota e cada tela entregam? |
 | [Validação](specs/001-beta-fechado/quickstart.md) | Como conferir cada história e quando convidar? |
 | [Tarefas](specs/001-beta-fechado/tasks.md) | O que fazer agora? |
 
 A pesquisa com usuários e as regras do domínio ficam na [wiki](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki).
+
+## Produção
+
+A aplicação fica na Vercel, e o banco, no Neon, os dois em São Paulo.
+
+- **Merge na `main`** aplica as migrations e publica. Se uma migration falhar, a versão anterior continua no ar.
+- **Push em um pull request** gera um endereço de teste, com uma cópia do banco. As migrations não rodam nele: um pull request que muda o banco não funciona por completo no endereço de teste.
+
+Para rodar um script no banco de produção, crie `.env.neon.local`, que o Git ignora, com `NODE_ENV=production`, `POSTGRES_HOST`, `POSTGRES_USER`, `POSTGRES_PASSWORD` e `POSTGRES_DB`. Os valores estão no painel do Neon. Por exemplo:
+
+```bash
+node --env-file=.env.neon.local infra/scripts/import-events.js
+```
 
 ## Como trabalhar
 

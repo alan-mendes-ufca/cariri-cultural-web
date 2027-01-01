@@ -1,6 +1,8 @@
 // Sem nenhum `import`, para que os scripts de `infra/scripts/` também o usem.
 
-const anonymous = ["create:session", "read:invitation", "create:user"];
+// O catálogo é público. Os convites estão desligados (docs/adr/0002): ninguém tem
+// `create:invitation`, `read:invitation`, `read:invitation:all` nem `create:user`.
+const anonymous = ["create:session", "read:place", "read:event"];
 
 const tester = [
   "create:session",
@@ -22,8 +24,6 @@ const curator = [
   "read:event:unpublished",
   "read:report",
   "update:report",
-  "create:invitation",
-  "read:invitation:all",
   "update:user:others",
   "create:migration",
   "read:migration",

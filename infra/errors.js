@@ -4,8 +4,7 @@ export class InternalServerError extends Error {
       cause,
     });
     this.name = "InternalServerError";
-    this.action =
-      "Tente de novo em instantes. Se continuar, avise quem te convidou.";
+    this.action = "Tente de novo em instantes.";
     this.statusCode = statusCode || 500;
   }
 
@@ -111,6 +110,26 @@ export class UnauthorizedError extends Error {
     this.name = "UnauthorizedError";
     this.action = action || "Faça novamente o login para continuar.";
     this.statusCode = 401;
+  }
+
+  toJSON() {
+    return {
+      name: this.name,
+      message: this.message,
+      action: this.action,
+      status_code: this.statusCode,
+    };
+  }
+}
+
+export class TooManyRequestsError extends Error {
+  constructor({ cause, message, action }) {
+    super(message || "Foram pedidos demais em pouco tempo.", {
+      cause,
+    });
+    this.name = "TooManyRequestsError";
+    this.action = action || "Espere alguns minutos e tente novamente.";
+    this.statusCode = 429;
   }
 
   toJSON() {

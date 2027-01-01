@@ -1,17 +1,14 @@
-import { useEffect } from "react";
 import { useRouter } from "next/router";
-import PageLayout, { useCurrentUser } from "components/PageLayout";
-import { Presentation } from "components/AccessLayout";
+import PageLayout from "components/PageLayout";
 import ReportButton from "components/ReportButton";
 import Banner from "components/Banner";
-import useApi, { loginPath } from "components/useApi";
-import ApiState, { ApiError } from "components/ApiState";
+import useApi from "components/useApi";
+import ApiState from "components/ApiState";
 import Button from "components/ui/Button";
 import TextField from "components/ui/TextField";
 import Select from "components/ui/Select";
 import FilterToggle from "components/ui/FilterToggle";
 import EmptyState from "components/ui/EmptyState";
-import Skeleton from "components/ui/Skeleton";
 import PlaceCard from "components/PlaceCard";
 import { cities, categories, prices } from "components/placeOptions";
 import styles from "components/PlaceCard.module.css";
@@ -165,24 +162,9 @@ function Places() {
   );
 }
 export default function Home() {
-  const session = useCurrentUser();
-  const router = useRouter();
-  const anonymous = session.error?.status === 403;
-  useEffect(() => {
-    if (session.expired && router.isReady)
-      router.replace(loginPath(router.asPath));
-  }, [session.expired, router]);
   return (
     <PageLayout wide>
-      {session.loading || session.expired ? (
-        <Skeleton />
-      ) : session.data && !session.error ? (
-        <Places />
-      ) : session.error && !anonymous ? (
-        <ApiError error={session.error} retry={session.mutate} />
-      ) : (
-        <Presentation />
-      )}
+      <Places />
     </PageLayout>
   );
 }

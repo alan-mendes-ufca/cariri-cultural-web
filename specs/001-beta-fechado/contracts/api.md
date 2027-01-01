@@ -13,17 +13,20 @@ Base `/api/v1`. Toda rota segue a ordem do clone-tabnews: `createRouter()` → `
 | 403 | Sem a feature necessária |
 | 404 | Não existe, ou a pessoa não pode saber que existe |
 | 405 | Método não aceito pela rota |
+| 429 | Mais de 10 tentativas de login do mesmo IP em 15 minutos |
 | 500 | Falha inesperada, sem detalhe técnico na resposta |
 
 ## Features
 
 | Papel | Features |
 | :--- | :--- |
-| Anônimo | `create:session`, `read:invitation`, `create:user` |
+| Anônimo | `create:session`, `read:place`, `read:event` |
 | Testador | `create:session`, `read:session`, `read:user`, `update:user`, `read:place`, `read:event`, `create:report` |
-| Curador | As do testador, mais: `create:place`, `update:place`, `read:place:unpublished`, `create:event`, `update:event`, `read:event:unpublished`, `read:report`, `update:report`, `create:invitation`, `read:invitation:all`, `update:user:others`, `create:migration`, `read:migration`, `read:status:all` |
+| Curador | As do testador, mais: `create:place`, `update:place`, `read:place:unpublished`, `create:event`, `update:event`, `read:event:unpublished`, `read:report`, `update:report`, `update:user:others`, `create:migration`, `read:migration`, `read:status:all` |
 
-Os três conjuntos são constantes em `models/features.js`. Todo usuário nasce testador. `infra/scripts/make-curator.js <email>` acrescenta as features de curador.
+Os três conjuntos são constantes em `models/features.js`. `infra/scripts/create-curator.js <email> <usuário>` cria a conta de quem administra, ou redefine a senha dela.
+
+`create:invitation`, `read:invitation`, `read:invitation:all` e `create:user` não pertencem a nenhum papel: os convites estão [desligados](../../../docs/adr/0002-consulta-publica-sem-conta.md).
 
 ## Rotas
 
@@ -122,10 +125,10 @@ Para quem tem `read:event:unpublished`, cada item traz também `published_at`, `
 
 Além do caminho feliz e da validação, cada rota precisa de um teste para:
 
-- anônimo recebe 403 em `/places`, `/events` e `/reports`;
+- anônimo consulta `/places` e `/events` sem ver rascunhos, e recebe 403 em `/reports`, `/invitations` e `/users`;
 - testador recebe 403 ao criar ou editar, e 404 ao abrir rascunho;
 - a resposta de `/users/[username]` nunca traz `email` nem `password`;
 - convite usado não cria uma segunda conta; falha no cadastro não queima o convite;
 - os casos de "aberto agora" do [modelo de dados](../data-model.md#aberto-agora), como teste de unidade.
 
-Um teste de fluxo em `tests/integration/_use-cases/` percorre: curador convida → pessoa cria a conta → busca um lugar → envia um relato → curador corrige e resolve.
+Um teste de fluxo em `tests/integration/_use-cases/` percorre: visitante busca um lugar sem conta e não consegue alterar nada → testador envia um relato → curador corrige e resolve.

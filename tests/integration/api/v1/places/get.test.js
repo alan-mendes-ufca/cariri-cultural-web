@@ -1,3 +1,4 @@
+import database from "infra/database.js";
 import orchestrator from "tests/orchestrator.js";
 import webserver from "infra/webserver.js";
 
@@ -32,16 +33,28 @@ beforeAll(async () => {
 
 describe("GET /api/v1/places", () => {
   describe("Anonymous user", () => {
-    test("Listing places", async () => {
+    test("Listing places, without drafts", async () => {
+      const published = await orchestrator.createPlace();
+      await orchestrator.createPlace({ published_at: null });
+
       const response = await fetch(`${webserver.origin}/api/v1/places`);
 
+      expect(response.status).toBe(200);
+
+      const responseBody = await response.json();
+
+      expect(responseBody.map(({ slug }) => slug)).toEqual([published.slug]);
+      expect(responseBody[0]).not.toHaveProperty("missing_fields");
+
+      await database.query("DELETE FROM places;");
+    });
+
+    test("With `unpublished=true`", async () => {
+      const response = await fetch(
+        `${webserver.origin}/api/v1/places?unpublished=true`,
+      );
+
       expect(response.status).toBe(403);
-      expect(await response.json()).toEqual({
-        name: "ForbiddenError",
-        message: "Você não possui permissão para executar esta ação.",
-        action: "Entre com uma conta que tenha acesso e tente novamente.",
-        status_code: 403,
-      });
     });
   });
 

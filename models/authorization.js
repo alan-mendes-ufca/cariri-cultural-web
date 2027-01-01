@@ -9,6 +9,12 @@ const availableFeatures = new Set([
   // Usadas só em `filterOutput`; nenhum papel precisa tê-las.
   "read:user:self",
   "read:status",
+
+  // Convites desligados: as rotas existem, mas nenhum papel chega a elas.
+  "create:invitation",
+  "read:invitation",
+  "read:invitation:all",
+  "create:user",
 ]);
 
 function can(user, feature, resource) {
