@@ -2,10 +2,16 @@ import invitation from "models/invitation.js";
 import orchestrator from "tests/orchestrator.js";
 import webserver from "infra/webserver.js";
 
+let readerToken;
+
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
   await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
+
+  const reader = await orchestrator.createUser();
+  await orchestrator.addFeaturesToUser(reader, ["read:invitation"]);
+  readerToken = (await orchestrator.createSession(reader)).token;
 });
 
 const invalidInvitationError = {
@@ -17,6 +23,18 @@ const invalidInvitationError = {
 
 describe("GET /api/v1/invitations/[id]", () => {
   describe("Anonymous user", () => {
+    test("With valid invitation", async () => {
+      const createdInvitation = await orchestrator.createInvitation();
+
+      const response = await fetch(
+        `${webserver.origin}/api/v1/invitations/${createdInvitation.id}`,
+      );
+
+      expect(response.status).toBe(403);
+    });
+  });
+
+  describe("With `read:invitation`", () => {
     test("With valid invitation", async () => {
       const createdInvitation = await orchestrator.createInvitation({
         note: "Só a curadoria vê",
@@ -91,5 +109,7 @@ describe("GET /api/v1/invitations/[id]", () => {
 });
 
 async function getInvitation(id) {
-  return await fetch(`${webserver.origin}/api/v1/invitations/${id}`);
+  return await fetch(`${webserver.origin}/api/v1/invitations/${id}`, {
+    headers: { Cookie: `session_id=${readerToken}` },
+  });
 }

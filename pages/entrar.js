@@ -48,7 +48,7 @@ export default function Entrar() {
         <Button type="submit" disabled={busy}>
           {busy ? "Entrando…" : "Entrar"}
         </Button>
-        <p className="formNote">Esqueceu a senha? Fale com quem te convidou.</p>
+        <p className="formNote">Só quem administra o site precisa entrar.</p>
       </form>
     </AccessLayout>
   );

@@ -37,7 +37,9 @@ export default function useApi(path, options = {}) {
   const { data, error } = result;
   return {
     ...result,
-    loading: Boolean(path && !data && !error),
+    // Sem `path`, a página ainda não sabe o próprio endereço: também é espera.
+    // Se não fosse, o HTML do servidor mostraria uma lista vazia.
+    loading: !data && !error,
     empty: Array.isArray(data) && data.length === 0,
     expired: error?.status === 401,
   };

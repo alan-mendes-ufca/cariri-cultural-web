@@ -5,7 +5,6 @@ const sections = [
   ["/curadoria", "Lugares"],
   ["/curadoria/eventos", "Eventos"],
   ["/curadoria/relatos", "Relatos"],
-  ["/curadoria/convites", "Convites"],
 ];
 export default function CurationNav() {
   const { pathname } = useRouter();

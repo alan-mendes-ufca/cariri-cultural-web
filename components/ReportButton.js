@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCurrentUser } from "./PageLayout";
 import ReportDialog from "./ReportDialog";
 import Button from "./ui/Button";
 export default function ReportButton({
@@ -9,6 +10,9 @@ export default function ReportButton({
   const [open, setOpen] = useState(false);
   // Muda a cada abertura, para o formulário começar limpo.
   const [attempt, setAttempt] = useState(0);
+  const user = useCurrentUser();
+  // Sem conta, a API recusa o relato.
+  if (user.error || !user.data?.features.includes("create:report")) return null;
   return (
     <>
       <Button

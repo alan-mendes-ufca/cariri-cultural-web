@@ -22,8 +22,7 @@
     "lint:eslint:check": "eslint . --max-warnings 0",
     "prepare": "husky",
     "commit": "cz",
-    "invitation:create": "node --env-file=.env.development infra/scripts/create-invitation.js",
-    "curator:add": "node --env-file=.env.development infra/scripts/make-curator.js",
+    "curator:add": "node --env-file=.env.development infra/scripts/create-curator.js",
     "seed:dev": "node --env-file=.env.development infra/scripts/seed-dev.js",
     "places:import": "node --env-file=.env.development infra/scripts/import-places.js",
     "events:import": "node --env-file=.env.development infra/scripts/import-events.js"

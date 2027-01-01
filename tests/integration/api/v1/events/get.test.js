@@ -33,7 +33,16 @@ describe("GET /api/v1/events", () => {
   });
 
   test("Anonymous user", async () => {
-    expect((await getEvents()).status).toBe(403);
+    const published = await orchestrator.createEvent();
+    await orchestrator.createEvent({ published_at: null });
+
+    const response = await getEvents();
+
+    expect(response.status).toBe(200);
+    expect((await response.json()).map(({ slug }) => slug)).toEqual([
+      published.slug,
+    ]);
+    expect((await getEvents("?unpublished=true")).status).toBe(403);
   });
 
   test("Empty list", async () => {

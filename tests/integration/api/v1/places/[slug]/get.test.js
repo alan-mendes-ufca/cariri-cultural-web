@@ -31,7 +31,17 @@ describe("GET /api/v1/places/[slug]", () => {
 
       const response = await getPlace(createdPlace.slug);
 
-      expect(response.status).toBe(403);
+      expect(response.status).toBe(200);
+      expect((await response.json()).slug).toBe(createdPlace.slug);
+    });
+
+    test("With draft", async () => {
+      const draft = await orchestrator.createPlace({ published_at: null });
+
+      const response = await getPlace(draft.slug);
+
+      expect(response.status).toBe(404);
+      expect(await response.json()).toEqual(placeNotFoundError);
     });
   });
 

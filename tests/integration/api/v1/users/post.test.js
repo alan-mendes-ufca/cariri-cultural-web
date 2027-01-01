@@ -9,10 +9,16 @@ import user from "models/user.js";
 import orchestrator from "tests/orchestrator.js";
 import webserver from "infra/webserver.js";
 
+let creatorToken;
+
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
   await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
+
+  const creator = await orchestrator.createUser();
+  await orchestrator.addFeaturesToUser(creator, ["create:user"]);
+  creatorToken = (await orchestrator.createSession(creator)).token;
 });
 
 const invalidInvitationError = {
@@ -24,6 +30,29 @@ const invalidInvitationError = {
 
 describe("POST /api/v1/users", () => {
   describe("Anonymous user", () => {
+    test("With valid invitation and valid data", async () => {
+      const createdInvitation = await orchestrator.createInvitation();
+
+      const response = await fetch(`${webserver.origin}/api/v1/users`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          invitation_id: createdInvitation.id,
+          username: "semconvite",
+          email: "semconvite@curso.dev",
+          password: "senha123",
+        }),
+      });
+
+      expect(response.status).toBe(403);
+
+      const invitationInDatabase = await findInvitation(createdInvitation.id);
+
+      expect(invitationInDatabase.used_at).toBeNull();
+    });
+  });
+
+  describe("With `create:user`", () => {
     test("With valid invitation and valid data", async () => {
       const createdInvitation = await orchestrator.createInvitation();
 
@@ -301,12 +330,12 @@ describe("POST /api/v1/users", () => {
   });
 });
 
-async function postUser(body, sessionToken) {
+async function postUser(body, sessionToken = creatorToken) {
   return await fetch(`${webserver.origin}/api/v1/users`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      ...(sessionToken && { Cookie: `session_id=${sessionToken}` }),
+      Cookie: `session_id=${sessionToken}`,
     },
     body: JSON.stringify(body),
   });

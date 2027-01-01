@@ -20,7 +20,7 @@ export default function PageLayout({
   const session = useCurrentUser();
   const user = session.error ? undefined : session.data;
   const anonymous = [401, 403].includes(session.error?.status);
-  const curator = user?.features.includes("read:invitation:all");
+  const curator = user?.features.includes("update:place");
   const redirect = access !== "public" && anonymous;
   useEffect(() => {
     if (redirect && router.isReady) router.replace(loginPath(router.asPath));
@@ -39,29 +39,29 @@ export default function PageLayout({
             <span className={styles.mark} aria-hidden="true" />
             Cariri Cultural
           </Link>
-          {user ? (
-            <nav aria-label="Navegação principal" className={styles.nav}>
-              <Link
-                href="/"
-                className={styles.navItem}
-                aria-current={
-                  router.pathname === "/" ||
-                  router.pathname.startsWith("/lugares/")
-                    ? "page"
-                    : undefined
-                }
-              >
-                Lugares
-              </Link>
-              <Link
-                href="/agenda"
-                className={styles.navItem}
-                aria-current={
-                  router.pathname.startsWith("/agenda") ? "page" : undefined
-                }
-              >
-                Agenda
-              </Link>
+          <nav aria-label="Navegação principal" className={styles.nav}>
+            <Link
+              href="/"
+              className={styles.navItem}
+              aria-current={
+                router.pathname === "/" ||
+                router.pathname.startsWith("/lugares/")
+                  ? "page"
+                  : undefined
+              }
+            >
+              Lugares
+            </Link>
+            <Link
+              href="/agenda"
+              className={styles.navItem}
+              aria-current={
+                router.pathname.startsWith("/agenda") ? "page" : undefined
+              }
+            >
+              Agenda
+            </Link>
+            {user && (
               <Link
                 href="/conta"
                 className={styles.navItem}
@@ -69,25 +69,19 @@ export default function PageLayout({
               >
                 Conta
               </Link>
-              {curator && (
-                <Link
-                  href="/curadoria"
-                  className={styles.navItem}
-                  aria-current={
-                    router.pathname.startsWith("/curadoria")
-                      ? "page"
-                      : undefined
-                  }
-                >
-                  Curadoria
-                </Link>
-              )}
-            </nav>
-          ) : (
-            <Link href="/entrar" className={styles.signIn}>
-              Entrar <span aria-hidden="true">↗</span>
-            </Link>
-          )}
+            )}
+            {curator && (
+              <Link
+                href="/curadoria"
+                className={styles.navItem}
+                aria-current={
+                  router.pathname.startsWith("/curadoria") ? "page" : undefined
+                }
+              >
+                Curadoria
+              </Link>
+            )}
+          </nav>
         </div>
       </header>
       <main
@@ -111,7 +105,10 @@ export default function PageLayout({
       <div className={styles.bunting} aria-hidden="true" />
       <footer className={styles.footer}>
         <span>Cariri Cultural</span>
-        <Link href="/privacidade">Privacidade</Link>
+        <div className={styles.footerLinks}>
+          <Link href="/privacidade">Privacidade</Link>
+          {anonymous && <Link href="/entrar">Entrar</Link>}
+        </div>
       </footer>
     </div>
   );

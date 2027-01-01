@@ -126,7 +126,7 @@ function EventDetails({ user }) {
       {request.data && (
         <Details
           event={request.data}
-          canEdit={user.features.includes("update:event")}
+          canEdit={user?.features.includes("update:event")}
         />
       )}
     </ApiState>
@@ -134,7 +134,7 @@ function EventDetails({ user }) {
 }
 export default function Evento() {
   return (
-    <PageLayout title="Evento" access="account">
+    <PageLayout title="Evento">
       {(user) => <EventDetails user={user} />}
     </PageLayout>
   );

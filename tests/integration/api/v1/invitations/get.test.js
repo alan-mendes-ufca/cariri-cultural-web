@@ -28,12 +28,13 @@ describe("GET /api/v1/invitations", () => {
     });
   });
 
-  describe("Curator", () => {
+  describe("With `read:invitation:all`", () => {
     test("With open and used invitations", async () => {
       await orchestrator.clearDatabase();
       await orchestrator.runPendingMigrations();
 
       const curator = await orchestrator.createCurator();
+      await orchestrator.addFeaturesToUser(curator, ["read:invitation:all"]);
       const sessionObject = await orchestrator.createSession(curator);
 
       const usedInvitation = await orchestrator.createInvitation({
