@@ -1,0 +1,464 @@
+[
+  {
+    "verified_at": null,
+    "description": "O museu reúne peças colecionadas por José Nogueira de Melo. Está instalado em um casarão de 1908 e possui acervo de cerca de 800 objetos.",
+    "latitude": -7.041226638573037,
+    "longitude": -39.28457456896903,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+    "opening_hours": null,
+    "opening_note": "O cadastro indica segundas e quintas, mas não especifica os horários; demais dias mediante agendamento.",
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita segundo cadastro Ibram.",
+    "service_format": null,
+    "menu_url": null,
+    "rules": "Visita mediada somente mediante agendamento.",
+    "accessibility": "O cadastro informa que não possui infraestrutura para pessoas com dificuldade de locomoção nem para deficiência auditiva ou visual.",
+    "safety": null,
+    "photo_candidates": [],
+    "status": "novo",
+    "slug": "museu-jose-nogueira-de-melo",
+    "name": "Museu José Nogueira de Melo",
+    "city": "Caririaçu",
+    "category": "cultura",
+    "summary": "Acervo de arte e objetos históricos em um casarão construído em 1908.",
+    "address": "Rua Carlos Morais, 485, Centro",
+    "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+    "keywords": ["museu", "história", "arte", "acervo", "casarão"],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "Rua Carlos Morais 485 Centro",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "casarão antigo, construído em 1908",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "latitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "-7.041226638573037 , -39.28457456896903",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "longitude",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "-7.041226638573037 , -39.28457456896903",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "Museu José Nogueira de Melo",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "Nos demais dias mediante agendamento.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_level",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "rules",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "Sim, SOMENTE mediante agendamento",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "accessibility",
+        "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+        "excerpt": "NÃO POSSUI",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "Cadastro atualizado em 16/09/2026: status aberto. E-mail público museujosendemelo@gmail.com; telefone cadastral placeholder 000000000, não usar. Confirmar horários exatos."
+    ]
+  },
+  {
+    "verified_at": null,
+    "description": "O espaço guarda peças antigas e fotografias. É administrado no âmbito da cultura municipal.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+    "opening_hours": null,
+    "opening_note": "Cadastro municipal indica seg–sex 8h–14h; registro histórico de 2022, confirmar funcionamento de visitação.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "photo_candidates": [],
+    "status": "novo",
+    "slug": "centro-cultural-maria-marieta-pereira-gomes",
+    "name": "Centro Cultural Maria Marieta Pereira Gomes",
+    "city": "Farias Brito",
+    "category": "cultura",
+    "summary": "Equipamento cultural municipal com exposição de objetos e fotografias da memória local.",
+    "address": "Rua Dr. Raimundo Alves Bezerra, s/n, Centro",
+    "source": "Mapa Cultural do Ceará — https://mapacultural.secult.ce.gov.br/espaco/5562/",
+    "keywords": [
+      "centro cultural",
+      "museu",
+      "fotografias",
+      "memória",
+      "história"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+        "excerpt": "Rua Dr. Raimundo Alves Bezerra, S/N , Centro",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+        "excerpt": "várias peças usadas nos tempos de outrora",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+        "excerpt": "Centro Cultural Maria Marieta Pereira Gomes",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+        "excerpt": "Segunda a sexta-feira das 08h às 14:00h",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "Fonte oficial Mapa Cultural tem histórico de 26/01/2022; edital municipal de 2025 confirma local: https://www.fariasbrito.ce.gov.br/wp-content/uploads/2025/07/EDITAL-DE-CONVOCACAO-No-001.2025-EDITAL-No-002.2025.pdf. Não usar horário de concurso como visitação. E-mail público cultura@fariasbrito.ce.gov.br. Telefone da secretaria (88) 98192-1638 no https://mapacultural.secult.ce.gov.br/agente/16859/; não atribuir ao museu. Confirmar entrada e recursos de acessibilidade."
+    ]
+  },
+  {
+    "verified_at": null,
+    "description": "Igreja matriz vinculada à Paróquia Santo Antônio. A Diocese registra a tradição da festa do Bom Jesus dos Passos na cidade.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835551906",
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "photo_candidates": [
+      {
+        "alt": "Fachada da Igreja Matriz de Santo Antônio em Jardim",
+        "credit": "Fabiobarros",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_matriz_de_jardim_-_ceara.jpg"
+      },
+      {
+        "alt": "Registro da Igreja Matriz de Santo Antônio em Jardim",
+        "credit": "Mars8686",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paroquia_Santo_Antonio_Jardim_Cear%C3%A1.jpg"
+      }
+    ],
+    "status": "novo",
+    "slug": "igreja-matriz-santo-antonio-jardim",
+    "name": "Igreja Matriz de Santo Antônio",
+    "city": "Jardim",
+    "category": "fe",
+    "summary": "Templo da Paróquia Santo Antônio de Jardim, ligado à tradição religiosa da cidade.",
+    "address": "Rua Padre Miguel Coelho, 9",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+    "keywords": ["igreja", "matriz", "santo antônio", "fé"],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+        "excerpt": "Rua Pe. Miguel Coelho, 9",
+        "published_at": "2014-05-29",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "phone",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+        "excerpt": "(88) 3555-1906",
+        "published_at": "2014-05-29",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+        "excerpt": "Paróquia Santo Antonio – Jardim",
+        "published_at": "2014-05-29",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://diocesedecrato.org/festa-de-bom-jesus-dos-passos-jardim-2019/",
+        "excerpt": "Procissão saindo da Igreja Matriz.",
+        "published_at": "2019-01-01",
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "Página diocesana antiga, mas o perfil recente de diácono corrobora atividade da paróquia: https://diocesedecrato.org/diac-jose-cleuton-alves-de-oliveira-sobrinho/. Confirmar horários de visitação, sem presumir gratuidade. Fotos anteriores a 2020; usar crédito e licença sem sugerir estado recente.",
+      "Sugestão já existente no arquivo de pesquisa anterior, revalidada nesta rodada; ainda não consta no catálogo de 28 registros."
+    ]
+  },
+  {
+    "verified_at": null,
+    "description": "O cadastro nacional identifica um museu municipal de temática histórica, aberto em 2006.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": "O cadastro de 2024 informava entrada gratuita; reconfirmar antes da publicação.",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "photo_candidates": [],
+    "status": "novo",
+    "slug": "museu-historico-municipal-joaquim-pereira-neves",
+    "name": "Museu Histórico Municipal Joaquim Pereira Neves",
+    "city": "Jardim",
+    "category": "cultura",
+    "summary": "Museu municipal dedicado à história de Jardim.",
+    "address": "Rua Padre Miguel Coelho, 43, Centro",
+    "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+    "keywords": ["museu", "história", "memória", "jardim"],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Rua Padre Miguel Coelho 43 Centro",
+        "published_at": "2024-03-26",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Ano de abertura 2006",
+        "published_at": "2024-03-26",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "Museu Histórico Municipal Joaquim Pereira Neves",
+        "published_at": "2024-03-26",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_note",
+        "url": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+        "excerpt": "A entrada ao museu é cobrada? Não",
+        "published_at": "2024-03-26",
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "Cadastro oficial não atualizado desde 26/03/2024; informa aberto e sem cobrança. Manter rascunho até confirmar operação em 2027, preço e horário. Telefone aparece sem dígito adicional; não transformar em número atual.",
+      "Sugestão já existente no arquivo de pesquisa anterior, revalidada nesta rodada; ainda não consta no catálogo de 28 registros.",
+      "Coordenadas do cadastro coincidem com as de outro museu na mesma rua; omitidas até confirmação da localização exata."
+    ]
+  },
+  {
+    "verified_at": null,
+    "description": "O geossítio integra áreas protegidas pelo município e pelo estado, com quedas d'água sobre rochas sedimentares.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://geoparkararipe.urca.br/?page_id=1694",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "photo_candidates": [
+      {
+        "alt": "Queda d'água sobre formações rochosas em Missão Velha",
+        "credit": "MacioFeitosa",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha.jpg"
+      },
+      {
+        "alt": "Registro da Cachoeira de Missão Velha em formato vertical",
+        "credit": "MacioFeitosa",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha4.jpg"
+      }
+    ],
+    "status": "novo",
+    "slug": "geossitio-cachoeira-de-missao-velha",
+    "name": "Geossítio Cachoeira de Missão Velha",
+    "city": "Missão Velha",
+    "category": "natureza",
+    "summary": "Quedas d'água do Rio Salgado em área de valor geológico e histórico.",
+    "address": "Sítio Cachoeira, a 3 km da sede de Missão Velha",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1694",
+    "keywords": [
+      "geossítio",
+      "cachoeira",
+      "rio salgado",
+      "geopark",
+      "natureza"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1694",
+        "excerpt": "Localizado no Sítio Cachoeira, a 3km da sede",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://geoparkararipe.urca.br/?page_id=1694",
+        "excerpt": "Geossítio Cachoeira de Missão Velha",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1694",
+        "excerpt": "Parque Natural Municipal da Cachoeira de Missão Velha/Bioparque",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "Condições de acesso, horário, preço e normas de segurança não verificadas. Não recomendar banho nem acesso irrestrito. Fotos de 2015 retratam o atrativo, não as condições atuais da água.",
+      "Sugestão já existente no arquivo de pesquisa anterior, revalidada nesta rodada; ainda não consta no catálogo de 28 registros."
+    ]
+  },
+  {
+    "verified_at": null,
+    "description": "A erosão expõe camadas sedimentares com vestígios fossilizados de árvores muito antigas, importantes para a paleontologia.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://geoparkararipe.urca.br/?page_id=1714",
+    "opening_hours": null,
+    "opening_note": "Confirmar disponibilidade e visitação com gestão do Geopark; há referência antiga de visita com agendamento.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "photo_candidates": [],
+    "status": "novo",
+    "slug": "geossitio-floresta-petrificada-do-cariri",
+    "name": "Geossítio Floresta Petrificada do Cariri",
+    "city": "Missão Velha",
+    "category": "natureza",
+    "summary": "Geossítio com rochas sedimentares e troncos fósseis de antigas florestas.",
+    "address": "Sítio Olho D’água Comprido, localidade Grota Funda, a 6 km a sudeste da sede",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1714",
+    "keywords": [
+      "geossítio",
+      "fósseis",
+      "paleontologia",
+      "floresta",
+      "geopark"
+    ],
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://geoparkararipe.urca.br/?page_id=1714",
+        "excerpt": "Sítio Olho D’água Comprido",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://geoparkararipe.urca.br/?page_id=1714",
+        "excerpt": "Geossítio Floresta Petrificada",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://geoparkararipe.urca.br/?page_id=1714",
+        "excerpt": "fragmentos de troncos petriﬁcados",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://geoparkararipe.urca.br/?p=3260",
+        "excerpt": "só podem ser visitados com agendamento",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "review_notes": [
+      "A referência sobre agendamento é anterior a 2020; conferir regra atual, trajeto e autorização antes de publicar. Não afirmar acesso livre nem inventar preço, horário ou segurança.",
+      "Sugestão já existente no arquivo de pesquisa anterior, revalidada nesta rodada; ainda não consta no catálogo de 28 registros."
+    ]
+  }
+]

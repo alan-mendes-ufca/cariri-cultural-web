@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "centro-cultural-banco-do-nordeste-cariri",
+    "alt": "Centro Cultural Banco do Nordeste em Juazeiro do Norte em registro de 2006",
+    "credit": "Allan Patrick",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_Banco_do_Nordeste_(Juazeiro).jpg",
+    "bytes": 956467,
+    "width": 1704,
+    "height": 2272,
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_delivered": "fotos/centro-cultural-banco-do-nordeste-cariri-01.jpg",
+    "path": "/photos/centro-cultural-banco-do-nordeste-cariri-01.webp"
+  },
+  {
+    "alt": "Fachada da Igreja Matriz de Santo Antônio em Jardim",
+    "credit": "Fabiobarros",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_matriz_de_jardim_-_ceara.jpg",
+    "slug": "igreja-matriz-santo-antonio-jardim",
+    "bytes": 4088908,
+    "width": 4896,
+    "height": 3672,
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_delivered": "fotos/igreja-matriz-santo-antonio-jardim-01.jpg",
+    "path": "/photos/igreja-matriz-santo-antonio-jardim-01.webp"
+  },
+  {
+    "alt": "Registro da Igreja Matriz de Santo Antônio em Jardim",
+    "credit": "Mars8686",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paroquia_Santo_Antonio_Jardim_Cear%C3%A1.jpg",
+    "slug": "igreja-matriz-santo-antonio-jardim",
+    "bytes": 109438,
+    "width": 764,
+    "height": 455,
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_delivered": "fotos/igreja-matriz-santo-antonio-jardim-02.jpg",
+    "path": "/photos/igreja-matriz-santo-antonio-jardim-02.webp"
+  },
+  {
+    "alt": "Queda d'água sobre formações rochosas em Missão Velha",
+    "credit": "MacioFeitosa",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha.jpg",
+    "slug": "geossitio-cachoeira-de-missao-velha",
+    "bytes": 345640,
+    "width": 2048,
+    "height": 1356,
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_delivered": "fotos/geossitio-cachoeira-de-missao-velha-01.jpg",
+    "path": "/photos/geossitio-cachoeira-de-missao-velha-01.webp"
+  },
+  {
+    "alt": "Registro da Cachoeira de Missão Velha em formato vertical",
+    "credit": "MacioFeitosa",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha4.jpg",
+    "slug": "geossitio-cachoeira-de-missao-velha",
+    "download_error": "429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Cachoeira_de_Miss%C3%A3o_Velha4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+]

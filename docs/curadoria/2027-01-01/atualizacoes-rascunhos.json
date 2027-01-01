@@ -1,0 +1,643 @@
+[
+  {
+    "slug": "budega-cariri",
+    "name": "Budega Cariri",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pronto_para_revisao_final",
+    "changes": {
+      "summary": "Casa de shows e espaços de convivência noturna na Lagoa Seca, com programação musical.",
+      "address": "Av. Plácido Aderaldo Castelo, 552, Lagoa Seca",
+      "description": "O Budega Cariri divulga programação de shows e festas. O perfil diferencia a Varanda BDG e a abertura da casa principal.",
+      "instagram": "https://www.instagram.com/budegacaririoficial/",
+      "opening_note": "Sextas e sábados: Varanda BDG a partir das 19h; Budega Cariri a partir das 23h. O encerramento não foi divulgado; consulte a agenda de cada evento.",
+      "keywords": [
+        "shows",
+        "música ao vivo",
+        "vida noturna",
+        "budega",
+        "varanda"
+      ]
+    },
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://www.instagram.com/budegacaririoficial/",
+        "excerpt": "Av. Plácido Aderaldo Castelo, 552",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://www.instagram.com/budegacaririoficial/",
+        "excerpt": "Varanda BDG: 19h | Budega Cariri: 23h",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/budegacaririoficial/",
+        "excerpt": "Budega Cariri",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.instagram.com/budegacaririoficial/",
+        "excerpt": "Sexta e Sábado",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Bio direta sem data; publicações de 28 e 30/12/2026 corroboram atividade recente.",
+      "Não usar horário de blog antigo. Fechamento, preço/couvert, serviço de alimentação e contato não confirmados.",
+      "Programação de 04/12 e 31/12 em PassTickets; ingresso de evento pontual não representa preço regular. https://www.passtickets.com.br/events/reveillon-da-budega",
+      "Perfil aponta Linktree, mas página não foi aberta nesta rodada; não preencher website."
+    ],
+    "source": "https://www.instagram.com/budegacaririoficial/",
+    "verified_at": null
+  },
+  {
+    "slug": "caktus-restaurante",
+    "name": "Caktus Restaurante",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pendente",
+    "changes": {
+      "summary": "Restaurante de rodízio com oferta de comida variada.",
+      "description": "O canal do estabelecimento divulga rodízio; o formato e o cardápio atuais precisam de confirmação.",
+      "website": "https://linktr.ee/caktusjua",
+      "service_format": "rodizio"
+    },
+    "evidence": [
+      {
+        "field": "description",
+        "url": "https://linktr.ee/caktusjua",
+        "excerpt": "O melhor rodízio do Cariri!",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://linktr.ee/caktusjua",
+        "excerpt": "Caktus Restaurante",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "service_format",
+        "url": "https://linktr.ee/caktusjua",
+        "excerpt": "O melhor rodízio do Cariri!",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Os dois Linktrees https://linktr.ee/caktusjua e https://linktr.ee/caktusrestaurante têm o mesmo destino wa.me/558892044285, número no formato incomum; não preencher WhatsApp sem confirmar.",
+      "Perfis Instagram @caktusjua e @caktusrestaurante indisponíveis.",
+      "Endereço candidato Av. Plácido Aderaldo Castelo, 740, Lagoa Seca, corroborado por cadastro empresarial espelhado (CNPJ 55.245.257/0001-03) https://www.solutudo.com.br/empresas/ce/juazeiro-norte/restaurantes/caktus-restaurante-hamburgueria-e-pizzaria-limitada-34832565. Ainda sem fonte direta de endereço; horários/valores divergem. Não publicar."
+    ],
+    "source": "https://linktr.ee/caktusjua",
+    "verified_at": null
+  },
+  {
+    "slug": "churrascaria-mao-de-vaca",
+    "name": "Churrascaria Mão de Vaca",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pronto_para_revisao_final",
+    "changes": {
+      "address": "Rua Rui Barbosa, 25, Santa Teresa",
+      "phone": "+558835121704",
+      "instagram": "https://www.instagram.com/churrascariamaodevaca_/",
+      "opening_hours": [
+        {
+          "weekday": 0,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 1,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "11:00",
+          "closes": "23:00"
+        }
+      ],
+      "opening_note": "Terça-feira fechado. Horários do guia municipal; confirme mudanças e feriados com o estabelecimento."
+    },
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+        "excerpt": "R. Rui Barbosa, 25 - Santa Teresa",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "phone",
+        "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+        "excerpt": "(88) 3512-1704",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/churrascariamaodevaca_/",
+        "excerpt": "Churrascaria Mão de Vaca",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+        "excerpt": "Dom e Seg 11 as 15h; Terça Fechado;Qua a Sex 11 as 15 e 18 as 23h",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+        "excerpt": "Sab 11 às 23h",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+        "excerpt": "PARA MAIS INFORMAÇÕES ENTRAR EM CONTATO COM ESTABELECIMENTO.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Perfil oficial também confirma o telefone; posts visíveis de 2023 e guia municipal sem data. Não inferir valor, WhatsApp ou acessibilidade. Quarta à noite a fonte jornalística antiga indica 22h50, mas o guia municipal publica 23h."
+    ],
+    "source": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+    "verified_at": null
+  },
+  {
+    "slug": "flambee-cariri",
+    "name": "Flambeé Cariri",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pronto_para_revisao_final",
+    "changes": {
+      "summary": "Pizzaria e restaurante de massas e pratos à la carte.",
+      "address": "Av. Plácido Aderaldo Castelo, 552 B, Lagoa Seca",
+      "description": "O restaurante oferece pizzas de massa fina e pratos à la carte, com atendimento à noite.",
+      "instagram": "https://www.instagram.com/flambeecariri/",
+      "website": "https://linktr.ee/flambeecariri",
+      "whatsapp": "5588997970055",
+      "opening_hours": [
+        {
+          "weekday": 0,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 2,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "18:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "18:00",
+          "closes": "23:00"
+        }
+      ],
+      "opening_note": "Terça a domingo, 18h–23h, segundo o perfil da casa. Confirme feriados."
+    },
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://maps.app.goo.gl/78xzjriMR1AAdqPb6",
+        "excerpt": "Av. Plácido Aderaldo Castelo, 552 B - Lagoa Seca",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://www.instagram.com/flambeecariri/",
+        "excerpt": "Pratos à la carte e as pizzas mais crocantes do Cariri.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/flambeecariri/",
+        "excerpt": "Flambeé Cariri",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "website",
+        "url": "https://www.instagram.com/flambeecariri/",
+        "excerpt": "linktr.ee/flambeecariri",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://linktr.ee/flambeecariri",
+        "excerpt": "WhatsApp — 5588997970055",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.instagram.com/flambeecariri/",
+        "excerpt": "Terça à domingo,18h às 23h.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.instagram.com/flambeecariri/",
+        "excerpt": "Terça à domingo,18h às 23h.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Perfil com publicação de 19/12/2026 e Linktree oficial. O mapa vinculado pela própria casa aponta 552 B, enquanto rascunho anterior era 552 A; confirmar o complemento na revisão final.",
+      "Cardápio Goomer abre identificação mas redireciona para página 404: https://flambee-cariri.goomer.app/. Não preencher menu_url nem preços a partir dele."
+    ],
+    "source": "https://maps.app.goo.gl/78xzjriMR1AAdqPb6",
+    "verified_at": null
+  },
+  {
+    "slug": "point-do-papai",
+    "name": "Point do Papai",
+    "city": "Barbalha",
+    "category": "comida",
+    "decision": "pendente",
+    "changes": {
+      "instagram": "https://www.instagram.com/point_do_papai/",
+      "whatsapp": "5588998696900",
+      "opening_note": "Perfil oficial anuncia diariamente 10h–22h30, mas há divergência em outras fontes e as publicações visíveis são antigas. Confirme diretamente antes de sair."
+    },
+    "evidence": [
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/point_do_papai/",
+        "excerpt": "Point do Papai",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://www.instagram.com/point_do_papai/",
+        "excerpt": "wa.me/5588998696900",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.instagram.com/point_do_papai/",
+        "excerpt": "Aberto de seg a seg Das 10:00 as 22:30",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Último post visível 06/03/2020; bio sem data. CNPJ homônimo 51.627.020/0001-28 em Barbalha, endereço cadastral Rua São Geraldo, 69, Mata dos Limas; rascunho Rua T1, 86; guia menciona Rua T1, 86–142. https://consultas.plus/lista-de-empresas/ceara/barbalha/51627020000128-herialdo-de-souza-menezes/",
+      "Mesmo WhatsApp aparece nos guias; não indica por si só operação atual. Confirmar nome definitivo, portão/endereço de visita, horários por dia, valores."
+    ],
+    "source": "https://www.instagram.com/point_do_papai/",
+    "verified_at": null
+  },
+  {
+    "slug": "ponto-do-peixe",
+    "name": "Ponto do Peixe",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pendente",
+    "changes": {},
+    "evidence": [],
+    "notes": [
+      "Sem canal oficial ou evidência recente de operação. Restaurant Guru https://restaurantguru.com.br/Ponto-do-Peixe-Juazeiro-do-Norte e Wanderlog https://wanderlog.com/pt/place/details/3244675/ponto-do-peixe repetem dados de terceiros (horários improváveis de apenas uma hora; divergências de dias).",
+      "CNPJ homônimo 07.240.168/0001-13 consta inapto e em endereço diferente (Av. Ailton Gomes, 1339), logo não permite concluir que o restaurante da Rua Francisca Paula Bezerra esteja fechado. https://indicecnpj.com.br/empresa/isabel-cristina-matos-sobreira-07240168000113",
+      "Não publicar endereço, telefone, horário ou status de fechamento com base nesses indícios; confirmar presencialmente ou com canal próprio."
+    ],
+    "source": null,
+    "verified_at": null
+  },
+  {
+    "slug": "restaurante-central-da-picanha",
+    "name": "Restaurante Central da Picanha",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pronto_para_revisao_final",
+    "changes": {
+      "address": "Av. Plácido Aderaldo Castelo, 180, Lagoa Seca",
+      "summary": "Restaurante especializado em carnes nobres, com acompanhamentos regionais e combos.",
+      "description": "Serve carnes grelhadas e acompanhamentos como baião de dois. O cardápio digital também oferece pedidos para entrega ou retirada.",
+      "instagram": "https://www.instagram.com/centralpicanha/",
+      "phone": "+558835718912",
+      "whatsapp": "5588988352865",
+      "opening_hours": [
+        {
+          "weekday": 0,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 2,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "11:00",
+          "closes": "23:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "11:00",
+          "closes": "23:00"
+        }
+      ],
+      "opening_note": "Ter–dom, 11h–23h, conforme a bio oficial. Alguns guias mencionam horário estendido sexta/sábado; confirmar antes de ir após 23h.",
+      "menu_url": "https://sunic.me/new/centraldapicanha",
+      "price_note": "Exemplos do cardápio digital: baião R$ 17; iscas de tilápia R$ 37; combo de camarão para duas pessoas R$ 105; espeto misto para quatro R$ 169. Consulte preços e taxas vigentes.",
+      "price_level": 2
+    },
+    "evidence": [
+      {
+        "field": "address",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "Av. Plácido Aderaldo Castelo, 180 - Lagoa Seca",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "description",
+        "url": "https://sunic.me/new/centraldapicanha",
+        "excerpt": "Delivery e retirada.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "Central da Picanha",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "phone",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "(88)35718912",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "whatsapp",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "phone=5588988352865",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "ter a dom / 11 às 23hs",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.instagram.com/centralpicanha/",
+        "excerpt": "ter a dom / 11 às 23hs",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "menu_url",
+        "url": "https://sunic.me/new/centraldapicanha",
+        "excerpt": "Central da Picanha — cardápio digital",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_note",
+        "url": "https://sunic.me/new/centraldapicanha",
+        "excerpt": "Combo Camarão à Milanesa (duas pessoas)",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_note",
+        "url": "https://sunic.me/new/centraldapicanha",
+        "excerpt": "Iscas de Tilápia",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "price_level",
+        "url": "https://sunic.me/new/centraldapicanha",
+        "excerpt": "Combo Espeto Misto (quatro pessoas)",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Bio sem data; posts recentes de 2026. Acordo coletivo de fevereiro de 2026 corrobora existência, sem demonstrar horários. https://mediador.trabalho.gov.br/sistemas/mediador/imagemAnexo/MR011371_20262026_03_02T14_15_50.pdf",
+      "Menu Sunic exibe valores; link Appfood antigo não abriu pela busca. Preço nível 2 refere-se aos combos publicados (R$ 42,25 e R$ 52,50 por pessoa), não ao gasto garantido."
+    ],
+    "source": "https://www.instagram.com/centralpicanha/",
+    "verified_at": null
+  },
+  {
+    "slug": "restaurante-coisas-do-sertao",
+    "name": "Restaurante Coisas do Sertão",
+    "city": "Juazeiro do Norte",
+    "category": "comida",
+    "decision": "pendente",
+    "changes": {
+      "summary": "Restaurante de culinária regional com self-service por quilo.",
+      "description": "O perfil oficial divulga refeições no almoço e jantar, com buffet cobrado por peso.",
+      "instagram": "https://www.instagram.com/sertaocoisas/",
+      "service_format": "self_service",
+      "opening_hours": [
+        {
+          "weekday": 0,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 1,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 2,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        {
+          "weekday": 1,
+          "opens": "18:00",
+          "closes": "21:00"
+        },
+        {
+          "weekday": 2,
+          "opens": "18:00",
+          "closes": "21:00"
+        },
+        {
+          "weekday": 3,
+          "opens": "18:00",
+          "closes": "21:00"
+        },
+        {
+          "weekday": 4,
+          "opens": "18:00",
+          "closes": "21:00"
+        },
+        {
+          "weekday": 5,
+          "opens": "18:00",
+          "closes": "21:00"
+        },
+        {
+          "weekday": 6,
+          "opens": "18:00",
+          "closes": "21:00"
+        }
+      ],
+      "opening_note": "Almoço diário 11h–15h; jantar seg–sáb 18h–21h, conforme o perfil oficial. Feriados podem ter programação diferente."
+    },
+    "evidence": [
+      {
+        "field": "description",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Self-service no peso.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "instagram",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Restaurante Coisas do Sertão",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "service_format",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Self-service no peso.",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Almoço todos os dias das 11 às 15 horas",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_hours",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Jantar de Segunda à Sábado das 18 às 21 horas",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "field": "opening_note",
+        "url": "https://www.instagram.com/sertaocoisas/",
+        "excerpt": "Jantar de Segunda à Sábado das 18 às 21 horas",
+        "published_at": null,
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "notes": [
+      "Acordo coletivo registrado pelo MTE em 12/11/2026 (vigência até 31/08/2027) comprova atividade empresarial recente: https://mediador.trabalho.gov.br/sistemas/mediador/Resumo/ResumoVisualizar?NrSolicitacao=MR072699%2F2026; a abertura direta retornou erro, texto indexado disponível.",
+      "Cadastro espelhado atualizado em 15/11/2026 CNPJ 13.605.354/0001-01 indica Av. Padre Cícero, 3018, Antônio Vieira, CEP 63022-010; rascunho dizia Triângulo, TripAdvisor indica 3020. https://casadosdados.com.br/solucao/cnpj/restaurante-coisas-do-sertao-ltda-13605354000101. Manter pendente só para confirmar endereço de visita, e preferir não preencher telefone de CNPJ sem canal público.",
+      "Horário oficial termina às 21h (guias antigos 22h); não usar o horário antigo."
+    ],
+    "source": "https://www.instagram.com/sertaocoisas/",
+    "verified_at": null
+  }
+]
