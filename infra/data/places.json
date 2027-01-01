@@ -572,18 +572,18 @@
     "keywords": ["padre cícero", "horto", "estátua", "romaria", "mirante"],
     "photos": [
       {
-        "alt": "Estátua de Padre Cícero na Colina do Horto",
-        "path": "/photos/estatua-do-padre-cicero-colina-do-horto-01.webp",
-        "credit": "Adbs1219 (redimensionada e convertida para WebP)",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_de_Padre_C%C3%ADcero_na_Colina_do_Horto.jpg"
-      },
-      {
         "alt": "Horto Padre Cicero Juazeiro-CE - panoramio",
         "path": "/photos/estatua-do-padre-cicero-colina-do-horto-02.webp",
         "credit": "ARANHACELLDIGITAIS (redimensionada e convertida para WebP)",
         "license": "CC BY-SA 3.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Horto_Padre_Cicero_Juazeiro-CE_-_panoramio.jpg"
+      },
+      {
+        "alt": "Estátua de Padre Cícero na Colina do Horto",
+        "path": "/photos/estatua-do-padre-cicero-colina-do-horto-01.webp",
+        "credit": "Adbs1219 (redimensionada e convertida para WebP)",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_de_Padre_C%C3%ADcero_na_Colina_do_Horto.jpg"
       },
       {
         "alt": "NadimMaluf EstatuaPadreCicero JuazeiroDoNorte CE (26106330037)",

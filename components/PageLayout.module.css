@@ -18,8 +18,9 @@
   gap: 18px;
 }
 .logo {
-  font-weight: 650;
-  letter-spacing: -0.055em;
+  font-family: var(--font-display, sans-serif);
+  font-weight: 750;
+  letter-spacing: -0.03em;
   font-size: 21px;
   line-height: 24px;
   text-decoration: none;
@@ -74,8 +75,11 @@
 }
 .navItem[aria-current="page"] {
   color: var(--text, #1c1817);
-  background: var(--bg, #faf8f6);
-  box-shadow: inset 0 -2px 0 var(--brand, #d9480f);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: var(--brand, #d9480f);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
 }
 .main {
   width: 100%;
@@ -116,23 +120,29 @@
 }
 @media (max-width: 600px) {
   .headerInner {
-    padding: 14px 16px;
-    gap: 12px;
+    padding: 8px 16px;
+    gap: 0 12px;
+  }
+  .logo {
+    min-height: 44px;
+    font-size: 19px;
+    gap: 7px;
+  }
+  .mark {
+    width: 24px;
+    height: 24px;
   }
   .nav {
-    width: 100%;
     gap: 2px;
-    justify-content: space-between;
+    margin-inline: -8px;
   }
   .navItem {
-    flex: 1 1 0;
-    min-width: 0;
     white-space: nowrap;
-    padding-inline: 2px;
+    padding-inline: 8px;
     min-height: 44px;
   }
   .main {
-    padding: 28px 16px 44px;
+    padding: 16px 16px 44px;
   }
   .footer {
     padding: 18px 16px;
@@ -141,5 +151,13 @@
 @media (pointer: coarse) {
   .navItem {
     min-height: 44px;
+  }
+}
+@media (max-width: 350px) {
+  .logo {
+    font-size: 17px;
+  }
+  .navItem {
+    padding-inline: 6px;
   }
 }

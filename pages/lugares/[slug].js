@@ -10,10 +10,18 @@ import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
 import OpenStatus from "components/OpenStatus";
 import PriceLevel from "components/PriceLevel";
 import ReportButton from "components/ReportButton";
+import ShareButton from "components/ShareButton";
+import { getPlaceProps } from "components/serverData";
+import { getHost } from "components/source";
 import Verification from "components/Verification";
 import EventItem from "components/EventItem";
-import { formatShortDay, lastsDays } from "components/dates";
-import { categories, serviceFormats, weekdays } from "components/placeOptions";
+import { formatShortDay, lastsDays, localDate } from "components/dates";
+import {
+  categories,
+  getPreviewImage,
+  serviceFormats,
+  weekdays,
+} from "components/placeOptions";
 import detail from "components/PlaceDetails.module.css";
 function AskForData({ place }) {
   // Um rascunho não pode ser alvo de relato.
@@ -36,6 +44,20 @@ function getWhatsappUrl(phone) {
   const digits = phone.replace(/\D/g, "");
   return "https://wa.me/" + (digits.length <= 11 ? "55" : "") + digits;
 }
+// "5588981733502" vira "(88) 98173-3502". Outro formato fica como está.
+function formatPhone(phone) {
+  const parts = (phone || "")
+    .replace(/\D/g, "")
+    .match(/^(?:55)?(\d{2})(\d{4,5})(\d{4})$/);
+  return parts ? `(${parts[1]}) ${parts[2]}-${parts[3]}` : phone;
+}
+function getInstagramName(instagram) {
+  const name = (instagram || "")
+    .replace(/^https:\/\/(www\.)?instagram\.com\//, "")
+    .replace(/^@/, "")
+    .split(/[/?]/)[0];
+  return "@" + name;
+}
 function Details({ place, canEdit }) {
   const destination =
     place.latitude != null && place.longitude != null
@@ -45,18 +67,24 @@ function Details({ place, canEdit }) {
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent(destination);
   const contact = [
-    ["Telefone", place.phone && "tel:" + place.phone],
-    ["WhatsApp", place.whatsapp && getWhatsappUrl(place.whatsapp)],
+    ["Telefone", place.phone && "tel:" + place.phone, place.phone],
+    [
+      "WhatsApp",
+      place.whatsapp && getWhatsappUrl(place.whatsapp),
+      formatPhone(place.whatsapp),
+    ],
     [
       "Instagram",
       place.instagram &&
         (place.instagram.startsWith("https://")
           ? place.instagram
           : "https://www.instagram.com/" + place.instagram.replace(/^@/, "")),
+      getInstagramName(place.instagram),
     ],
-    ["Site", place.website],
+    ["Site", place.website, place.website && getHost(place.website)],
   ].filter(([, url]) => url);
   const [cover, ...photos] = place.photos || [];
+  const today = new Date(localDate()).getUTCDay();
   return (
     <article className="stack">
       <header className={detail.heading}>
@@ -108,12 +136,13 @@ function Details({ place, canEdit }) {
         </div>
         <div className={detail.directions}>
           {place.address && <small>{place.address}</small>}
-          <Button href={map}>
-            Como chegar <span aria-hidden="true">↗</span>
-          </Button>
+          <span className={detail.inlineAction}>
+            <Button href={map}>
+              Como chegar <span aria-hidden="true">↗</span>
+            </Button>
+          </span>
         </div>
       </section>
-      {photos.length > 0 && <PlacePhotos photos={photos} />}
       {(place.summary || place.description) && (
         <section className={detail.section}>
           <h2>Sobre</h2>
@@ -121,6 +150,7 @@ function Details({ place, canEdit }) {
           {place.description && <p>{place.description}</p>}
         </section>
       )}
+      {photos.length > 0 && <PlacePhotos photos={photos} />}
       <section className="panel">
         <h2>Antes de ir</h2>
         <dl className={detail.dataRows}>
@@ -162,8 +192,11 @@ function Details({ place, canEdit }) {
           {place.opening_hours?.length > 0 && (
             <dl className={[detail.dataRows, detail.hours].join(" ")}>
               {weekdays.map((day, index) => (
-                <div key={day}>
-                  <dt>{day}</dt>
+                <div key={day} data-today={index === today || undefined}>
+                  <dt>
+                    {index === today && "Hoje · "}
+                    {day}
+                  </dt>
                   <dd>
                     {place.opening_hours
                       .filter((period) => period.weekday === index)
@@ -186,10 +219,10 @@ function Details({ place, canEdit }) {
         <h2>Contato</h2>
         {contact.length ? (
           <ul className={detail.contacts}>
-            {contact.map(([label, url]) => (
+            {contact.map(([label, url, text]) => (
               <li key={label}>
-                <TextLink href={url}>{label}</TextLink>
-                <span aria-hidden="true">↗</span>
+                <span>{label}</span>
+                <TextLink href={url}>{text}</TextLink>
               </li>
             ))}
           </ul>
@@ -211,35 +244,48 @@ function Details({ place, canEdit }) {
       )}
       <Verification item={place} />
       {place.published_at && (
-        <div>
+        <div className="row">
+          <ShareButton title={place.name} />
           <ReportButton kind="wrong_data" placeSlug={place.slug}>
             Algo errado aqui?
           </ReportButton>
         </div>
       )}
+      <div className={detail.stickyAction}>
+        <OpenStatus status={place.open_status} />
+        <Button href={map}>
+          Como chegar <span aria-hidden="true">↗</span>
+        </Button>
+      </div>
     </article>
   );
 }
-function Place({ user }) {
+export const getServerSideProps = getPlaceProps;
+export default function Lugar({ initial, origin }) {
   const router = useRouter();
   const request = useApi(
     typeof router.query.slug === "string"
       ? "/places/" + encodeURIComponent(router.query.slug)
       : null,
+    { initial },
   );
+  const place = request.data;
   return (
-    <ApiState request={request}>
-      {request.data && (
-        <Details
-          place={request.data}
-          canEdit={user?.features.includes("update:place")}
-        />
+    <PageLayout
+      title={place?.name || "Lugar"}
+      description={place?.summary}
+      image={getPreviewImage(place?.photos?.[0], origin)}
+    >
+      {(user) => (
+        <ApiState request={request}>
+          {place && (
+            <Details
+              place={place}
+              canEdit={user?.features.includes("update:place")}
+            />
+          )}
+        </ApiState>
       )}
-    </ApiState>
-  );
-}
-export default function Lugar() {
-  return (
-    <PageLayout title="Lugar">{(user) => <Place user={user} />}</PageLayout>
+    </PageLayout>
   );
 }

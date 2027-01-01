@@ -1,7 +1,16 @@
 import Button from "./ui/Button";
+import Select from "./ui/Select";
 import TextField from "./ui/TextField";
+import { focusOptions } from "./placeOptions";
 import styles from "./Curation.module.css";
-const empty = { path: "", alt: "", credit: "", license: "", source_url: "" };
+const empty = {
+  path: "",
+  alt: "",
+  credit: "",
+  license: "",
+  source_url: "",
+  focus: "",
+};
 export default function PhotosField({ value, onChange }) {
   function change(index, name, text) {
     onChange(
@@ -54,6 +63,12 @@ export default function PhotosField({ value, onChange }) {
             type="url"
             value={photo.source_url || ""}
             onChange={(e) => change(index, "source_url", e.target.value)}
+          />
+          <Select
+            label="O que não pode ser cortado"
+            value={photo.focus || ""}
+            onChange={(e) => change(index, "focus", e.target.value)}
+            options={focusOptions}
           />
           <div className="row">
             {index === 0 ? (

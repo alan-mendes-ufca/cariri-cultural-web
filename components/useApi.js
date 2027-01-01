@@ -31,8 +31,11 @@ export async function api(
   return data;
 }
 export default function useApi(path, options = {}) {
-  const result = useSWR(path, (key) => api(key, options), {
+  const { initial, ...requestOptions } = options;
+  const result = useSWR(path, (key) => api(key, requestOptions), {
     shouldRetryOnError: false,
+    // Veio no HTML: aparece na hora e é conferido pela API em seguida.
+    fallbackData: initial ?? undefined,
   });
   const { data, error } = result;
   return {

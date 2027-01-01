@@ -88,69 +88,30 @@
   transform: scale(1.04);
 }
 .category {
-  position: absolute;
-  top: 12px;
-  left: 12px;
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 6px;
-  padding: 5px 12px 5px 9px;
-  border-radius: 999px;
-  background: var(--surface, #ffffff);
-  color: var(--text, #1c1817);
   font-size: 14px;
   line-height: 20px;
   font-weight: 550;
+  color: var(--text-secondary, #695955);
 }
 .category svg {
+  flex: none;
+  margin-top: 2px;
   color: var(--brand, #d9480f);
 }
-/* Sem foto, o desenho representa o tipo, nunca o lugar. As cores são as da
-   gravura e não mudam com o tema. */
-.placeholder {
-  height: 100%;
-  padding: 56px 20px 18px;
-  display: flex;
-  align-items: flex-end;
-  position: relative;
-  isolation: isolate;
-  background: #f0d3a6;
-  color: #3d1a10;
-}
-.placeholder h2 {
-  font-size: 22px;
-  line-height: 28px;
-  letter-spacing: -0.04em;
-  margin: 0;
-  max-width: 22ch;
-}
-.motif {
-  position: absolute;
-  right: -34px;
-  top: -22px;
-  z-index: -1;
-  color: #d9480f;
-  opacity: 0.38;
-}
-.motif svg {
-  display: block;
-  stroke-width: 1.1;
-}
-.placeholder[data-category="cultura"],
-.placeholder[data-category="comida"] {
-  background: #3d1a10;
-  color: #f7e3c4;
-}
-.placeholder[data-category="cultura"] .motif,
-.placeholder[data-category="comida"] .motif {
-  opacity: 0.75;
+/* Vizinhos do mesmo tipo ficam espelhados, para não parecerem repetidos. */
+.card:nth-child(even) .media > svg {
+  transform: scaleX(-1);
 }
 .content {
-  padding: 18px;
+  padding: 16px 18px 18px;
   display: flex;
   flex-direction: column;
   flex: 1;
-  gap: 10px;
+  gap: 8px;
+  min-width: 0;
 }
 .content h2,
 .content p {
@@ -164,7 +125,6 @@
   line-height: 20px;
   color: var(--text-secondary, #695955);
 }
-.city,
 .metaItem {
   display: inline-flex;
   align-items: flex-start;
@@ -172,10 +132,6 @@
   font-size: 14px;
   line-height: 20px;
 }
-.city {
-  color: var(--text-secondary, #695955);
-}
-.city svg,
 .metaItem svg {
   flex: none;
   margin-top: 2px;
@@ -215,6 +171,22 @@
 @media (max-width: 560px) {
   .grid {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .media {
+    aspect-ratio: 16 / 9;
+  }
+  /* Sem foto não há o que ver: o desenho vira uma faixa ao lado do texto. */
+  .withoutPhoto {
+    flex-direction: row;
+  }
+  .withoutPhoto .media {
+    flex: 0 0 88px;
+    aspect-ratio: auto;
+    border-bottom: 0;
+  }
+  .withoutPhoto .content {
+    padding: 14px;
   }
   .filters {
     display: grid;
@@ -260,6 +232,7 @@
   gap: 10px;
 }
 .categories button {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -289,17 +262,44 @@
 .categories button[aria-pressed="true"] {
   box-shadow: inset 0 0 0 1px var(--brand, #d9480f);
 }
+.check {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  font-size: 12px;
+  line-height: 16px;
+}
 .reset {
   justify-self: end;
   margin-top: -12px;
 }
-@media (max-width: 680px) {
+@media (max-width: 560px) {
   .categories {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    gap: 6px;
+  }
+  .categories button {
+    flex-direction: column;
+    gap: 2px;
+    min-height: 60px;
+    padding: 6px 0;
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .check {
+    top: 2px;
+    right: 5px;
   }
   .discovery {
-    gap: 16px;
+    gap: 12px;
+    padding: 12px;
+  }
+  .filters {
+    border-top: 0;
+    padding-top: 0;
+    gap: 8px;
+  }
+  .reset {
+    margin-top: -6px;
   }
 }
 @media (max-width: 560px) {
@@ -307,12 +307,7 @@
     grid-column: 1 / -1;
   }
 }
-@media (max-width: 380px) {
-  .categories button {
-    flex-wrap: wrap;
-    gap: 3px;
-    font-size: 13px;
-  }
+@media (max-width: 350px) {
   .filters {
     grid-template-columns: minmax(0, 1fr);
   }

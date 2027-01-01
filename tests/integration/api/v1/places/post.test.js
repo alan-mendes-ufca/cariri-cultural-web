@@ -46,6 +46,17 @@ describe("POST /api/v1/places", () => {
       });
     });
 
+    test("With photo focus", async () => {
+      const photo = { path: "/photos/a.jpg", alt: "Torre", focus: "top" };
+      const response = await postPlace(
+        { ...minimum, photos: [photo] },
+        curatorToken,
+      );
+
+      expect(response.status).toBe(201);
+      expect((await response.json()).photos).toEqual([photo]);
+    });
+
     test("Same name and different addresses", async () => {
       const values = { name: "Café Central", category: "comida" };
       const first = await postPlace(
@@ -117,6 +128,7 @@ describe("POST /api/v1/places", () => {
       ["opening_hours", [{ weekday: 1, opens: "08:00" }]],
       ["photos", [{ path: "https://example.com/a.jpg", alt: "Fachada" }]],
       ["photos", [{ path: "/photos/a.jpg" }]],
+      ["photos", [{ path: "/photos/a.jpg", alt: "Fachada", focus: "left" }]],
       ["published_at", "2026-01-01"],
       ["updated_by", "outra-pessoa"],
     ])("With invalid `%s`: %j", async (field, value) => {

@@ -12,7 +12,10 @@ export function parseSources(source) {
         .replace(/\s+/g, " ")
         .replace(/\s*[—–:-]\s*(?=\(|$)/, " ")
         .trim();
-      return { label: label || getHost(url), url };
+      if (!label) return { label: getHost(url), url };
+      // "Corroborada por https://..." não pode terminar no "por".
+      const end = /\s(por|em|no|na|de)$/.test(label) ? " " + getHost(url) : "";
+      return { label: label[0].toUpperCase() + label.slice(1) + end, url };
     });
 }
 export function getHost(url) {

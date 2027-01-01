@@ -12,6 +12,8 @@ export function useCurrentUser() {
 }
 export default function PageLayout({
   title,
+  description,
+  image,
   children,
   access = "public",
   wide = false,
@@ -32,6 +34,12 @@ export default function PageLayout({
           {title ? title + " | Cariri Cultural" : "Cariri Cultural"}
         </title>
         <meta name="robots" content="noindex,nofollow" />
+        <meta property="og:site_name" content="Cariri Cultural" />
+        <meta property="og:title" content={title || "Cariri Cultural"} />
+        {description && (
+          <meta property="og:description" content={description} />
+        )}
+        {image && <meta property="og:image" content={image} />}
       </Head>
       <header className={styles.header}>
         <div className={styles.headerInner}>

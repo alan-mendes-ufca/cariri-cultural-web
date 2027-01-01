@@ -17,10 +17,19 @@ describe("components/source.js", () => {
       expect(parseSources(source)).toEqual([{ label: source }]);
     });
 
+    test("With text that leads to the link", () => {
+      expect(parseSources("corroborada por https://exemplo.org/a")).toEqual([
+        {
+          label: "Corroborada por exemplo.org",
+          url: "https://exemplo.org/a",
+        },
+      ]);
+    });
+
     test("With names, links and a link without name", () => {
       expect(
         parseSources(
-          "Prefeitura — https://www.exemplo.com/a?id=1 ; https://www.exemplo.com/b ; Ibram — https://exemplo.org/c (página antiga)",
+          "prefeitura — https://www.exemplo.com/a?id=1 ; https://www.exemplo.com/b ; Ibram — https://exemplo.org/c (página antiga)",
         ),
       ).toEqual([
         { label: "Prefeitura", url: "https://www.exemplo.com/a?id=1" },
