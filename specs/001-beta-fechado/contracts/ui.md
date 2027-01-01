@@ -47,9 +47,9 @@ A ordem segue o que as pessoas disseram procurar primeiro.
 2. **Agora**: "Aberto até 15h", "Fechado · abre hoje às 17h" (ou "amanhã", ou o dia da semana), "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
 4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço, ao lado do ícone de compartilhar, que usa o menu do aparelho ou copia o link.
-5. Sobre.
-6. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
-7. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
+5. Sobre, com regras, segurança, formato de atendimento e cardápio, quando houver.
+6. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
+7. **Acessibilidade**, em um cartão próprio.
 8. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
 9. Próximos eventos no lugar, se houver.
 10. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".

@@ -83,6 +83,15 @@ function Details({ place, canEdit }) {
     ],
     ["Site", place.website, place.website && getHost(place.website)],
   ].filter(([, url]) => url);
+  const extras = [
+    ["Regras", place.rules],
+    ["Segurança", place.safety],
+    ["Atendimento", serviceFormats[place.service_format]],
+    [
+      "Cardápio",
+      place.menu_url && <TextLink href={place.menu_url}>Ver cardápio</TextLink>,
+    ],
+  ].filter(([, value]) => value);
   const photos = place.photos || [];
   const today = new Date(localDate()).getUTCDay();
   return (
@@ -144,48 +153,23 @@ function Details({ place, canEdit }) {
           </div>
         </div>
       </section>
-      {(place.summary || place.description) && (
+      {(place.summary || place.description || extras.length > 0) && (
         <section className={detail.section}>
           <h2>Sobre</h2>
           <p className={detail.lead}>{place.summary}</p>
           {place.description && <p>{place.description}</p>}
+          {extras.length > 0 && (
+            <dl className={detail.dataRows}>
+              {extras.map(([label, value]) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
         </section>
       )}
-      <section className="panel">
-        <h2>Antes de ir</h2>
-        <dl className={detail.dataRows}>
-          {place.rules && (
-            <div>
-              <dt>Regras</dt>
-              <dd>{place.rules}</dd>
-            </div>
-          )}
-          <div>
-            <dt>Acessibilidade</dt>
-            <dd>{place.accessibility || <Missing place={place} />}</dd>
-          </div>
-          {place.safety && (
-            <div>
-              <dt>Segurança</dt>
-              <dd>{place.safety}</dd>
-            </div>
-          )}
-          {place.service_format && (
-            <div>
-              <dt>Atendimento</dt>
-              <dd>{serviceFormats[place.service_format]}</dd>
-            </div>
-          )}
-          {place.menu_url && (
-            <div>
-              <dt>Cardápio</dt>
-              <dd>
-                <TextLink href={place.menu_url}>Ver cardápio</TextLink>
-              </dd>
-            </div>
-          )}
-        </dl>
-      </section>
       {(place.opening_hours?.length > 0 || place.opening_note) && (
         <section className="panel">
           <h2>Horários da semana</h2>
@@ -215,6 +199,10 @@ function Details({ place, canEdit }) {
           <small>Em feriados, confirme antes.</small>
         </section>
       )}
+      <section className="panel">
+        <h2>Acessibilidade</h2>
+        {place.accessibility || <Missing place={place} />}
+      </section>
       <section className={detail.section}>
         <h2>Contato</h2>
         {contact.length ? (
