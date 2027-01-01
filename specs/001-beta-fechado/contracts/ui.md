@@ -29,13 +29,13 @@ A navegação tem itens **com texto**: Lugares e Agenda. Nos testes, ícones sem
 De cima para baixo, depois de uma faixa com o título e a gravura do projeto:
 
 1. Campo de busca: "Busque por nome, cidade ou assunto".
-2. Filtros **sempre visíveis**, em uma linha que quebra: Cidade, Tipo, Preço e "Aberto agora". Nos testes, filtros escondidos não foram encontrados.
+2. Filtros **sempre visíveis**: Tipo, em quatro botões lado a lado, Cidade, Preço e "Aberto agora". No celular eles encolhem, mas não se escondem. Nos testes, filtros escondidos não foram encontrados.
 3. Contagem e saída: "12 lugares · Limpar filtros". O segundo trecho só aparece com filtro ativo.
 4. Lista de cartões.
 
 Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar funcione.
 
-**Cartão**: foto (ou bloco com o nome e o desenho do tipo), nome, tipo e cidade, resumo, aberto/fechado, preço e autor da foto. O cartão inteiro é um só link.
+**Cartão**: foto (ou o desenho do tipo), tipo e cidade, nome, resumo, aberto/fechado, preço e autor da foto. O cartão inteiro é um só link. No celular, o cartão sem foto é horizontal: o desenho vira uma faixa ao lado do texto.
 
 **Busca vazia**: "Não encontramos 'casa de farinha'." Oferece limpar os filtros e "Sugerir este lugar", com o termo já preenchido no relato.
 
@@ -44,23 +44,26 @@ Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar
 A ordem segue o que as pessoas disseram procurar primeiro.
 
 1. Nome, tipo, cidade e foto de capa, com crédito.
-2. **Agora**: "Aberto até 15h", "Fechado · abre segunda às 11h", "Horário não informado" ou o texto de `closed_note`.
+2. **Agora**: "Aberto até 15h", "Fechado · abre hoje às 17h" (ou "amanhã", ou o dia da semana), "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
-4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade.
-5. As outras fotos, com crédito. Cada uma abre inteira.
-6. Sobre.
+4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço.
+5. Sobre.
+6. As outras fotos, em miniatura, com autor e licença. Cada uma abre inteira, e "Créditos completos" traz o aviso de adaptação e a fonte.
 7. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
-8. Horários da semana, com "Em feriados, confirme antes".
-9. Contato. Cada canal é um link (`tel:`, WhatsApp, Instagram, site).
+8. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
+9. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
 10. Próximos eventos no lugar, se houver.
-11. "Verificado em 12/01/2027 · Telefone, com a recepção" e, se couber, "Pode ter mudado".
-12. "Algo errado aqui?", que abre o relato.
+11. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
+12. "Compartilhar", que usa o menu do aparelho ou copia o link.
+13. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
+
+O HTML já chega com o conteúdo público e com título, resumo e foto para a prévia em aplicativos de mensagem. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
 
 Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
 
 ## Agenda
 
-Atalhos "Hoje", "Esta semana" e "Este mês", filtro de cidade e lista agrupada por dia. Cada item mostra horário, título, lugar e preço; "Entrada não informada" quando faltar. "Esta semana" vai de hoje a domingo.
+Atalhos "Hoje", "Esta semana" e "Este mês", filtro de cidade e lista em linha do tempo: a data de cada dia em um bloco, um traço ligando os dias e um ponto para cada evento a mais no dia. Abre em "Este mês". Cada item mostra horário, título, lugar e preço; "Entrada não informada" quando faltar. "Esta semana" vai de hoje a domingo.
 
 Evento de vários dias aparece uma vez, no topo, com "De 27/01 até 02/02". Conta como de vários dias o que dura 24 horas ou mais: uma festa que atravessa a madrugada é de uma noite só. Sem término informado, mostra só o início. Página de evento encerrado diz "Já aconteceu".
 
@@ -100,8 +103,9 @@ Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica
 
 | Medida | Valor |
 | :--- | :--- |
-| Fonte | Inter, via `next/font`; texto 16/24, apoio 14/20 |
-| Título da página | 26/32 no celular, 30/36 no desktop, peso 500 |
+| Fonte do texto | Inter, via `next/font`; texto 16/24, apoio 14/20 |
+| Fonte dos títulos | Bricolage Grotesque, via `next/font`, só em `h1`, `h2` e no nome do projeto |
+| Título da página | 30/34 no celular, 38/42 no desktop, peso 750 |
 | Botão e filtro | 40 px de altura, pílula; 44 px em tela de toque |
 | Campo | 44 px, texto de 16 px (evita o zoom automático do iOS) |
 | Cartão | Borda de 1 px, raio 16, sem sombra |
@@ -109,6 +113,6 @@ Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica
 
 **Controles em `components/ui/`**: `Button`, `TextField`, `TextArea`, `Select`, `FilterToggle`, `Notice`, `EmptyState`, `Skeleton`, `Dialog` e `TextLink`. Nenhum aceita `className` ou `style`. Composições como `PlaceCard` e `OpenStatus` ficam em `components/`.
 
-**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, as bandeirinhas e os desenhos de tipo (`components/Icon.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
+**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, as bandeirinhas e os desenhos de tipo (`components/Icon.js` e `components/Motif.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
 
 A conferência de cada tela está em [quickstart.md](../quickstart.md#conferir-uma-tela).

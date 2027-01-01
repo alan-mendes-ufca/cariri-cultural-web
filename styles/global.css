@@ -49,18 +49,22 @@ a {
   outline: 3px solid var(--control-border);
   outline-offset: 3px;
 }
+h1,
+h2 {
+  font-family: var(--font-display, sans-serif);
+}
 h1 {
-  font-size: 26px;
-  line-height: 32px;
-  font-weight: 500;
-  letter-spacing: -0.045em;
+  font-size: 30px;
+  line-height: 34px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
   margin: 0 0 16px;
 }
 h2 {
   font-size: 20px;
   line-height: 28px;
-  font-weight: 550;
-  letter-spacing: -0.025em;
+  font-weight: 700;
+  letter-spacing: -0.015em;
   margin: 0 0 12px;
 }
 p {
@@ -101,8 +105,8 @@ section {
 }
 @media (min-width: 760px) {
   h1 {
-    font-size: 30px;
-    line-height: 36px;
+    font-size: 38px;
+    line-height: 42px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -158,4 +162,18 @@ textarea {
   font-size: 14px;
   line-height: 20px;
   margin: 0;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+img[data-focus="top"] {
+  object-position: 50% 0;
+}
+img[data-focus="bottom"] {
+  object-position: 50% 100%;
 }

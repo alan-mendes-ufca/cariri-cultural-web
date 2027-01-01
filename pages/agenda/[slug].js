@@ -3,6 +3,8 @@ import { useRouter } from "next/router";
 import PageLayout from "components/PageLayout";
 import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
 import ReportButton from "components/ReportButton";
+import ShareButton from "components/ShareButton";
+import { getEventProps } from "components/serverData";
 import Verification from "components/Verification";
 import useApi from "components/useApi";
 import ApiState from "components/ApiState";
@@ -16,7 +18,7 @@ import {
   lastsDays,
   localDate,
 } from "components/dates";
-import { getEntrance, prices } from "components/placeOptions";
+import { getEntrance, getPreviewImage, prices } from "components/placeOptions";
 import detail from "components/PlaceDetails.module.css";
 function Details({ event, canEdit }) {
   const [cover, ...photos] = event.photos;
@@ -92,7 +94,6 @@ function Details({ event, canEdit }) {
           </Button>
         </div>
       </section>
-      {photos.length > 0 && <PlacePhotos photos={photos} />}
       <section className={detail.section}>
         <h2>Sobre</h2>
         <p className={detail.lead}>{event.summary}</p>
@@ -103,9 +104,11 @@ function Details({ event, canEdit }) {
           </p>
         )}
       </section>
+      {photos.length > 0 && <PlacePhotos photos={photos} />}
       <Verification item={event} />
       {event.published_at && (
-        <div>
+        <div className="row">
+          <ShareButton title={event.title} />
           <ReportButton kind="wrong_data" eventSlug={event.slug}>
             Algo errado aqui?
           </ReportButton>
@@ -114,28 +117,32 @@ function Details({ event, canEdit }) {
     </article>
   );
 }
-function EventDetails({ user }) {
+export const getServerSideProps = getEventProps;
+export default function Evento({ initial, origin }) {
   const router = useRouter();
   const request = useApi(
     typeof router.query.slug === "string"
       ? "/events/" + encodeURIComponent(router.query.slug)
       : null,
+    { initial },
   );
+  const event = request.data;
   return (
-    <ApiState request={request}>
-      {request.data && (
-        <Details
-          event={request.data}
-          canEdit={user?.features.includes("update:event")}
-        />
+    <PageLayout
+      title={event?.title || "Evento"}
+      description={event?.summary}
+      image={getPreviewImage(event?.photos?.[0], origin)}
+    >
+      {(user) => (
+        <ApiState request={request}>
+          {event && (
+            <Details
+              event={event}
+              canEdit={user?.features.includes("update:event")}
+            />
+          )}
+        </ApiState>
       )}
-    </ApiState>
-  );
-}
-export default function Evento() {
-  return (
-    <PageLayout title="Evento">
-      {(user) => <EventDetails user={user} />}
     </PageLayout>
   );
 }

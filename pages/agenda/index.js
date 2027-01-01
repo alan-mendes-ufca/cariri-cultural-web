@@ -12,6 +12,7 @@ import Select from "components/ui/Select";
 import {
   formatDay,
   formatShortDay,
+  getDayParts,
   getPeriod,
   lastsDays,
   localDate,
@@ -33,11 +34,27 @@ function groupByDay(events) {
   }
   return [...groups];
 }
+// O bloco é lido de uma vez só: "Hoje, sexta-feira, 1 de janeiro".
+function DayHeading({ day }) {
+  const today = day === localDate();
+  const { weekday, date, month } = getDayParts(day);
+  return (
+    <h2 className={styles.date} data-today={today || undefined}>
+      <span className="srOnly">
+        {today && "Hoje, "}
+        {formatDay(day)}
+      </span>
+      <span aria-hidden="true">{today ? "hoje" : weekday}</span>
+      <strong aria-hidden="true">{date}</strong>
+      <span aria-hidden="true">{month}</span>
+    </h2>
+  );
+}
 function Agenda() {
   const router = useRouter();
   const name = Object.hasOwn(periods, router.query.periodo)
     ? router.query.periodo
-    : "semana";
+    : "mes";
   const city = typeof router.query.city === "string" ? router.query.city : "";
   const query = new URLSearchParams({
     ...getPeriod(name),
@@ -79,15 +96,17 @@ function Agenda() {
           ))}
         <Select
           filter
+          hideLabel
           label="Cidade"
           value={city}
           onChange={(event) => change({ city: event.target.value })}
-          options={cityOptions("Todas")}
+          options={cityOptions("Cidade: todas")}
         />
       </section>
-      <ApiState request={request}>
+      <ApiState request={request} skeleton="list">
         {request.empty ? (
           <EmptyState
+            motif="cultura"
             title={
               "Nenhum evento confirmado " +
               period.empty +
@@ -114,35 +133,38 @@ function Agenda() {
             </ReportButton>
           </EmptyState>
         ) : (
-          <>
+          <div className={styles.timeline}>
             {long.length > 0 && (
               <section className={styles.day}>
-                <h2>Vários dias</h2>
-                {long.map((event) => (
-                  <EventItem key={event.slug} event={event} />
-                ))}
+                <h2 className={styles.date}>
+                  <span className={styles.several}>Vários dias</span>
+                </h2>
+                <div className={styles.events}>
+                  {long.map((event) => (
+                    <EventItem key={event.slug} event={event} />
+                  ))}
+                </div>
               </section>
             )}
             {days.map(([day, events]) => (
               <section className={styles.day} key={day}>
-                <h2>
-                  {day === localDate() ? "Hoje · " : ""}
-                  {formatDay(day)}
-                </h2>
-                {events.map((event) => (
-                  <EventItem
-                    key={event.slug}
-                    event={event}
-                    // Começou ontem à noite e ainda não acabou.
-                    showDate={
-                      day < localDate() &&
-                      "Desde " + formatShortDay(event.starts_at)
-                    }
-                  />
-                ))}
+                <DayHeading day={day} />
+                <div className={styles.events}>
+                  {events.map((event) => (
+                    <EventItem
+                      key={event.slug}
+                      event={event}
+                      // Começou ontem à noite e ainda não acabou.
+                      showDate={
+                        day < localDate() &&
+                        "Desde " + formatShortDay(event.starts_at)
+                      }
+                    />
+                  ))}
+                </div>
               </section>
             ))}
-          </>
+          </div>
         )}
       </ApiState>
     </div>

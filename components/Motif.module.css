@@ -1,0 +1,42 @@
+/* As cores são as da gravura e não mudam com o tema. Cada tipo troca os papéis
+   delas, para que dois lugares sem foto não pareçam o mesmo. */
+.motif {
+  --motif-paper: #f0d3a6;
+  --motif-ink: #3d1a10;
+  --motif-accent: #d9480f;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--motif-paper, #f0d3a6);
+}
+.motif[data-motif="cultura"] {
+  --motif-paper: #d9480f;
+  --motif-accent: #f7e3c4;
+}
+.motif[data-motif="fe"] {
+  --motif-paper: #e8a860;
+}
+.motif[data-motif="comida"] {
+  --motif-paper: #3d1a10;
+  --motif-ink: #f0d3a6;
+}
+.ink {
+  fill: var(--motif-ink, #3d1a10);
+}
+.accent {
+  fill: var(--motif-accent, #d9480f);
+}
+.paper,
+.cutFill {
+  fill: var(--motif-paper, #f0d3a6);
+}
+.line,
+.cut {
+  fill: none;
+  stroke: var(--motif-ink, #3d1a10);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cut {
+  stroke: var(--motif-paper, #f0d3a6);
+}

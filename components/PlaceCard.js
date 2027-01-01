@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Icon from "./Icon";
+import Motif from "./Motif";
 import OpenStatus from "./OpenStatus";
 import PriceLevel from "./PriceLevel";
 import { categories, photoAuthor } from "./placeOptions";
@@ -9,7 +10,9 @@ export default function PlaceCard({ place }) {
   return (
     <Link
       href={"/lugares/" + encodeURIComponent(place.slug)}
-      className={styles.card}
+      className={[styles.card, !place.photo && styles.withoutPhoto]
+        .filter(Boolean)
+        .join(" ")}
     >
       <div className={styles.media}>
         {place.photo ? (
@@ -20,26 +23,18 @@ export default function PlaceCard({ place }) {
             fill
             sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 340px"
             className={styles.photo}
+            data-focus={place.photo.focus || undefined}
           />
         ) : (
-          <div className={styles.placeholder} data-category={place.category}>
-            <span className={styles.motif}>
-              <Icon name={place.category} size={190} />
-            </span>
-            <h2>{place.name}</h2>
-          </div>
+          <Motif name={place.category} />
         )}
-        <span className={styles.category}>
-          <Icon name={place.category} />
-          {categories[place.category]}
-        </span>
       </div>
       <div className={styles.content}>
-        {place.photo && <h2>{place.name}</h2>}
-        <span className={styles.city}>
-          <Icon name="pin" size={16} />
-          {place.city}
+        <span className={styles.category}>
+          <Icon name={place.category} size={16} />
+          {categories[place.category]} · {place.city}
         </span>
+        <h2>{place.name}</h2>
         <p>{place.summary}</p>
         <div className={styles.meta}>
           <span className={styles.metaItem}>

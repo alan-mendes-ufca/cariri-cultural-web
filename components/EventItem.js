@@ -12,7 +12,13 @@ export default function EventItem({ event, showDate }) {
     >
       {event.photo && (
         <span className={styles.photo}>
-          <Image src={event.photo.path} alt="" fill sizes="96px" />
+          <Image
+            src={event.photo.path}
+            alt=""
+            fill
+            sizes="96px"
+            data-focus={event.photo.focus || undefined}
+          />
         </span>
       )}
       <span className={styles.body}>

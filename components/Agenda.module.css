@@ -1,19 +1,89 @@
 .filters {
   display: flex;
   flex-wrap: wrap;
-  align-items: end;
+  align-items: center;
   gap: 12px;
 }
 .filters > div:last-child {
   flex: 1 1 180px;
   max-width: 280px;
 }
+/* Linha do tempo: um traço liga os dias, e um ponto marca cada evento a mais
+   no mesmo dia. */
+.timeline {
+  --date-width: 76px;
+  --date-gap: 16px;
+  --day-gap: 36px;
+  display: grid;
+  gap: var(--day-gap, 36px);
+}
 .day {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--date-width, 76px) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--date-gap, 16px);
+}
+.day::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: calc(var(--day-gap, 36px) * -1);
+  left: calc(var(--date-width, 76px) / 2 - 1px);
+  width: 2px;
+  background: var(--border, #eae2dd);
+}
+.day:last-child::before {
+  bottom: 0;
+  background: linear-gradient(var(--border, #eae2dd) 60%, transparent);
+}
+.events > a {
+  position: relative;
+}
+.events > a + a::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: calc(-6px - var(--date-gap, 16px) - var(--date-width, 76px) / 2);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--brand, #d9480f);
+  box-shadow: 0 0 0 4px var(--bg, #faf8f6);
+}
+.events {
   display: grid;
   gap: 12px;
 }
-.day h2 {
+.date {
+  position: sticky;
+  top: 16px;
+  z-index: 1;
   margin: 0;
+  padding: 10px 4px 12px;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  border-radius: 14px;
+  /* Cores da gravura: não mudam com o tema. */
+  background: #f0d3a6;
+  color: #3d1a10;
+  font-size: 15px;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+.date strong {
+  font-size: 36px;
+  line-height: 38px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.date[data-today] {
+  background: #3d1a10;
+  color: #f7e3c4;
+}
+.several {
+  padding-block: 10px;
 }
 .item {
   display: flex;
@@ -79,6 +149,18 @@
   margin-top: 2px;
 }
 @media (max-width: 450px) {
+  .timeline {
+    --date-width: 56px;
+    --date-gap: 10px;
+    --day-gap: 32px;
+  }
+  .date {
+    font-size: 13px;
+  }
+  .date strong {
+    font-size: 28px;
+    line-height: 32px;
+  }
   .item {
     padding: 14px;
     gap: 12px;

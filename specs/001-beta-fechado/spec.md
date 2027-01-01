@@ -8,7 +8,7 @@
 
 **Input**: "Construir um MVP em beta fechado para que pessoas próximas testem o aplicativo."
 
-> **Mudou em 01/01/2027**: a consulta é pública, e convites e relatos estão desligados. O [ADR 0002](../../docs/adr/0002-consulta-publica-sem-conta.md) prevalece sobre a US1, FR-001 a FR-006 e FR-029.
+> **Mudou em 01/01/2027**: a consulta é pública, e convites e relatos estão desligados. Com isso, lugares e eventos também podem ser compartilhados. O [ADR 0002](../../docs/adr/0002-consulta-publica-sem-conta.md) prevalece sobre a US1, FR-001 a FR-006 e FR-029.
 
 ## A pergunta do beta
 
@@ -154,7 +154,7 @@ A pessoa avisa que um dado está errado, sugere um lugar ou deixa um comentário
 - **FR-006**: Criar a conta com o convite DEVE bastar para entrar, sem confirmação de e-mail.
 - **FR-007**: A pessoa DEVE poder entrar, sair, ver os próprios dados e trocar a senha.
 - **FR-008**: O sistema DEVE explicar que dados guarda, por quê e como pedir a exclusão.
-- **FR-009**: Buscadores NÃO DEVEM indexar o beta.
+- **FR-009**: Buscadores NÃO DEVEM indexar o beta. Aplicativos de mensagem PODEM ler lugares e eventos publicados, para mostrar a prévia do link.
 
 **Lugares (US2)**
 
@@ -237,7 +237,6 @@ Se SC-005 e SC-006 falharem, o próximo passo é rever o conteúdo e a proposta,
 | Funcionalidade | Por que fica fora | Quando reavaliar |
 | :--- | :--- | :--- |
 | Salvar lugares | Útil, mas não ajuda a responder à pergunta do beta | Primeira da fila depois do beta |
-| Compartilhar | Quem recebe o link sem ter conta não consegue abrir | Na abertura ao público |
 | Avaliações e comentários | Ficariam vazias com 20 pessoas e exigem moderação | Quando houver uso recorrente |
 | Mapa e "Perto de mim" | A cidade já filtra bem dezenas de lugares | Se quem testar pedir |
 | Roteiros | Nome e finalidade confundiram nos testes | Depois de "Salvar lugares" |

@@ -31,6 +31,16 @@ export function formatDay(date) {
   });
   return text[0].toUpperCase() + text.slice(1);
 }
+// As partes do bloco de data: { weekday: "sex", date: "1", month: "jan" }.
+export function getDayParts(date) {
+  const [weekday, month] = [{ weekday: "short" }, { month: "short" }].map(
+    (options) =>
+      new Date(date)
+        .toLocaleDateString("pt-BR", { timeZone: "UTC", ...options })
+        .replace(".", ""),
+  );
+  return { weekday, date: String(new Date(date).getUTCDate()), month };
+}
 export function formatShortDay(value) {
   return new Date(value).toLocaleDateString("pt-BR", {
     timeZone,
@@ -45,8 +55,20 @@ export function formatTime(value) {
       hour: "2-digit",
       minute: "2-digit",
     })
+    .replace(/^0/, "")
     .replace(":00", "h")
     .replace(":", "h");
+}
+// "hoje", "amanhã" ou o dia da semana, para datas de até uma semana à frente.
+export function formatRelativeDay(value, now = Date.now()) {
+  const day = localDate(value);
+  const today = localDate(now);
+  if (day === today) return "hoje";
+  if (day === addDays(today, 1)) return "amanhã";
+  return new Date(value).toLocaleDateString("pt-BR", {
+    timeZone,
+    weekday: "long",
+  });
 }
 // Uma festa que atravessa a madrugada ainda é de uma noite só.
 export function lastsDays(event) {

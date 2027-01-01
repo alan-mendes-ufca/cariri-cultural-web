@@ -81,6 +81,10 @@ const photos = Joi.array()
       credit: shortText.label("autor da foto"),
       license: shortText.label("licença da foto"),
       source_url: url.label("fonte da foto"),
+      // A parte que não pode ser cortada. Sem valor, é o centro.
+      focus: Joi.valid("top", "bottom", "", null).label(
+        "enquadramento da foto",
+      ),
     }),
   );
 

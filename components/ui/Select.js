@@ -8,11 +8,14 @@ export default function Select({
   options,
   required,
   filter,
+  hideLabel,
 }) {
   const id = useId();
   return (
     <div className={styles.field}>
-      <label htmlFor={id}>{label}</label>
+      <label htmlFor={id} className={hideLabel && "srOnly"}>
+        {label}
+      </label>
       <div className={styles.selectWrap}>
         <select
           id={id}

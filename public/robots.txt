@@ -1,2 +1,10 @@
+# Só a prévia do link em aplicativos de mensagem. O site segue fora dos buscadores.
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Twitterbot
+Disallow: /api/
+Disallow: /curadoria
+
 User-agent: *
 Disallow: /

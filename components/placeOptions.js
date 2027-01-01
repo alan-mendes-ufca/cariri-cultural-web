@@ -25,6 +25,19 @@ export const prices = [
 export function photoAuthor(credit) {
   return credit.replace(/ \(redimensionada[^)]*\)$/, "");
 }
+// Passa pelo otimizador do Next.js, que entrega JPEG a quem não lê WebP, como
+// alguns aplicativos de mensagem.
+export function getPreviewImage(photo, origin) {
+  return (
+    photo &&
+    `${origin}/_next/image?url=${encodeURIComponent(photo.path)}&w=1200&q=75`
+  );
+}
+export const focusOptions = [
+  { value: "", label: "Centro" },
+  { value: "top", label: "Parte de cima" },
+  { value: "bottom", label: "Parte de baixo" },
+];
 export const serviceFormats = {
   mesa: "À mesa",
   self_service: "Self-service",

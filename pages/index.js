@@ -11,7 +11,7 @@ import Select from "components/ui/Select";
 import FilterToggle from "components/ui/FilterToggle";
 import EmptyState from "components/ui/EmptyState";
 import PlaceCard from "components/PlaceCard";
-import { cities, categories, prices } from "components/placeOptions";
+import { categories, cityOptions, priceOptions } from "components/placeOptions";
 import styles from "components/PlaceCard.module.css";
 const keys = ["q", "city", "category", "max_price", "open_now"];
 function Places() {
@@ -38,7 +38,6 @@ function Places() {
   function clear() {
     router.push("/", undefined, { shallow: true, scroll: false });
   }
-  const all = { value: "", label: "Todos" };
   return (
     <div className="stack">
       <Banner title="Lugares">
@@ -80,9 +79,13 @@ function Places() {
                 aria-pressed={active}
                 onClick={() => change("category", active ? "" : value)}
               >
-                <Icon name={value} size={22} />
+                <Icon name={value} size={24} />
                 {label}
-                {active && <span aria-hidden="true">✓</span>}
+                {active && (
+                  <span className={styles.check} aria-hidden="true">
+                    ✓
+                  </span>
+                )}
               </button>
             );
           })}
@@ -90,26 +93,19 @@ function Places() {
         <div className={styles.filters}>
           <Select
             filter
+            hideLabel
             label="Cidade"
             value={filters.city || ""}
             onChange={(e) => change("city", e.target.value)}
-            options={[
-              all,
-              ...cities.map((city) => ({ value: city, label: city })),
-            ]}
+            options={cityOptions("Cidade: todas")}
           />
           <Select
             filter
+            hideLabel
             label="Preço"
             value={filters.max_price || ""}
             onChange={(e) => change("max_price", e.target.value)}
-            options={[
-              all,
-              ...prices.map((label, index) => ({
-                value: String(index),
-                label,
-              })),
-            ]}
+            options={priceOptions("Preço: todos")}
           />
           <FilterToggle
             active={filters.open_now === "true"}
@@ -126,7 +122,7 @@ function Places() {
           </div>
         )}
       </section>
-      <ApiState request={request}>
+      <ApiState request={request} skeleton="cards">
         <div className={styles.resultsHeader}>
           <p role="status">
             {request.data?.length ?? 0}{" "}

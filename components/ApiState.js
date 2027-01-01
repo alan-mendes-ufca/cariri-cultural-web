@@ -17,13 +17,14 @@ export function ApiError({ error, retry }) {
     </Notice>
   );
 }
-export default function ApiState({ request, children }) {
+export default function ApiState({ request, skeleton, children }) {
   const router = useRouter();
   useEffect(() => {
     if (request.expired && router.isReady)
       router.replace(loginPath(router.asPath));
   }, [request.expired, router]);
-  if (request.loading || request.expired) return <Skeleton />;
+  if (request.loading || request.expired)
+    return <Skeleton variant={skeleton} />;
   if (request.error)
     return <ApiError error={request.error} retry={request.mutate} />;
   return children;
