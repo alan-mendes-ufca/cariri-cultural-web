@@ -96,13 +96,14 @@ CHECK (published_at IS NULL OR (
       "alt": "Estátua do Padre Cícero vista da base",
       "credit": "Nome do autor",
       "license": "CC BY-SA 4.0",
-      "source_url": "https://commons.wikimedia.org/..."
+      "source_url": "https://commons.wikimedia.org/...",
+      "focus": "top"
     }
   ]
 }
 ```
 
-`weekday` vai de 0 (domingo) a 6. Dois turnos no mesmo dia são dois itens. As fotos ficam em `public/photos/` e entram por commit.
+`weekday` vai de 0 (domingo) a 6. Dois turnos no mesmo dia são dois itens. As fotos ficam em `public/photos/` e entram por commit. `focus` é opcional: `top` ou `bottom` dizem que parte da foto não pode ser cortada; sem ele, vale o centro.
 
 ## `events`
 
