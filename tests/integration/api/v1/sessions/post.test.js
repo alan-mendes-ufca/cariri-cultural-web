@@ -1,6 +1,8 @@
 import { version as uuidVersion } from "uuid";
 import setCookieParser from "set-cookie-parser";
 import orchestrator from "tests/orchestrator.js";
+import database from "infra/database.js";
+import loginAttempt from "models/loginAttempt.js";
 import session from "models/session.js";
 import webserver from "infra/webserver.js";
 
@@ -182,5 +184,49 @@ describe("POST /api/v1/sessions", () => {
         sameSite: "Lax",
       });
     });
+
+    test("With too many attempts from the same address", async () => {
+      await orchestrator.createUser({
+        email: "insistente@curso.dev",
+        password: "senha-correta",
+      });
+
+      const limited = "203.0.113.7";
+
+      for (let attempt = 1; attempt <= loginAttempt.MAX_ATTEMPTS; attempt++) {
+        const response = await postSession("senha-errada", limited);
+        expect(response.status).toBe(401);
+      }
+
+      // Nem a senha certa entra
+      const response = await postSession("senha-correta", limited);
+
+      expect(response.status).toBe(429);
+      expect(await response.json()).toEqual({
+        name: "TooManyRequestsError",
+        message: "Foram tentativas demais para entrar.",
+        action: "Espere 15 minutos e tente novamente.",
+        status_code: 429,
+      });
+
+      // De outro endereço, a dona da conta entra
+      const otherResponse = await postSession("senha-correta", "203.0.113.8");
+      expect(otherResponse.status).toBe(201);
+
+      // Depois da espera, o primeiro endereço também
+      await database.query(
+        "UPDATE login_attempts SET created_at = NOW() - interval '16 minutes';",
+      );
+      const laterResponse = await postSession("senha-correta", limited);
+      expect(laterResponse.status).toBe(201);
+    });
   });
 });
+
+async function postSession(password, ip) {
+  return await fetch(`${webserver.origin}/api/v1/sessions`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "X-Real-IP": ip },
+    body: JSON.stringify({ email: "insistente@curso.dev", password }),
+  });
+}

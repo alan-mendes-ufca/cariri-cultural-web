@@ -11,6 +11,7 @@ import {
   NotFoundError,
   UnauthorizedError,
   ForbiddenError,
+  TooManyRequestsError,
 } from "infra/errors";
 
 function onNoMatchHandler(request, response) {
@@ -22,7 +23,8 @@ function onErrorHandler(error, request, response) {
   if (
     error instanceof ValidationError ||
     error instanceof NotFoundError ||
-    error instanceof ForbiddenError
+    error instanceof ForbiddenError ||
+    error instanceof TooManyRequestsError
   ) {
     return response.status(error.statusCode).json(error);
   }
