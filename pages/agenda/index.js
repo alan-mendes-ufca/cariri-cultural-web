@@ -82,7 +82,7 @@ function Agenda() {
           label="Cidade"
           value={city}
           onChange={(event) => change({ city: event.target.value })}
-          options={cityOptions("Todas")}
+          options={cityOptions("Todas as cidades")}
         />
       </section>
       <ApiState request={request}>

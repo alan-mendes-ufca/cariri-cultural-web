@@ -45,8 +45,20 @@ export function formatTime(value) {
       hour: "2-digit",
       minute: "2-digit",
     })
+    .replace(/^0/, "")
     .replace(":00", "h")
     .replace(":", "h");
+}
+// "hoje", "amanhã" ou o dia da semana, para datas de até uma semana à frente.
+export function formatRelativeDay(value, now = Date.now()) {
+  const day = localDate(value);
+  const today = localDate(now);
+  if (day === today) return "hoje";
+  if (day === addDays(today, 1)) return "amanhã";
+  return new Date(value).toLocaleDateString("pt-BR", {
+    timeZone,
+    weekday: "long",
+  });
 }
 // Uma festa que atravessa a madrugada ainda é de uma noite só.
 export function lastsDays(event) {
