@@ -5,8 +5,9 @@ import webserver from "infra/webserver.js";
 
 const WIDTH = 1200;
 const HEIGHT = 630;
-const BAND_HEIGHT = 134;
-const PHOTO_HEIGHT = HEIGHT - BAND_HEIGHT;
+// A chapada do alto da faixa sobe sobre a foto.
+const BAND_HEIGHT = 160;
+const PHOTO_HEIGHT = 526;
 const PHOTO_PATH = /^\/photos\/[\w.-]+$/;
 
 const POSITIONS = {
@@ -40,7 +41,7 @@ async function send(response, photo) {
   );
 
   const image = new ImageResponse(
-    <div style={{ display: "flex", flexDirection: "column" }}>
+    <div style={{ display: "flex", width: WIDTH, height: HEIGHT }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={photoSource}
@@ -53,13 +54,19 @@ async function send(response, photo) {
         }}
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={bandSource} alt="" width={WIDTH} height={BAND_HEIGHT} />
+      <img
+        src={bandSource}
+        alt=""
+        width={WIDTH}
+        height={BAND_HEIGHT}
+        style={{ position: "absolute", left: 0, bottom: 0 }}
+      />
       {photo.credit && (
         <div
           style={{
             position: "absolute",
             right: 36,
-            bottom: 34,
+            bottom: 38,
             width: 520,
             display: "flex",
             justifyContent: "flex-end",

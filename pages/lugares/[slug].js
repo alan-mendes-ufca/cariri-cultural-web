@@ -6,7 +6,7 @@ import ApiState from "components/ApiState";
 import Button from "components/ui/Button";
 import TextLink from "components/ui/TextLink";
 import Icon from "components/Icon";
-import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
+import PlacePhotos, { PhotoCredits } from "components/PlacePhotos";
 import OpenStatus from "components/OpenStatus";
 import PriceLevel from "components/PriceLevel";
 import ReportButton from "components/ReportButton";
@@ -83,7 +83,16 @@ function Details({ place, canEdit }) {
     ],
     ["Site", place.website, place.website && getHost(place.website)],
   ].filter(([, url]) => url);
-  const [cover, ...photos] = place.photos || [];
+  const extras = [
+    ["Regras", place.rules],
+    ["Segurança", place.safety],
+    ["Atendimento", serviceFormats[place.service_format]],
+    [
+      "Cardápio",
+      place.menu_url && <TextLink href={place.menu_url}>Ver cardápio</TextLink>,
+    ],
+  ].filter(([, value]) => value);
+  const photos = place.photos || [];
   const today = new Date(localDate()).getUTCDay();
   return (
     <article className="stack">
@@ -107,7 +116,7 @@ function Details({ place, canEdit }) {
             </TextLink>
           )}
         </p>
-        {cover && <CoverPhoto photo={cover} />}
+        {photos.length > 0 && <PlacePhotos photos={photos} />}
       </header>
       <section className={detail.facts} aria-label="Informações para a visita">
         <div className={detail.fact}>
@@ -136,56 +145,33 @@ function Details({ place, canEdit }) {
         </div>
         <div className={detail.directions}>
           {place.address && <small>{place.address}</small>}
-          <Button href={map}>
-            Como chegar <span aria-hidden="true">↗</span>
-          </Button>
+          <div className={detail.actions}>
+            <Button href={map}>
+              Como chegar <span aria-hidden="true">↗</span>
+            </Button>
+            {place.published_at && <ShareButton title={place.name} />}
+          </div>
         </div>
       </section>
-      {(place.summary || place.description) && (
+      {(place.summary || place.description || extras.length > 0) && (
         <section className={detail.section}>
           <h2>Sobre</h2>
           <p className={detail.lead}>{place.summary}</p>
           {place.description && <p>{place.description}</p>}
+          {extras.length > 0 && (
+            <dl className={detail.dataRows}>
+              {extras.map(([label, value]) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
         </section>
       )}
-      {photos.length > 0 && <PlacePhotos photos={photos} />}
-      <section className="panel">
-        <h2>Antes de ir</h2>
-        <dl className={detail.dataRows}>
-          {place.rules && (
-            <div>
-              <dt>Regras</dt>
-              <dd>{place.rules}</dd>
-            </div>
-          )}
-          <div>
-            <dt>Acessibilidade</dt>
-            <dd>{place.accessibility || <Missing place={place} />}</dd>
-          </div>
-          {place.safety && (
-            <div>
-              <dt>Segurança</dt>
-              <dd>{place.safety}</dd>
-            </div>
-          )}
-          {place.service_format && (
-            <div>
-              <dt>Atendimento</dt>
-              <dd>{serviceFormats[place.service_format]}</dd>
-            </div>
-          )}
-          {place.menu_url && (
-            <div>
-              <dt>Cardápio</dt>
-              <dd>
-                <TextLink href={place.menu_url}>Ver cardápio</TextLink>
-              </dd>
-            </div>
-          )}
-        </dl>
-      </section>
       {(place.opening_hours?.length > 0 || place.opening_note) && (
-        <section className="panel">
+        <section className={detail.section}>
           <h2>Horários da semana</h2>
           {place.opening_hours?.length > 0 && (
             <dl className={[detail.dataRows, detail.hours].join(" ")}>
@@ -214,6 +200,14 @@ function Details({ place, canEdit }) {
         </section>
       )}
       <section className={detail.section}>
+        <h2>Acessibilidade</h2>
+        {place.accessibility ? (
+          <p>{place.accessibility}</p>
+        ) : (
+          <Missing place={place} />
+        )}
+      </section>
+      <section className={detail.section}>
         <h2>Contato</h2>
         {contact.length ? (
           <ul className={detail.contacts}>
@@ -235,6 +229,7 @@ function Details({ place, canEdit }) {
             <EventItem
               key={event.slug}
               event={event}
+              inset
               showDate={!lastsDays(event) && formatShortDay(event.starts_at)}
             />
           ))}
@@ -243,12 +238,12 @@ function Details({ place, canEdit }) {
       <Verification item={place} />
       {place.published_at && (
         <div className="row">
-          <ShareButton title={place.name} />
           <ReportButton kind="wrong_data" placeSlug={place.slug}>
             Algo errado aqui?
           </ReportButton>
         </div>
       )}
+      <PhotoCredits photos={photos} />
     </article>
   );
 }

@@ -7,6 +7,8 @@ export default function Button({
   type = "button",
   onClick,
   disabled,
+  // Obrigatório em `variant="icon"`, que não tem texto.
+  label,
 }) {
   const style = [styles.button, variant !== "primary" && styles[variant]]
     .filter(Boolean)
@@ -16,7 +18,14 @@ export default function Button({
       {children}
     </Link>
   ) : (
-    <button type={type} onClick={onClick} disabled={disabled} className={style}>
+    <button
+      type={type}
+      onClick={onClick}
+      disabled={disabled}
+      className={style}
+      aria-label={label}
+      title={label}
+    >
       {children}
     </button>
   );

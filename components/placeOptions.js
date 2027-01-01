@@ -26,12 +26,12 @@ export function photoAuthor(credit) {
   return credit.replace(/ \(redimensionada[^)]*\)$/, "");
 }
 // A imagem montada sai em PNG, pesada para aplicativos de mensagem. O otimizador
-// do Next.js a entrega comprimida. Sem foto, vale a prévia geral do projeto.
+// do Next.js a entrega comprimida e com 750 × 394, que basta para o cartão. Sem foto, vale a prévia geral do projeto.
 export function getPreviewImage(type, item, origin) {
   if (!origin) return undefined;
   if (!item?.photos?.length) return origin + "/previa.jpg";
   const path = `/api/v1/${type}/${item.slug}/preview`;
-  return `${origin}/_next/image?url=${encodeURIComponent(path)}&w=1200&q=75`;
+  return `${origin}/_next/image?url=${encodeURIComponent(path)}&w=750&q=75`;
 }
 export const focusOptions = [
   { value: "", label: "Centro" },

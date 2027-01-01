@@ -5,7 +5,7 @@ import detail from "./PlaceDetails.module.css";
 export default function Verification({ item }) {
   const sources = parseSources(item.source);
   return (
-    <section className={detail.verification}>
+    <section className={[detail.section, detail.verification].join(" ")}>
       <h2>
         <Icon name="check" />
         {item.verified_at

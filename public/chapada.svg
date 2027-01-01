@@ -1,0 +1,7 @@
+<!-- Chapada do Araripe com mandacarus. Repete na horizontal. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56">
+  <path fill="#e8a860" d="M-2 38l18-3 10-15h66l12 14 32 2 12-12h58l12 12 24 2v18H-2z"/>
+  <path stroke="#3d1a10" stroke-width="3" stroke-linecap="round" d="M34 22l3 11M46 22l-1 9M58 22l3 12M70 22l-1 9M82 22l3 10M156 26l3 9M168 26l-1 8M180 26l3 10M194 26l-1 8"/>
+  <path fill="#3d1a10" d="M-2 46Q60 36 120 44T242 46v12H-2z"/>
+  <g fill="none" stroke="#f0d3a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(62 52) scale(0.7)" d="M0 0v-26M0-8h-6q-3 0-3-3v-6M0-12h6q3 0 3-3v-5"/><path transform="translate(152 53) scale(0.9)" d="M0 0v-26M0-8h-6q-3 0-3-3v-6M0-12h6q3 0 3-3v-5"/><path transform="translate(226 53) scale(0.65)" d="M0 0v-26M0-8h-6q-3 0-3-3v-6M0-12h6q3 0 3-3v-5"/></g>
+</svg>

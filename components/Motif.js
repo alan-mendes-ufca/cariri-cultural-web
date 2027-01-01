@@ -17,12 +17,7 @@ function Sun({ x, y, r }) {
 }
 const scenes = {
   cultura: (
-    <>
-      <path className={styles.line} strokeWidth="3" d="M-5 22Q160 78 325 22" />
-      <path
-        className={styles.accent}
-        d="M2 25l30 10-6 40-13-12-16 4zM48 40l31 6-3 41-15-11-15 7zM96 48l31 3-1 41-15-10-16 9zM145 50h31v41l-15-10-16 10zM194 51l31-3 1 41-16-8-15 11zM242 45l31-6 4 40-16-5-14 12zM289 34l29-10 8 40-16-4-13 13z"
-      />
+    <g transform="translate(0 -48)">
       <path
         className={styles.ink}
         d="M82 136v72c0 20 35 36 78 36s78-16 78-36v-72z"
@@ -39,7 +34,7 @@ const scenes = {
         strokeWidth="8"
         d="M150 134l74-44M178 138l74-44"
       />
-    </>
+    </g>
   ),
   fe: (
     <>

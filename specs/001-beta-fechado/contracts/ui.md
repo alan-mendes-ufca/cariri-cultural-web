@@ -43,23 +43,24 @@ Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar
 
 A ordem segue o que as pessoas disseram procurar primeiro.
 
-1. Nome, tipo, cidade e foto de capa, com crédito.
+1. Nome, tipo, cidade e fotos: a capa e, logo abaixo, até três miniaturas e um "+". Tocar em qualquer uma abre as fotos em tela cheia, e dá para deslizar entre elas.
 2. **Agora**: "Aberto até 15h", "Fechado · abre hoje às 17h" (ou "amanhã", ou o dia da semana), "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
-4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço.
-5. Sobre.
-6. As outras fotos, em miniatura, com autor e licença. Cada uma abre inteira, e "Créditos completos" traz o aviso de adaptação e a fonte.
-7. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
-8. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
-9. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
-10. Próximos eventos no lugar, se houver.
-11. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
-12. "Compartilhar", que usa o menu do aparelho ou copia o link.
-13. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
+4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço, ao lado do ícone de compartilhar, que usa o menu do aparelho ou copia o link.
+5. Sobre, com regras, segurança, formato de atendimento e cardápio, quando houver.
+6. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
+7. **Acessibilidade**.
+8. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
+9. Próximos eventos no lugar, se houver.
+10. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
+11. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
+12. Créditos das fotos: autor, aviso de adaptação, licença e fonte, na ordem em que elas aparecem.
 
-O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
+Depois das fotos, **toda informação fica em um cartão**, com o mesmo fundo, borda e respiro. Nada fica solto no fundo da página, e não há cartão dentro de cartão.
 
-Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
+O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, a chapada, o autor e a licença. Ela chega com 750 px de largura, para o link não pesar. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
+
+Os itens 2, 3, 8 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
 
 ## Agenda
 
@@ -115,6 +116,6 @@ Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica
 
 **Controles em `components/ui/`**: `Button`, `TextField`, `TextArea`, `Select`, `FilterToggle`, `Notice`, `EmptyState`, `Skeleton`, `Dialog` e `TextLink`. Nenhum aceita `className` ou `style`. Composições como `PlaceCard` e `OpenStatus` ficam em `components/`.
 
-**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, as bandeirinhas e os desenhos de tipo (`components/Icon.js` e `components/Motif.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
+**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, a chapada do rodapé e os desenhos de tipo (`components/Icon.js` e `components/Motif.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
 
 A conferência de cada tela está em [quickstart.md](../quickstart.md#conferir-uma-tela).

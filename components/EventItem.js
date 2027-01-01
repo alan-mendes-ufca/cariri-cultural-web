@@ -4,11 +4,11 @@ import Icon from "./Icon";
 import { formatPeriod } from "./dates";
 import { getEntrance } from "./placeOptions";
 import styles from "./Agenda.module.css";
-export default function EventItem({ event, showDate }) {
+export default function EventItem({ event, showDate, inset = false }) {
   return (
     <Link
       href={"/agenda/" + encodeURIComponent(event.slug)}
-      className={styles.item}
+      className={[styles.item, inset && styles.inset].filter(Boolean).join(" ")}
     >
       {event.photo && (
         <span className={styles.photo}>

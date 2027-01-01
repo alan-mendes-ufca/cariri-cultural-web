@@ -104,6 +104,9 @@ form,
   align-items: center;
   gap: 12px;
 }
+.row:empty {
+  display: none;
+}
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);

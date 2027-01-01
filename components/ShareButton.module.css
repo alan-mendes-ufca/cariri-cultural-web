@@ -1,0 +1,20 @@
+.share {
+  position: relative;
+  flex: none;
+}
+.result {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px);
+  width: max-content;
+  max-width: 220px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--bg, #faf8f6);
+  background: var(--text, #1c1817);
+}
+.result:empty {
+  padding: 0;
+}

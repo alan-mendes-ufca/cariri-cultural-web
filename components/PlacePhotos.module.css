@@ -1,20 +1,18 @@
-.figure {
-  margin: 0;
-  min-width: 0;
-}
-.figure figcaption {
-  padding-top: 8px;
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--text-secondary, #695955);
+.photos {
+  display: grid;
+  gap: 8px;
 }
 .frame {
   display: block;
   position: relative;
+  width: 100%;
+  padding: 0;
   aspect-ratio: 4 / 3;
-  border-radius: 16px;
+  border: 0;
+  border-radius: 12px;
   overflow: hidden;
   background: var(--border, #eae2dd);
+  cursor: pointer;
 }
 .frame img {
   object-fit: cover;
@@ -25,49 +23,80 @@
 }
 .cover {
   aspect-ratio: 16 / 9;
+  border-radius: 16px;
 }
-.photos {
+.thumbs {
   display: grid;
-  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 120px));
+  gap: 8px;
 }
-.photos h2 {
-  margin: 0;
-}
-.gallery {
+.more {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  place-items: center;
+  color: var(--text, #1c1817);
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #eae2dd);
 }
-.gallery .frame {
-  border-radius: 12px;
+.more:hover {
+  border-color: var(--control-border, #8f7f7a);
 }
-.gallery .figure figcaption {
-  font-size: 12px;
-  line-height: 16px;
-  padding-top: 6px;
+/* As cores não mudam com o tema: foto se vê melhor no escuro. */
+.viewer {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  color: #f5f3f2;
+  background: #141313;
+}
+.viewer[open] {
+  display: flex;
+  flex-direction: column;
+}
+.viewerBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+.track {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior: contain;
+  scroll-snap-type: x mandatory;
+  outline-offset: -3px;
+}
+.slide {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+.slide img {
+  object-fit: contain;
 }
 .credits {
-  font-size: 14px;
-  line-height: 20px;
-  color: var(--text-secondary, #695955);
-}
-.credits summary {
-  width: fit-content;
-  padding-block: 12px;
-  cursor: pointer;
-}
-.credits ol {
   margin: 0;
   padding-left: 20px;
   display: grid;
-  gap: 6px;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--text-secondary, #695955);
 }
 @media (max-width: 450px) {
   .cover {
     aspect-ratio: 4 / 3;
   }
-  .gallery {
-    gap: 8px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .track {
+    scroll-behavior: smooth;
   }
 }
 @media (prefers-reduced-motion: reduce) {

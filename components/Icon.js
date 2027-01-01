@@ -43,6 +43,12 @@ const paths = {
       <path d="m8 12.5 2.7 2.7L16 9.5" />
     </>
   ),
+  // Seta de encaminhar
+  share: <path d="m14 5 6 6-6 6M20 11h-9a7 7 0 0 0-7 7v1" />,
+  plus: <path d="M12 5v14M5 12h14" />,
+  close: <path d="m6 6 12 12M18 6 6 18" />,
+  previous: <path d="m15 5-7 7 7 7" />,
+  next: <path d="m9 5 7 7-7 7" />,
 };
 export default function Icon({ name, size = 18 }) {
   return (
