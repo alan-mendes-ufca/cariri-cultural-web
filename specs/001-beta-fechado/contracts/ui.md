@@ -46,7 +46,7 @@ A ordem segue o que as pessoas disseram procurar primeiro.
 1. Nome, tipo, cidade e foto de capa, com crédito.
 2. **Agora**: "Aberto até 15h", "Fechado · abre hoje às 17h" (ou "amanhã", ou o dia da semana), "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
-4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. No celular, o botão fica em uma barra fixa embaixo.
+4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço.
 5. Sobre.
 6. As outras fotos, em miniatura, com autor e licença. Cada uma abre inteira, e "Créditos completos" traz o aviso de adaptação e a fonte.
 7. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
@@ -63,7 +63,7 @@ Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informa
 
 ## Agenda
 
-Atalhos "Hoje", "Esta semana" e "Este mês", filtro de cidade e lista agrupada por dia, com a data em um bloco ao lado. Cada item mostra horário, título, lugar e preço; "Entrada não informada" quando faltar. "Esta semana" vai de hoje a domingo.
+Atalhos "Hoje", "Esta semana" e "Este mês", filtro de cidade e lista em linha do tempo: a data de cada dia em um bloco, um traço ligando os dias e um ponto para cada evento a mais no dia. Abre em "Este mês". Cada item mostra horário, título, lugar e preço; "Entrada não informada" quando faltar. "Esta semana" vai de hoje a domingo.
 
 Evento de vários dias aparece uma vez, no topo, com "De 27/01 até 02/02". Conta como de vários dias o que dura 24 horas ou mais: uma festa que atravessa a madrugada é de uma noite só. Sem término informado, mostra só o início. Página de evento encerrado diz "Já aconteceu".
 

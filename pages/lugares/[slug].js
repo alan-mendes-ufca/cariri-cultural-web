@@ -136,11 +136,9 @@ function Details({ place, canEdit }) {
         </div>
         <div className={detail.directions}>
           {place.address && <small>{place.address}</small>}
-          <span className={detail.inlineAction}>
-            <Button href={map}>
-              Como chegar <span aria-hidden="true">↗</span>
-            </Button>
-          </span>
+          <Button href={map}>
+            Como chegar <span aria-hidden="true">↗</span>
+          </Button>
         </div>
       </section>
       {(place.summary || place.description) && (
@@ -251,12 +249,6 @@ function Details({ place, canEdit }) {
           </ReportButton>
         </div>
       )}
-      <div className={detail.stickyAction}>
-        <OpenStatus status={place.open_status} />
-        <Button href={map}>
-          Como chegar <span aria-hidden="true">↗</span>
-        </Button>
-      </div>
     </article>
   );
 }

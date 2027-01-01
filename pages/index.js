@@ -131,7 +131,6 @@ function Places() {
         </div>
         {request.empty ? (
           <EmptyState
-            motif={filters.category}
             title={
               filters.q
                 ? "Não encontramos ‘" + filters.q + "’."

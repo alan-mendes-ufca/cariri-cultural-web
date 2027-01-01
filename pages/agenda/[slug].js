@@ -15,7 +15,6 @@ import TextLink from "components/ui/TextLink";
 import {
   formatDay,
   formatPeriod,
-  formatShortDay,
   lastsDays,
   localDate,
 } from "components/dates";
@@ -90,11 +89,9 @@ function Details({ event, canEdit }) {
             {event.place && event.address && " · "}
             {event.address}
           </small>
-          <span className={detail.inlineAction}>
-            <Button href={map}>
-              Como chegar <span aria-hidden="true">↗</span>
-            </Button>
-          </span>
+          <Button href={map}>
+            Como chegar <span aria-hidden="true">↗</span>
+          </Button>
         </div>
       </section>
       <section className={detail.section}>
@@ -117,15 +114,6 @@ function Details({ event, canEdit }) {
           </ReportButton>
         </div>
       )}
-      <div className={detail.stickyAction}>
-        <strong>
-          {!lastsDays(event) && formatShortDay(event.starts_at) + " · "}
-          {formatPeriod(event)}
-        </strong>
-        <Button href={map}>
-          Como chegar <span aria-hidden="true">↗</span>
-        </Button>
-      </div>
     </article>
   );
 }

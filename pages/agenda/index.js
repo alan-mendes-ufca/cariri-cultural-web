@@ -54,7 +54,7 @@ function Agenda() {
   const router = useRouter();
   const name = Object.hasOwn(periods, router.query.periodo)
     ? router.query.periodo
-    : "semana";
+    : "mes";
   const city = typeof router.query.city === "string" ? router.query.city : "";
   const query = new URLSearchParams({
     ...getPeriod(name),
@@ -133,7 +133,7 @@ function Agenda() {
             </ReportButton>
           </EmptyState>
         ) : (
-          <>
+          <div className={styles.timeline}>
             {long.length > 0 && (
               <section className={styles.day}>
                 <h2 className={styles.date}>
@@ -164,7 +164,7 @@ function Agenda() {
                 </div>
               </section>
             ))}
-          </>
+          </div>
         )}
       </ApiState>
     </div>

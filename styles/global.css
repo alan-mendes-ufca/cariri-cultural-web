@@ -177,9 +177,3 @@ img[data-focus="top"] {
 img[data-focus="bottom"] {
   object-position: 50% 100%;
 }
-/* O foco não pode parar atrás da barra fixa da página do lugar. */
-@media (max-width: 600px) {
-  html {
-    scroll-padding-bottom: 84px;
-  }
-}
