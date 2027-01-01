@@ -23,7 +23,7 @@ describe("GET /lugares/[slug]", () => {
       "Resumo que aparece na prévia",
     );
     expect(getMeta(html, "og:image")).toBe(
-      `${webserver.origin}/_next/image?url=%2Fphotos%2Fprevia-01.webp&amp;w=1200&amp;q=75`,
+      `${webserver.origin}/_next/image?url=%2Fapi%2Fv1%2Fplaces%2F${place.slug}%2Fpreview&amp;w=1200&amp;q=75`,
     );
     expect(html).toContain('content="noindex,nofollow"');
   });
@@ -48,6 +48,8 @@ describe("GET /agenda/[slug]", () => {
     const html = await getHtml(`/agenda/${event.slug}`);
 
     expect(getMeta(html, "og:title")).toBe("Festa da Prévia");
+    // Sem foto, vale a prévia geral do projeto.
+    expect(getMeta(html, "og:image")).toBe(`${webserver.origin}/previa.jpg`);
   });
 
   test("Draft does not leak in the HTML", async () => {

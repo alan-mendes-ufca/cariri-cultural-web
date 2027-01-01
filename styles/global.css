@@ -11,8 +11,10 @@
   --warning: #92400e;
   --error: #b3261e;
 }
+/* As cores do tema escuro aparecem duas vezes: pela escolha do sistema e pelo
+   botão de tema. Mudou uma, mude a outra. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     color-scheme: dark;
     --bg: #141313;
     --surface: #1e1d1c;
@@ -24,6 +26,18 @@
     --warning: #fde68a;
     --error: #ffb4ab;
   }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141313;
+  --surface: #1e1d1c;
+  --text: #f5f3f2;
+  --text-secondary: #b0a8a4;
+  --border: #383432;
+  --control-border: #8a817d;
+  --success: #4ade80;
+  --warning: #fde68a;
+  --error: #ffb4ab;
 }
 * {
   box-sizing: border-box;
@@ -176,4 +190,10 @@ img[data-focus="top"] {
 }
 img[data-focus="bottom"] {
   object-position: 50% 100%;
+}
+img[data-focus="left"] {
+  object-position: 25% 50%;
+}
+img[data-focus="right"] {
+  object-position: 75% 50%;
 }

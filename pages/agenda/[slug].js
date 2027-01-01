@@ -131,7 +131,7 @@ export default function Evento({ initial, origin }) {
     <PageLayout
       title={event?.title || "Evento"}
       description={event?.summary}
-      image={getPreviewImage(event?.photos?.[0], origin)}
+      image={getPreviewImage("events", event, origin)}
     >
       {(user) => (
         <ApiState request={request}>

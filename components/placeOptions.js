@@ -25,18 +25,20 @@ export const prices = [
 export function photoAuthor(credit) {
   return credit.replace(/ \(redimensionada[^)]*\)$/, "");
 }
-// Passa pelo otimizador do Next.js, que entrega JPEG a quem não lê WebP, como
-// alguns aplicativos de mensagem.
-export function getPreviewImage(photo, origin) {
-  return (
-    photo &&
-    `${origin}/_next/image?url=${encodeURIComponent(photo.path)}&w=1200&q=75`
-  );
+// A imagem montada sai em PNG, pesada para aplicativos de mensagem. O otimizador
+// do Next.js a entrega comprimida. Sem foto, vale a prévia geral do projeto.
+export function getPreviewImage(type, item, origin) {
+  if (!origin) return undefined;
+  if (!item?.photos?.length) return origin + "/previa.jpg";
+  const path = `/api/v1/${type}/${item.slug}/preview`;
+  return `${origin}/_next/image?url=${encodeURIComponent(path)}&w=1200&q=75`;
 }
 export const focusOptions = [
   { value: "", label: "Centro" },
   { value: "top", label: "Parte de cima" },
   { value: "bottom", label: "Parte de baixo" },
+  { value: "left", label: "Lado esquerdo" },
+  { value: "right", label: "Lado direito" },
 ];
 export const serviceFormats = {
   mesa: "À mesa",

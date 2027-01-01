@@ -128,7 +128,7 @@ describe("POST /api/v1/places", () => {
       ["opening_hours", [{ weekday: 1, opens: "08:00" }]],
       ["photos", [{ path: "https://example.com/a.jpg", alt: "Fachada" }]],
       ["photos", [{ path: "/photos/a.jpg" }]],
-      ["photos", [{ path: "/photos/a.jpg", alt: "Fachada", focus: "left" }]],
+      ["photos", [{ path: "/photos/a.jpg", alt: "Fachada", focus: "middle" }]],
       ["published_at", "2026-01-01"],
       ["updated_by", "outra-pessoa"],
     ])("With invalid `%s`: %j", async (field, value) => {

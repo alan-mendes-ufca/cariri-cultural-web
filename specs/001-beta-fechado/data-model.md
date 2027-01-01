@@ -103,7 +103,7 @@ CHECK (published_at IS NULL OR (
 }
 ```
 
-`weekday` vai de 0 (domingo) a 6. Dois turnos no mesmo dia são dois itens. As fotos ficam em `public/photos/` e entram por commit. `focus` é opcional: `top` ou `bottom` dizem que parte da foto não pode ser cortada; sem ele, vale o centro.
+`weekday` vai de 0 (domingo) a 6. Dois turnos no mesmo dia são dois itens. As fotos ficam em `public/photos/` e entram por commit. `focus` é opcional: `top`, `bottom`, `left` ou `right` dizem que parte da foto não pode ser cortada; sem ele, vale o centro.
 
 ## `events`
 
