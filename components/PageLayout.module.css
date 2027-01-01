@@ -74,11 +74,12 @@
 .wide {
   max-width: 1040px;
 }
-/* Bandeirinhas de festa junina, como as da gravura. */
-.bunting {
-  height: 30px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='30'%3E%3Cpath d='M0 1h68' stroke='%23d9480f' stroke-width='2'/%3E%3Cpath d='M7 1h20v25l-10-8-10 8z' fill='%23d9480f'/%3E%3Cpath d='M41 1h20v25l-10-8-10 8z' fill='%23e8a860'/%3E%3C/svg%3E")
-    center top / 68px 30px repeat-x;
+/* A Chapada do Araripe fecha a página, com um sol só, atrás dela. */
+.horizon {
+  height: 56px;
+  background:
+    url("/chapada.svg") center / 240px 56px repeat-x,
+    url("/sol.svg") center / 72px 56px no-repeat;
 }
 .footer {
   width: 100%;

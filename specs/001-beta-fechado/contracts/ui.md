@@ -58,7 +58,7 @@ A ordem segue o que as pessoas disseram procurar primeiro.
 
 Depois das fotos, **toda informação fica em um cartão**, com o mesmo fundo, borda e respiro. Nada fica solto no fundo da página, e não há cartão dentro de cartão.
 
-O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Ela chega com 750 px de largura, para o link não pesar. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
+O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, a chapada, o autor e a licença. Ela chega com 750 px de largura, para o link não pesar. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
 
 Os itens 2, 3, 8 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
 
@@ -116,6 +116,6 @@ Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica
 
 **Controles em `components/ui/`**: `Button`, `TextField`, `TextArea`, `Select`, `FilterToggle`, `Notice`, `EmptyState`, `Skeleton`, `Dialog` e `TextLink`. Nenhum aceita `className` ou `style`. Composições como `PlaceCard` e `OpenStatus` ficam em `components/`.
 
-**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, as bandeirinhas e os desenhos de tipo (`components/Icon.js` e `components/Motif.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
+**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, a chapada do rodapé e os desenhos de tipo (`components/Icon.js` e `components/Motif.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
 
 A conferência de cada tela está em [quickstart.md](../quickstart.md#conferir-uma-tela).

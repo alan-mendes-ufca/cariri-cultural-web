@@ -120,7 +120,7 @@ export default function PageLayout({
           children
         )}
       </main>
-      <div className={styles.bunting} aria-hidden="true" />
+      <div className={styles.horizon} aria-hidden="true" />
       <footer className={styles.footer}>
         <span>Cariri Cultural</span>
         <div className={styles.footerLinks}>
