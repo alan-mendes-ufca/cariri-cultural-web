@@ -3,6 +3,7 @@ import Image from "next/image";
 import Button from "./ui/Button";
 import TextLink from "./ui/TextLink";
 import Icon from "./Icon";
+import detail from "./PlaceDetails.module.css";
 import styles from "./PlacePhotos.module.css";
 const THUMBS = 3;
 function getAlt(photo) {
@@ -146,9 +147,9 @@ export function PhotoCredits({ photos }) {
   const credited = photos.filter((photo) => photo.credit);
   if (!credited.length) return null;
   return (
-    <section className={styles.credits}>
+    <section className={detail.section}>
       <h2>Créditos das fotos</h2>
-      <ol>
+      <ol className={styles.credits}>
         {photos.map(
           (photo, index) =>
             photo.credit && (

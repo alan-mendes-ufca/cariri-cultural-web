@@ -81,20 +81,13 @@
   object-fit: contain;
 }
 .credits {
-  font-size: 12px;
-  line-height: 18px;
-  color: var(--text-secondary, #695955);
-}
-.credits h2 {
-  margin: 0 0 6px;
-  font-size: 14px;
-  line-height: 20px;
-}
-.credits ol {
   margin: 0;
   padding-left: 20px;
   display: grid;
   gap: 4px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--text-secondary, #695955);
 }
 @media (max-width: 450px) {
   .cover {

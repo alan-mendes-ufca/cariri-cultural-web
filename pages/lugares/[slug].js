@@ -171,7 +171,7 @@ function Details({ place, canEdit }) {
         </section>
       )}
       {(place.opening_hours?.length > 0 || place.opening_note) && (
-        <section className="panel">
+        <section className={detail.section}>
           <h2>Horários da semana</h2>
           {place.opening_hours?.length > 0 && (
             <dl className={[detail.dataRows, detail.hours].join(" ")}>
@@ -199,9 +199,13 @@ function Details({ place, canEdit }) {
           <small>Em feriados, confirme antes.</small>
         </section>
       )}
-      <section className="panel">
+      <section className={detail.section}>
         <h2>Acessibilidade</h2>
-        {place.accessibility || <Missing place={place} />}
+        {place.accessibility ? (
+          <p>{place.accessibility}</p>
+        ) : (
+          <Missing place={place} />
+        )}
       </section>
       <section className={detail.section}>
         <h2>Contato</h2>
@@ -225,6 +229,7 @@ function Details({ place, canEdit }) {
             <EventItem
               key={event.slug}
               event={event}
+              inset
               showDate={!lastsDays(event) && formatShortDay(event.starts_at)}
             />
           ))}

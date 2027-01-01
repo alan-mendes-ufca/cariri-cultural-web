@@ -49,12 +49,14 @@ A ordem segue o que as pessoas disseram procurar primeiro.
 4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço, ao lado do ícone de compartilhar, que usa o menu do aparelho ou copia o link.
 5. Sobre, com regras, segurança, formato de atendimento e cardápio, quando houver.
 6. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
-7. **Acessibilidade**, em um cartão próprio.
+7. **Acessibilidade**.
 8. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
 9. Próximos eventos no lugar, se houver.
 10. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
 11. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
 12. Créditos das fotos: autor, aviso de adaptação, licença e fonte, na ordem em que elas aparecem.
+
+Depois das fotos, **toda informação fica em um cartão**, com o mesmo fundo, borda e respiro. Nada fica solto no fundo da página, e não há cartão dentro de cartão.
 
 O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Ela chega com 750 px de largura, para o link não pesar. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
 

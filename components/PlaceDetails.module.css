@@ -96,10 +96,14 @@
 .directions > small {
   max-width: 38ch;
 }
+/* Toda a informação da página fica em cartões iguais a este. */
 .section {
   display: grid;
   gap: 12px;
-  padding: 4px 0;
+  padding: 22px;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #eae2dd);
+  border-radius: 16px;
 }
 .section h2,
 .section p {
@@ -143,10 +147,9 @@
   list-style: none;
   padding: 0;
   margin: 0;
-  border-top: 1px solid var(--border, #eae2dd);
 }
 .contacts li {
-  border-bottom: 1px solid var(--border, #eae2dd);
+  border-top: 1px solid var(--border, #eae2dd);
   padding: 12px 0;
   display: flex;
   align-items: center;
@@ -160,21 +163,14 @@
 .contacts a {
   text-align: right;
 }
-.verification {
-  border: 1px solid var(--border, #eae2dd);
-  border-radius: 16px;
-  padding: 20px;
-  display: grid;
-  gap: 8px;
-}
-.verification h2 {
-  font-size: 16px;
-  margin: 0;
-}
 .verification p {
   margin: 0;
   font-size: 14px;
   color: var(--text-secondary, #695955);
+}
+.section > :last-child.contacts,
+.section > :last-child.dataRows {
+  margin-bottom: -12px;
 }
 .verification ul {
   margin: 0;
@@ -192,7 +188,8 @@
   .facts {
     grid-template-columns: 1fr;
   }
-  .fact {
+  .fact,
+  .section {
     padding: 18px;
   }
   .fact + .fact {
