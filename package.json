@@ -25,7 +25,8 @@
     "invitation:create": "node --env-file=.env.development infra/scripts/create-invitation.js",
     "curator:add": "node --env-file=.env.development infra/scripts/make-curator.js",
     "seed:dev": "node --env-file=.env.development infra/scripts/seed-dev.js",
-    "places:import": "node --env-file=.env.development infra/scripts/import-places.js"
+    "places:import": "node --env-file=.env.development infra/scripts/import-places.js",
+    "events:import": "node --env-file=.env.development infra/scripts/import-events.js"
   },
   "author": "",
   "dependencies": {
