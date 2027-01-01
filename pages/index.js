@@ -1,3 +1,4 @@
+import Icon from "components/Icon";
 import { useRouter } from "next/router";
 import PageLayout from "components/PageLayout";
 import ReportButton from "components/ReportButton";
@@ -51,7 +52,7 @@ function Places() {
           className={styles.searchForm}
           onSubmit={(event) => {
             event.preventDefault();
-            change("q", new FormData(event.currentTarget).get("q"));
+            change("q", new FormData(event.currentTarget).get("q").trim());
           }}
         >
           <TextField
@@ -65,6 +66,27 @@ function Places() {
           />
           <Button type="submit">Buscar</Button>
         </form>
+        <div
+          className={styles.categories}
+          role="group"
+          aria-label="Tipo de lugar"
+        >
+          {Object.entries(categories).map(([value, label]) => {
+            const active = filters.category === value;
+            return (
+              <button
+                key={value}
+                type="button"
+                aria-pressed={active}
+                onClick={() => change("category", active ? "" : value)}
+              >
+                <Icon name={value} size={22} />
+                {label}
+                {active && <span aria-hidden="true">✓</span>}
+              </button>
+            );
+          })}
+        </div>
         <div className={styles.filters}>
           <Select
             filter
@@ -74,19 +96,6 @@ function Places() {
             options={[
               all,
               ...cities.map((city) => ({ value: city, label: city })),
-            ]}
-          />
-          <Select
-            filter
-            label="Tipo"
-            value={filters.category || ""}
-            onChange={(e) => change("category", e.target.value)}
-            options={[
-              all,
-              ...Object.entries(categories).map(([value, label]) => ({
-                value,
-                label,
-              })),
             ]}
           />
           <Select
@@ -109,6 +118,13 @@ function Places() {
             Aberto agora
           </FilterToggle>
         </div>
+        {Object.keys(filters).length > 0 && (
+          <div className={styles.reset}>
+            <Button variant="link" onClick={clear}>
+              Limpar filtros ({Object.keys(filters).length})
+            </Button>
+          </div>
+        )}
       </section>
       <ApiState request={request}>
         <div className={styles.resultsHeader}>
@@ -116,11 +132,6 @@ function Places() {
             {request.data?.length ?? 0}{" "}
             {request.data?.length === 1 ? "lugar" : "lugares"}
           </p>
-          {Object.keys(filters).length > 0 && (
-            <Button variant="secondary" onClick={clear}>
-              Limpar filtros
-            </Button>
-          )}
         </div>
         {request.empty ? (
           <EmptyState
@@ -131,9 +142,7 @@ function Places() {
             }
           >
             {Object.keys(filters).length > 0 ? (
-              <Button variant="secondary" onClick={clear}>
-                Limpar filtros
-              </Button>
+              <p>Experimente outra busca ou remova um dos filtros.</p>
             ) : (
               <Button variant="secondary" onClick={() => request.mutate()}>
                 Tentar de novo
