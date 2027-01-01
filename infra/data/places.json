@@ -217,19 +217,19 @@
     "name": "Budega Cariri",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Bar e restaurante de petiscos e cozinha regional no bairro Lagoa Seca.",
-    "address": "Av. Plácido Aderaldo Castelo, 552 - Lagoa Seca, CEP 63040-540",
-    "source": "Wanderlog (agregador de viagens), consultado em 30/11/2026",
+    "summary": "Casa de shows e espaços de convivência noturna na Lagoa Seca, com programação musical.",
+    "address": "Av. Plácido Aderaldo Castelo, 552, Lagoa Seca",
+    "source": "Consulta documental 01/01/2027 — https://www.instagram.com/budegacaririoficial/; cadastro anterior (campos não revalidados): Wanderlog (agregador de viagens), consultado em 30/11/2026",
     "verified_at": null,
-    "description": "Bar e restaurante com petiscos e pratos da cozinha nordestina tradicional, com música ao vivo.",
+    "description": "O Budega Cariri divulga programação de shows e festas. O perfil diferencia a Varanda BDG e a abertura da casa principal.",
     "latitude": null,
     "longitude": null,
     "phone": null,
     "whatsapp": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/budegacaririoficial/",
     "website": null,
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "Sextas e sábados: Varanda BDG a partir das 19h; Budega Cariri a partir das 23h. O encerramento não foi divulgado; consulte a agenda de cada evento.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -238,7 +238,13 @@
     "rules": null,
     "accessibility": null,
     "safety": null,
-    "keywords": ["petiscos", "comida nordestina", "música ao vivo", "bar"],
+    "keywords": [
+      "shows",
+      "música ao vivo",
+      "vida noturna",
+      "budega",
+      "varanda"
+    ],
     "photos": []
   },
   {
@@ -246,23 +252,23 @@
     "name": "Caktus Restaurante",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Restaurante com opções de sushi, pizzas e massas.",
+    "summary": "Restaurante de rodízio com oferta de comida variada.",
     "address": "Av. Gov. Plácido Aderaldo Castelo - Lagoa Seca",
-    "source": "Tripadvisor, Facebook e Instagram do restaurante (consultados em 01/12/2026; telefones divergem)",
+    "source": "Consulta documental 01/01/2027 — https://linktr.ee/caktusjua; cadastro anterior (campos não revalidados): Tripadvisor, Facebook e Instagram do restaurante (consultados em 01/12/2026; telefones divergem)",
     "verified_at": null,
-    "description": "Restaurante de rodízio com sushi, pizzas e massas, no almoço e no jantar.",
+    "description": "O canal do estabelecimento divulga rodízio; o formato e o cardápio atuais precisam de confirmação.",
     "latitude": null,
     "longitude": null,
     "phone": null,
     "whatsapp": null,
     "instagram": null,
-    "website": null,
+    "website": "https://linktr.ee/caktusjua",
     "opening_hours": null,
     "opening_note": null,
     "closed_note": null,
     "price_level": null,
     "price_note": null,
-    "service_format": null,
+    "service_format": "rodizio",
     "menu_url": null,
     "rules": null,
     "accessibility": null,
@@ -460,18 +466,64 @@
     "category": "comida",
     "city": "Juazeiro do Norte",
     "summary": "Churrascaria de pratos nordestinos e sobremesas.",
-    "address": "R. Rui Barbosa, 25 - Santa Tereza, CEP 63050-380",
-    "source": "Wanderlog (agregador de viagens), consultado em 30/11/2026; Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024)",
+    "address": "Rua Rui Barbosa, 25, Santa Teresa",
+    "source": "Consulta documental 01/01/2027 — https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35; cadastro anterior (campos não revalidados): Wanderlog (agregador de viagens), consultado em 30/11/2026; Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024)",
     "verified_at": null,
     "description": "Churrascaria com variedade de pratos típicos nordestinos e sobremesas.",
     "latitude": null,
     "longitude": null,
-    "phone": null,
+    "phone": "+558835121704",
     "whatsapp": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/churrascariamaodevaca_/",
     "website": null,
-    "opening_hours": null,
-    "opening_note": null,
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "11:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Terça-feira fechado. Horários do guia municipal; confirme mudanças e feriados com o estabelecimento.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -607,19 +659,50 @@
     "name": "Flambeé Cariri",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Pizzaria e restaurante italiano com pratos à la carte.",
-    "address": "Av. Plácido Aderaldo Castelo, 552 A - Lagoa Seca",
-    "source": "Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor (consultado em 01/12/2026)",
+    "summary": "Pizzaria e restaurante de massas e pratos à la carte.",
+    "address": "Av. Plácido Aderaldo Castelo, 552 B, Lagoa Seca",
+    "source": "Consulta documental 01/01/2027 — https://maps.app.goo.gl/78xzjriMR1AAdqPb6; cadastro anterior (campos não revalidados): Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor (consultado em 01/12/2026)",
     "verified_at": null,
-    "description": "Pizzaria e restaurante italiano com pratos à la carte, aberto à noite.",
+    "description": "O restaurante oferece pizzas de massa fina e pratos à la carte, com atendimento à noite.",
     "latitude": null,
     "longitude": null,
     "phone": null,
-    "whatsapp": null,
-    "instagram": null,
-    "website": null,
-    "opening_hours": null,
-    "opening_note": null,
+    "whatsapp": "5588997970055",
+    "instagram": "https://www.instagram.com/flambeecariri/",
+    "website": "https://linktr.ee/flambeecariri",
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Terça a domingo, 18h–23h, segundo o perfil da casa. Confirme feriados.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -880,17 +963,17 @@
     "city": "Barbalha",
     "summary": "Restaurante de comida regional em Barbalha.",
     "address": "Rua T1, 86 - CEP 63180-000",
-    "source": "Restaurant Guru e cardapio.menu (consultados em 01/12/2026; horários divergem entre as fontes)",
+    "source": "Consulta documental 01/01/2027 — https://www.instagram.com/point_do_papai/; cadastro anterior (campos não revalidados): Restaurant Guru e cardapio.menu (consultados em 01/12/2026; horários divergem entre as fontes)",
     "verified_at": null,
     "description": "Restaurante rústico, com mesas sob as árvores, conhecido pelo peixe frito e pelo carneiro.",
     "latitude": null,
     "longitude": null,
     "phone": null,
-    "whatsapp": null,
-    "instagram": null,
+    "whatsapp": "5588998696900",
+    "instagram": "https://www.instagram.com/point_do_papai/",
     "website": null,
     "opening_hours": null,
-    "opening_note": null,
+    "opening_note": "Perfil oficial anuncia diariamente 10h–22h30, mas há divergência em outras fontes e as publicações visíveis são antigas. Confirme diretamente antes de sair.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
@@ -942,24 +1025,55 @@
     "name": "Restaurante Central da Picanha",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Restaurante especializado em carnes, no bairro Lagoa Seca.",
-    "address": "Av. Plácido Aderaldo Castelo, 180 - Lagoa Seca, CEP 63040-540",
-    "source": "Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor e Trip.com (consultados em 01/12/2026)",
+    "summary": "Restaurante especializado em carnes nobres, com acompanhamentos regionais e combos.",
+    "address": "Av. Plácido Aderaldo Castelo, 180, Lagoa Seca",
+    "source": "Consulta documental 01/01/2027 — https://www.instagram.com/centralpicanha/; cadastro anterior (campos não revalidados): Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor e Trip.com (consultados em 01/12/2026)",
     "verified_at": null,
-    "description": "Restaurante de carnes conhecido pela picanha e pela carne de sol, no bairro Lagoa Seca.",
+    "description": "Serve carnes grelhadas e acompanhamentos como baião de dois. O cardápio digital também oferece pedidos para entrega ou retirada.",
     "latitude": null,
     "longitude": null,
-    "phone": null,
-    "whatsapp": null,
-    "instagram": null,
+    "phone": "+558835718912",
+    "whatsapp": "5588988352865",
+    "instagram": "https://www.instagram.com/centralpicanha/",
     "website": null,
-    "opening_hours": null,
-    "opening_note": null,
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "11:00",
+        "closes": "23:00"
+      }
+    ],
+    "opening_note": "Ter–dom, 11h–23h, conforme a bio oficial. Alguns guias mencionam horário estendido sexta/sábado; confirmar antes de ir após 23h.",
     "closed_note": null,
-    "price_level": null,
-    "price_note": null,
+    "price_level": 2,
+    "price_note": "Exemplos do cardápio digital: baião R$ 17; iscas de tilápia R$ 37; combo de camarão para duas pessoas R$ 105; espeto misto para quatro R$ 169. Consulte preços e taxas vigentes.",
     "service_format": null,
-    "menu_url": null,
+    "menu_url": "https://sunic.me/new/centraldapicanha",
     "rules": null,
     "accessibility": null,
     "safety": null,
@@ -971,23 +1085,89 @@
     "name": "Restaurante Coisas do Sertão",
     "category": "comida",
     "city": "Juazeiro do Norte",
-    "summary": "Restaurante de culinária nordestina em Juazeiro do Norte.",
+    "summary": "Restaurante de culinária regional com self-service por quilo.",
     "address": "Av. Padre Cícero, 3018 - Triângulo, CEP 63022-010",
-    "source": "Wanderlog (agregador de viagens), consultado em 30/11/2026",
+    "source": "Consulta documental 01/01/2027 — https://www.instagram.com/sertaocoisas/; cadastro anterior (campos não revalidados): Wanderlog (agregador de viagens), consultado em 30/11/2026",
     "verified_at": null,
-    "description": "Restaurante de comida nordestina com 42 opções típicas da região, servidas em self-service.",
+    "description": "O perfil oficial divulga refeições no almoço e jantar, com buffet cobrado por peso.",
     "latitude": null,
     "longitude": null,
     "phone": null,
     "whatsapp": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/sertaocoisas/",
     "website": null,
-    "opening_hours": null,
-    "opening_note": null,
+    "opening_hours": [
+      {
+        "weekday": 0,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "11:00",
+        "closes": "15:00"
+      },
+      {
+        "weekday": 1,
+        "opens": "18:00",
+        "closes": "21:00"
+      },
+      {
+        "weekday": 2,
+        "opens": "18:00",
+        "closes": "21:00"
+      },
+      {
+        "weekday": 3,
+        "opens": "18:00",
+        "closes": "21:00"
+      },
+      {
+        "weekday": 4,
+        "opens": "18:00",
+        "closes": "21:00"
+      },
+      {
+        "weekday": 5,
+        "opens": "18:00",
+        "closes": "21:00"
+      },
+      {
+        "weekday": 6,
+        "opens": "18:00",
+        "closes": "21:00"
+      }
+    ],
+    "opening_note": "Almoço diário 11h–15h; jantar seg–sáb 18h–21h, conforme o perfil oficial. Feriados podem ter programação diferente.",
     "closed_note": null,
     "price_level": null,
     "price_note": null,
-    "service_format": null,
+    "service_format": "self_service",
     "menu_url": null,
     "rules": null,
     "accessibility": null,
@@ -1464,7 +1644,15 @@
       "biblioteca",
       "CCBNB"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "alt": "Centro Cultural Banco do Nordeste em Juazeiro do Norte em registro de 2006",
+        "path": "/photos/centro-cultural-banco-do-nordeste-cariri-01.webp",
+        "credit": "Allan Patrick (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_Banco_do_Nordeste_(Juazeiro).jpg"
+      }
+    ],
     "slug": "centro-cultural-banco-do-nordeste-cariri",
     "name": "Centro Cultural Banco do Nordeste Cariri",
     "category": "cultura",
@@ -1473,5 +1661,220 @@
     "address": "Rua São Pedro, 337, Centro",
     "source": "Banco do Nordeste — https://bnb.gov.br/cultura/banco-do-nordeste-cultural-cariri ; https://bnb.gov.br/banco-do-nordeste-cultural-cariri/contatos",
     "verified_at": "2026-12-30"
+  },
+  {
+    "slug": "museu-jose-nogueira-de-melo",
+    "name": "Museu José Nogueira de Melo",
+    "category": "cultura",
+    "city": "Caririaçu",
+    "summary": "Acervo de arte e objetos históricos em um casarão construído em 1908.",
+    "address": "Rua Carlos Morais, 485, Centro",
+    "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+    "verified_at": null,
+    "description": "O museu reúne peças colecionadas por José Nogueira de Melo. Está instalado em um casarão de 1908 e possui acervo de cerca de 800 objetos.",
+    "latitude": -7.041226638573037,
+    "longitude": -39.28457456896903,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+    "opening_hours": null,
+    "opening_note": "O cadastro indica segundas e quintas, mas não especifica os horários; demais dias mediante agendamento.",
+    "closed_note": null,
+    "price_level": 0,
+    "price_note": "Entrada gratuita segundo cadastro Ibram.",
+    "service_format": null,
+    "menu_url": null,
+    "rules": "Visita mediada somente mediante agendamento.",
+    "accessibility": "O cadastro informa que não possui infraestrutura para pessoas com dificuldade de locomoção nem para deficiência auditiva ou visual.",
+    "safety": null,
+    "keywords": ["museu", "história", "arte", "acervo", "casarão"],
+    "photos": []
+  },
+  {
+    "slug": "centro-cultural-maria-marieta-pereira-gomes",
+    "name": "Centro Cultural Maria Marieta Pereira Gomes",
+    "category": "cultura",
+    "city": "Farias Brito",
+    "summary": "Equipamento cultural municipal com exposição de objetos e fotografias da memória local.",
+    "address": "Rua Dr. Raimundo Alves Bezerra, s/n, Centro",
+    "source": "Mapa Cultural do Ceará — https://mapacultural.secult.ce.gov.br/espaco/5562/",
+    "verified_at": null,
+    "description": "O espaço guarda peças antigas e fotografias. É administrado no âmbito da cultura municipal.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://mapacultural.secult.ce.gov.br/espaco/5562/",
+    "opening_hours": null,
+    "opening_note": "Cadastro municipal indica seg–sex 8h–14h; registro histórico de 2022, confirmar funcionamento de visitação.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "centro cultural",
+      "museu",
+      "fotografias",
+      "memória",
+      "história"
+    ],
+    "photos": []
+  },
+  {
+    "slug": "igreja-matriz-santo-antonio-jardim",
+    "name": "Igreja Matriz de Santo Antônio",
+    "category": "fe",
+    "city": "Jardim",
+    "summary": "Templo da Paróquia Santo Antônio de Jardim, ligado à tradição religiosa da cidade.",
+    "address": "Rua Padre Miguel Coelho, 9",
+    "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+    "verified_at": null,
+    "description": "Igreja matriz vinculada à Paróquia Santo Antônio. A Diocese registra a tradição da festa do Bom Jesus dos Passos na cidade.",
+    "latitude": null,
+    "longitude": null,
+    "phone": "+558835551906",
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["igreja", "matriz", "santo antônio", "fé"],
+    "photos": [
+      {
+        "alt": "Fachada da Igreja Matriz de Santo Antônio em Jardim",
+        "path": "/photos/igreja-matriz-santo-antonio-jardim-01.webp",
+        "credit": "Fabiobarros (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_matriz_de_jardim_-_ceara.jpg"
+      },
+      {
+        "alt": "Registro da Igreja Matriz de Santo Antônio em Jardim",
+        "path": "/photos/igreja-matriz-santo-antonio-jardim-02.webp",
+        "credit": "Mars8686 (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paroquia_Santo_Antonio_Jardim_Cear%C3%A1.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "museu-historico-municipal-joaquim-pereira-neves",
+    "name": "Museu Histórico Municipal Joaquim Pereira Neves",
+    "category": "cultura",
+    "city": "Jardim",
+    "summary": "Museu municipal dedicado à história de Jardim.",
+    "address": "Rua Padre Miguel Coelho, 43, Centro",
+    "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+    "verified_at": null,
+    "description": "O cadastro nacional identifica um museu municipal de temática histórica, aberto em 2006.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://cadastro.museus.gov.br/museus/museu-historico-municipal-joaquim-pereira-neves/",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": "O cadastro de 2024 informava entrada gratuita; reconfirmar antes da publicação.",
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": ["museu", "história", "memória", "jardim"],
+    "photos": []
+  },
+  {
+    "slug": "geossitio-cachoeira-de-missao-velha",
+    "name": "Geossítio Cachoeira de Missão Velha",
+    "category": "natureza",
+    "city": "Missão Velha",
+    "summary": "Quedas d'água do Rio Salgado em área de valor geológico e histórico.",
+    "address": "Sítio Cachoeira, a 3 km da sede de Missão Velha",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1694",
+    "verified_at": null,
+    "description": "O geossítio integra áreas protegidas pelo município e pelo estado, com quedas d'água sobre rochas sedimentares.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://geoparkararipe.urca.br/?page_id=1694",
+    "opening_hours": null,
+    "opening_note": null,
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "geossítio",
+      "cachoeira",
+      "rio salgado",
+      "geopark",
+      "natureza"
+    ],
+    "photos": [
+      {
+        "alt": "Queda d'água sobre formações rochosas em Missão Velha",
+        "path": "/photos/geossitio-cachoeira-de-missao-velha-01.webp",
+        "credit": "MacioFeitosa (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cachoeira_de_Miss%C3%A3o_Velha.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "geossitio-floresta-petrificada-do-cariri",
+    "name": "Geossítio Floresta Petrificada do Cariri",
+    "category": "natureza",
+    "city": "Missão Velha",
+    "summary": "Geossítio com rochas sedimentares e troncos fósseis de antigas florestas.",
+    "address": "Sítio Olho D’água Comprido, localidade Grota Funda, a 6 km a sudeste da sede",
+    "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1714",
+    "verified_at": null,
+    "description": "A erosão expõe camadas sedimentares com vestígios fossilizados de árvores muito antigas, importantes para a paleontologia.",
+    "latitude": null,
+    "longitude": null,
+    "phone": null,
+    "whatsapp": null,
+    "instagram": null,
+    "website": "https://geoparkararipe.urca.br/?page_id=1714",
+    "opening_hours": null,
+    "opening_note": "Confirmar disponibilidade e visitação com gestão do Geopark; há referência antiga de visita com agendamento.",
+    "closed_note": null,
+    "price_level": null,
+    "price_note": null,
+    "service_format": null,
+    "menu_url": null,
+    "rules": null,
+    "accessibility": null,
+    "safety": null,
+    "keywords": [
+      "geossítio",
+      "fósseis",
+      "paleontologia",
+      "floresta",
+      "geopark"
+    ],
+    "photos": []
   }
 ]
