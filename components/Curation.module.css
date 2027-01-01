@@ -1,0 +1,148 @@
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  border-bottom: 1px solid var(--border, #eae2dd);
+}
+.tabs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text-secondary, #695955);
+}
+.tabs a:hover {
+  color: var(--text, #1c1817);
+}
+.tabs a[aria-current="page"] {
+  color: var(--text, #1c1817);
+  box-shadow: inset 0 -2px 0 var(--brand, #d9480f);
+}
+.groupHeading {
+  display: grid;
+  gap: 4px;
+}
+.groupHeading h2 {
+  margin: 0;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--border, #eae2dd);
+  border-radius: 16px;
+  background: var(--surface, #ffffff);
+}
+.list li {
+  display: grid;
+  gap: 4px;
+  padding: 14px 18px;
+}
+.list li + li {
+  border-top: 1px solid var(--border, #eae2dd);
+}
+.list a {
+  font-weight: 550;
+  text-underline-offset: 4px;
+}
+.list p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--warning, #92400e);
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 22px 16px;
+}
+.withButton {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+.withButton > div {
+  flex: 1 1 180px;
+}
+.fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  display: grid;
+  gap: 18px;
+}
+.fieldset legend {
+  padding: 0;
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+.item {
+  display: grid;
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border, #eae2dd);
+}
+.day {
+  display: grid;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border, #eae2dd);
+}
+.day strong {
+  font-weight: 550;
+}
+.period {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+}
+.formActions {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  gap: 12px;
+  padding: 14px 0;
+  background: var(--bg, #faf8f6);
+  border-top: 1px solid var(--border, #eae2dd);
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.formState {
+  margin-right: auto;
+  font-size: 14px;
+  color: var(--text-secondary, #695955);
+}
+.report {
+  display: grid;
+  gap: 10px;
+}
+.report p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+@media (max-width: 450px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .period {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .formState {
+    width: 100%;
+  }
+}

@@ -73,7 +73,7 @@ O Cariri Cultural ajuda a pessoa a decidir aonde ir no Cariri com informação v
 3. Mudou o comportamento? A especificação muda no mesmo pull request que o código.
 4. Cada pull request entrega uma história ou uma fase, com as tarefas marcadas em `tasks.md`.
 5. Uma tela só está pronta depois da conferência descrita no `quickstart.md` da funcionalidade.
-6. Evidência e regras de domínio ficam na wiki `cariri-cultural-web.wiki`. A especificação cita, não repete.
+6. Evidência e regras de domínio ficam na [wiki do projeto](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki). A especificação cita, não repete.
 
 ## Governance
 
@@ -83,4 +83,4 @@ Esta constituição prevalece sobre especificações, planos e tarefas. Todo pla
 
 **Versões** seguem o formato semântico: MAJOR para remover ou inverter um princípio, MINOR para acrescentar princípio ou seção, PATCH para esclarecer texto.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-28 | **Last Amended**: 2026-12-28
+**Version**: 1.0.1 | **Ratified**: 2026-12-28 | **Last Amended**: 2026-12-29

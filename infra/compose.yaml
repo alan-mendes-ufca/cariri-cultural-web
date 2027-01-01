@@ -1,0 +1,10 @@
+name: cariri-cultural-web
+
+services:
+  database:
+    container_name: "cariri-cultural-postgres-dev"
+    image: "docker.io/library/postgres:16.0-alpine3.18"
+    env_file:
+      - ../.env.development
+    ports:
+      - "5432:5432"

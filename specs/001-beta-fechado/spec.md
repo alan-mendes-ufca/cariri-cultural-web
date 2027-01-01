@@ -14,7 +14,7 @@
 
 Quem mora no Cariri ou passa por aqui descobre lugares por redes sociais e por conhecidos, e muitas vezes não encontra o básico para decidir. No survey, 62% já deixaram de visitar um lugar por falta de informação suficiente ou confiável. O que mais importa antes de ir é localização (24 de 29), horário (22) e preço (20).
 
-Evidência completa: [survey](../../../cariri-cultural-web.wiki/pesquisa/survey.md), [entrevistas](../../../cariri-cultural-web.wiki/pesquisa/entrevistas.md) e [testes de usabilidade](../../../cariri-cultural-web.wiki/pesquisa/testes-de-usabilidade.md).
+Evidência completa: [survey](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki/Survey), [entrevistas](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki/Entrevistas) e [testes de usabilidade](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki/Testes-de-usabilidade).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -239,7 +239,7 @@ Se SC-005 e SC-006 falharem, o próximo passo é rever o conteúdo e a proposta,
 | Avaliações e comentários | Ficariam vazias com 20 pessoas e exigem moderação | Quando houver uso recorrente |
 | Mapa e "Perto de mim" | A cidade já filtra bem dezenas de lugares | Se quem testar pedir |
 | Roteiros | Nome e finalidade confundiram nos testes | Depois de "Salvar lugares" |
-| Acesso para responsáveis pelos lugares | Nenhum foi ouvido | Depois de conversar com três |
+| Acesso para responsáveis pelos lugares | Nenhum foi ouvido; o catálogo é de curadoria própria ([ADR 0001](../../docs/adr/0001-catalogo-com-curadoria-propria.md)) | Depois de conversar com três |
 | Assistente conversacional | Busca, filtros e agenda respondem às dúvidas mais citadas | Sem previsão |
 
-Mais detalhes em [Ideias para depois](../../../cariri-cultural-web.wiki/dominio/ideias-para-depois.md).
+Mais detalhes em [Ideias para depois](https://github.com/alan-mendes-ufca/cariri-cultural-web/wiki/Ideias-para-depois).

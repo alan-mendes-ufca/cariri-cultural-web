@@ -20,6 +20,8 @@ npm run curator:add -- voce@exemplo.com      # depois de criar a conta
 npm run seed:dev                             # lugares e eventos fictícios, só em desenvolvimento
 ```
 
+Os testes apagam o banco inteiro a cada arquivo. Por isso usam um banco só deles, `test_db`, e a porta 3001. Pare o `npm run dev` antes: o Next.js não abre dois servidores na mesma pasta. Para repetir os testes a cada alteração, deixe `npm run test:server` em um terminal e `npm run test:watch` em outro.
+
 **A fundação está pronta quando** `curl localhost:3000/api/v1/status` responde 200 e `npm test` passa.
 
 ## Validar cada história
@@ -43,7 +45,7 @@ npm run seed:dev                             # lugares e eventos fictícios, só
 
 ### US3. Cuidar do catálogo
 
-1. Importe os lugares: `npm run places:import`. Rode duas vezes: continuam 22, todos rascunhos.
+1. Importe os lugares: `npm run places:import`. Em um banco vazio, rode duas vezes: continuam 28, todos rascunhos (20 revisados documentalmente e oito pendentes). Se o banco já possuir os lugares, o importador preserva os registros existentes; veja as correções e fontes na [curadoria de 30/12/2026](../../docs/curadoria/2026-12-30/README.md).
 2. No celular, tente publicar um sem fonte: a mensagem diz o que falta.
 3. Complete, publique e confira como testador.
 4. Apague o endereço de um lugar publicado: a alteração é recusada.

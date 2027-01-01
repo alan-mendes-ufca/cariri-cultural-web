@@ -22,7 +22,7 @@ A navegação tem três itens **com texto**: Lugares, Agenda e Conta. Nos testes
 
 ## Entrar e criar conta
 
-- **Apresentação**: uma frase sobre o produto, "Entrar" e "O beta é só para pessoas convidadas".
+- **Apresentação**: uma frase sobre o produto, "Entrar" e "O beta é só para pessoas convidadas". Abaixo, três fotos de lugares, com autor, licença e fonte.
 - **Convite**: nome de usuário, e-mail e senha, com "Mostrar senha". Depois de criar, a pessoa cai na lista de lugares.
 - **Convite que não vale mais**: "Este convite não vale mais. Peça um novo a quem te convidou."
 - **Entrar**: e-mail e senha. "Esqueceu a senha? Fale com quem te convidou."
@@ -30,7 +30,7 @@ A navegação tem três itens **com texto**: Lugares, Agenda e Conta. Nos testes
 
 ## Lugares
 
-De cima para baixo:
+De cima para baixo, depois de uma faixa com o título e a gravura do projeto:
 
 1. Campo de busca: "Busque por nome, cidade ou assunto".
 2. Filtros **sempre visíveis**, em uma linha que quebra: Cidade, Tipo, Preço e "Aberto agora". Nos testes, filtros escondidos não foram encontrados.
@@ -39,7 +39,7 @@ De cima para baixo:
 
 Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar funcione.
 
-**Cartão**: foto (ou bloco tipográfico com o nome), nome, tipo e cidade, resumo, e uma linha com aberto/fechado e preço. O cartão inteiro é um só link.
+**Cartão**: foto (ou bloco com o nome e o desenho do tipo), nome, tipo e cidade, resumo, aberto/fechado, preço e autor da foto. O cartão inteiro é um só link.
 
 **Busca vazia**: "Não encontramos 'casa de farinha'." Oferece limpar os filtros e "Sugerir este lugar", com o termo já preenchido no relato.
 
@@ -47,11 +47,11 @@ Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar
 
 A ordem segue o que as pessoas disseram procurar primeiro.
 
-1. Nome, tipo e cidade.
+1. Nome, tipo, cidade e foto de capa, com crédito.
 2. **Agora**: "Aberto até 15h", "Fechado · abre segunda às 11h", "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
 4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade.
-5. Fotos, com crédito.
+5. As outras fotos, com crédito. Cada uma abre inteira.
 6. Sobre.
 7. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
 8. Horários da semana, com "Em feriados, confirme antes".
@@ -66,13 +66,15 @@ Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informa
 
 Atalhos "Hoje", "Esta semana" e "Este mês", filtro de cidade e lista agrupada por dia. Cada item mostra horário, título, lugar e preço; "Entrada não informada" quando faltar. "Esta semana" vai de hoje a domingo.
 
-Evento de vários dias aparece uma vez, no topo, com "até 02/02". Sem término informado, mostra só o início. Página de evento encerrado diz "Já aconteceu".
+Evento de vários dias aparece uma vez, no topo, com "De 27/01 até 02/02". Conta como de vários dias o que dura 24 horas ou mais: uma festa que atravessa a madrugada é de uma noite só. Sem término informado, mostra só o início. Página de evento encerrado diz "Já aconteceu".
 
-Vazia: "Nenhum evento confirmado para hoje", com atalho para o próximo período e "Sabe de algum? Conte pra gente".
+Vazia: "Nenhum evento confirmado para hoje", com atalho para o próximo período (depois do mês, "Próximo mês") e "Sabe de algum? Conte pra gente".
 
 ## Curadoria
 
-- **Lista** de lugares em três grupos: rascunhos, publicados com lacunas e verificados há mais de 180 dias. Mostra o que falta em cada um.
+- **Navegação** entre Lugares, Eventos, Relatos e Convites.
+- **Lista** de lugares em três grupos que pedem trabalho: rascunhos, verificados há mais de 180 dias e publicados com lacunas. Mostra o que falta em cada um. Um quarto grupo, no fim, traz os completos.
+- **Eventos**: rascunhos, de qualquer data, e publicados que ainda não terminaram.
 - **Um formulário** por lugar e outro por evento, em uma página, na mesma ordem da tela pública. Os campos do mínimo vêm marcados. Ações: "Salvar" e "Publicar" ou "Despublicar".
 - "Verifiquei hoje" preenche a data; a fonte precisa ser escrita.
 - Horários: uma linha por dia, com "copiar para os dias úteis" e segundo turno opcional.
@@ -110,5 +112,7 @@ Todas as cores de texto passam de 4,5:1 sobre `--bg` e `--surface`. A marca fica
 | Largura | Lista até 1040 px; lugar, evento e formulário até 760 px |
 
 **Controles em `components/ui/`**: `Button`, `TextField`, `TextArea`, `Select`, `FilterToggle`, `Notice`, `EmptyState`, `Skeleton`, `Dialog` e `TextLink`. Nenhum aceita `className` ou `style`. Composições como `PlaceCard` e `OpenStatus` ficam em `components/`.
+
+**Imagens**: foto é sempre do próprio lugar, com autor e licença. A gravura, as bandeirinhas e os desenhos de tipo (`components/Icon.js`) são decoração: nunca representam um lugar e sempre acompanham texto.
 
 A conferência de cada tela está em [quickstart.md](../quickstart.md#conferir-uma-tela).

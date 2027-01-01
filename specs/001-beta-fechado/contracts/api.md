@@ -51,17 +51,23 @@ Não há `DELETE` de lugar nem de evento: despublicar resolve. Excluir uma conta
 
 ### Convite e conta
 
+`/users/[username]` responde, no GET e no PATCH, `{ id, username, features, created_at, updated_at }`. `GET /user` e `POST /users` respondem o mesmo, mais `email`, porque a conta é da própria pessoa.
+
 `PATCH /users/[username]` aceita `username`, `email` e `password`. Um curador com `update:user:others` usa a mesma rota para definir uma senha provisória.
 
-`POST /invitations` recebe `{ note }`, opcional, e devolve `{ id, url, expires_at }`. A curadoria copia a `url` (`/convite/<id>`) e envia.
+`POST /invitations` recebe `{ note }`, opcional, e devolve `{ id, url, expires_at }`, com status 201. A `url` é absoluta (`https://<endereço>/convite/<id>`): a curadoria copia e envia.
+
+`GET /invitations` devolve todos os convites, do mais novo para o mais antigo, cada um com `{ id, note, url, created_at, expires_at, used_at, used_by }`. `used_by` é o `username` de quem usou, ou `null`. `used_at` preenchido significa usado, mesmo sem `used_by` (conta excluída).
 
 `GET /invitations/[id]` devolve só `{ id, expires_at }`. Convite usado, vencido ou inexistente responde 404 com a mesma mensagem, para não revelar qual é o caso.
 
 `POST /users` recebe `{ invitation_id, username, email, password }`:
 
-1. valida os campos e a unicidade de usuário e e-mail;
-2. gasta o convite e cria o usuário com as features de testador, em [uma só instrução](../data-model.md#aceitar-um-convite);
-3. abre a sessão e devolve o cookie, com status 201.
+1. valida os campos;
+2. confere o convite: se não vale mais, responde o mesmo 404 de `GET /invitations/[id]`;
+3. confere a unicidade de usuário e e-mail, só depois do convite, para que ninguém de fora descubra quem tem conta;
+4. gasta o convite e cria o usuário com as features de testador, em [uma só instrução](../data-model.md#aceitar-um-convite);
+5. abre a sessão e devolve o cookie, com status 201.
 
 Se o usuário ou o e-mail já existir, responde 400 e **o convite continua válido**.
 
@@ -79,7 +85,7 @@ Se o usuário ou o e-mail já existir, responde 400 e **o convite continua váli
 
 Cada item traz `slug`, `name`, `category`, `city`, `summary`, `price_level`, `open_status` e `photo` (a capa ou `null`). Nenhum resultado é `200` com `[]`.
 
-Para quem tem `read:place:unpublished`, cada item traz também `published_at`, `verified_at`, `missing_fields` e `missing_required_fields`, que alimentam a lista da curadoria.
+Para quem tem `read:place:unpublished`, cada item traz também `published_at`, `verified_at`, `missing_fields`, `missing_required_fields` e `is_outdated`, que alimentam a lista da curadoria.
 
 `GET /places/[slug]` traz os campos de [`places`](../data-model.md#places), exceto `updated_by`, mais `open_status`, `missing_fields`, `is_outdated` e `upcoming_events`. Rascunho responde 404 a quem não tem `read:place:unpublished`.
 
@@ -102,13 +108,15 @@ A mesma verificação vale ao editar um lugar já publicado: não dá para apaga
 
 Cada item traz `slug`, `title`, `summary`, `city`, `starts_at`, `ends_at`, `price_level`, `price_note`, `photo` e `place` (`{ slug, name }` ou `null`). `GET /events/[slug]` acrescenta os outros campos de [`events`](../data-model.md#events), exceto `updated_by`, além de `is_over` e `is_outdated`.
 
-`POST` e `PATCH` seguem as regras dos lugares: rascunho por padrão, `published` para publicar e erro 400 com o que falta.
+Para quem tem `read:event:unpublished`, cada item traz também `published_at`, `verified_at`, `missing_required_fields` e `is_outdated`. Com `unpublished=true` vêm todos os rascunhos, sem olhar o período.
+
+`POST` e `PATCH` seguem as regras dos lugares: rascunho por padrão, `published` para publicar e erro 400 com o que falta. `starts_at` e `ends_at` exigem o fuso (`2027-01-06T19:00:00-03:00`). O lugar vem em `place_slug`, define a cidade e só serve de endereço para publicar se também estiver publicado.
 
 ### Relatos
 
 `POST /reports` recebe `{ kind, message, place_slug?, event_slug? }`. Rascunho não pode ser alvo. A resposta 201 traz o relato, e a tela agradece sem prometer prazo.
 
-`GET /reports` traz os abertos, do mais antigo para o mais novo, com `username` de quem enviou e o `slug` e nome do alvo. `PATCH /reports/[id]` recebe `{ "resolved": true }`.
+`GET /reports` traz os abertos, do mais antigo para o mais novo, cada um com `id`, `kind`, `message`, `username` de quem enviou (`null` se a conta foi excluída), `place` (`{ slug, name }` ou `null`), `event` (`{ slug, title }` ou `null`), `created_at` e `resolved_at`. `PATCH /reports/[id]` recebe `{ "resolved": true }`.
 
 ## O que testar
 

@@ -1,0 +1,9 @@
+.next
+
+# Documentos e arquivos gerados pelo Spec Kit
+.claude
+.specify
+*.md
+
+# Entrega da pesquisa de lugares, gerada por outra ferramenta
+docs/pesquisa

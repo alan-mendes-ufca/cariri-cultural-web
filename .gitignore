@@ -1,0 +1,10 @@
+.next
+node_modules
+*.log
+.DS_Store
+
+# Segredos locais. O .env.development só tem valores de desenvolvimento.
+.env
+.env.local
+.env.*.local
+.env.production
