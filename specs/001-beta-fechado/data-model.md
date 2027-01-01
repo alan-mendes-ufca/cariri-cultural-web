@@ -26,6 +26,10 @@ Toda tabela tem `id uuid` com `gen_random_uuid()`, `created_at` e `updated_at` e
 
 Igual à da referência: `token` (`varchar(96)`, único), `user_id` e `expires_at` (30 dias, renovados a cada visita).
 
+## `login_attempts`
+
+`ip` e `created_at` de cada tentativa de entrar. Entrar com sucesso apaga as do mesmo IP, e cada nova tentativa apaga as que têm mais de 15 minutos.
+
 ## Excluir uma conta
 
 Apagar a linha de `users` basta. As sessões vão junto (`ON DELETE CASCADE`). Em `reports.user_id`, `invitations.created_by`, `invitations.used_by` e `updated_by`, a referência vira nula (`ON DELETE SET NULL`): o relato fica, sem autoria.

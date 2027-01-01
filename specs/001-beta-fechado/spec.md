@@ -8,6 +8,8 @@
 
 **Input**: "Construir um MVP em beta fechado para que pessoas próximas testem o aplicativo."
 
+> **Mudou em 01/01/2027**: a consulta é pública, e convites e relatos estão desligados. O [ADR 0002](../../docs/adr/0002-consulta-publica-sem-conta.md) prevalece sobre a US1, FR-001 a FR-006 e FR-029.
+
 ## A pergunta do beta
 
 > **Com o Cariri Cultural, a pessoa decide aonde ir sem precisar completar a informação no Instagram ou no Google Maps?**

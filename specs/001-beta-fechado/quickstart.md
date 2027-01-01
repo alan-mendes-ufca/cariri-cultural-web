@@ -15,8 +15,8 @@ npm test           # sobe os serviços e roda todos os testes
 Primeiro acesso, em outro terminal:
 
 ```bash
-npm run invitation:create                    # imprime o link do convite
-npm run curator:add -- voce@exemplo.com      # depois de criar a conta
+npm run curator:add -- voce@exemplo.com seunome   # cria a conta e imprime a senha provisória
+npm run events:import                        # eventos de infra/data/events.json, como rascunho
 npm run seed:dev                             # lugares e eventos fictícios, só em desenvolvimento
 ```
 
@@ -26,13 +26,12 @@ Os testes apagam o banco inteiro a cada arquivo. Por isso usam um banco só dele
 
 ## Validar cada história
 
-### US1. Entrar com um convite
+### US1. Consultar sem conta
 
-1. Crie um convite e abra o link em uma janela anônima.
-2. Tente um e-mail já usado: a mensagem explica, o formulário continua preenchido.
-3. Corrija e crie a conta: você cai na lista de lugares, já com a sessão aberta.
-4. Abra o mesmo link de novo: "Este convite não vale mais".
-5. Saia e abra `/lugares/qualquer-um`: a tela pede para entrar e, depois, volta para esse endereço.
+1. Em uma janela anônima, abra `/`, `/agenda` e um lugar: tudo aparece sem pedir login.
+2. Abra `/curadoria`: a tela pede para entrar e, depois, volta para esse endereço.
+3. Entre com a conta da curadoria: "Conta" e "Curadoria" aparecem no menu.
+4. Abra `/convite/qualquer-um`: a página não existe.
 
 ### US2. Encontrar um lugar e decidir
 

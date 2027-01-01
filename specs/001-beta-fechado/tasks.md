@@ -58,7 +58,7 @@ description: "Tarefas de implementação do beta fechado"
 ### Publicação
 
 - [X] T019 [P] Criar `public/robots.txt` bloqueando todos os buscadores
-- [ ] T020 Criar o projeto na Vercel e o banco no Neon, aplicar as migrations de produção pela linha de comando e registrar o passo a passo em `README.md`
+- [X] T020 Criar o projeto na Vercel e o banco no Neon, aplicar as migrations de produção pela linha de comando e registrar o passo a passo em `README.md`
 
 **Checkpoint**: `GET /api/v1/status` responde 200 em produção e o CI passa em um pull request.
 

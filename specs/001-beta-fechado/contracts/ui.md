@@ -6,26 +6,22 @@ Web, a partir de 320 px. Os princípios de interface estão em [research.md](../
 
 | Endereço | Quem vê | Conteúdo |
 | :--- | :--- | :--- |
-| `/` | Anônimo | Apresentação em uma frase, "Entrar" e o aviso de beta fechado |
-| `/` | Com conta | **Lugares**: busca, filtros e lista |
-| `/lugares/[slug]` | Com conta | Página do lugar |
-| `/agenda` e `/agenda/[slug]` | Com conta | Agenda e página do evento |
-| `/entrar`, `/convite/[id]` | Anônimo | Entrar; aceitar convite |
+| `/` | Todos | **Lugares**: busca, filtros e lista |
+| `/lugares/[slug]` | Todos | Página do lugar |
+| `/agenda` e `/agenda/[slug]` | Todos | Agenda e página do evento |
+| `/entrar` | Todos | Entrar, só para quem administra |
 | `/conta` | Com conta | Nome, e-mail, trocar senha, sair |
 | `/privacidade` | Todos | O que é guardado, por quê e como pedir exclusão |
 | `/curadoria` | Curador | Lista de lugares |
 | `/curadoria/lugares/novo` e `/curadoria/lugares/[slug]` | Curador | Formulário do lugar |
 | `/curadoria/eventos`, `/curadoria/eventos/novo` e `/curadoria/eventos/[slug]` | Curador | Lista e formulário de eventos |
-| `/curadoria/relatos`, `/curadoria/convites` | Curador | Relatos abertos; convites |
+| `/curadoria/relatos` | Curador | Relatos abertos |
 
-A navegação tem três itens **com texto**: Lugares, Agenda e Conta. Nos testes, ícones sem rótulo causaram hesitação. "Curadoria" aparece só para curadores.
+A navegação tem itens **com texto**: Lugares e Agenda. Nos testes, ícones sem rótulo causaram hesitação. "Conta" e "Curadoria" aparecem só para quem entrou. "Entrar" fica no rodapé.
 
-## Entrar e criar conta
+## Entrar
 
-- **Apresentação**: uma frase sobre o produto, "Entrar" e "O beta é só para pessoas convidadas". Abaixo, três fotos de lugares, com autor, licença e fonte.
-- **Convite**: nome de usuário, e-mail e senha, com "Mostrar senha". Depois de criar, a pessoa cai na lista de lugares.
-- **Convite que não vale mais**: "Este convite não vale mais. Peça um novo a quem te convidou."
-- **Entrar**: e-mail e senha. "Esqueceu a senha? Fale com quem te convidou."
+- **Entrar**: e-mail e senha. "Só quem administra o site precisa entrar."
 - **Conta**: nome de usuário e e-mail visíveis, trocar senha e sair.
 
 ## Lugares

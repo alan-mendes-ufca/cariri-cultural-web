@@ -41,4 +41,4 @@ Ao fim do beta, ou antes, se a curadoria não der conta de manter o catálogo. A
 
 ## Em aberto
 
-Esta decisão não define se o catálogo será público, sem conta, depois do beta.
+Nada. O acesso público, que estava em aberto, foi decidido no [ADR 0002](0002-consulta-publica-sem-conta.md).
