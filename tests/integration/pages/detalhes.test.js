@@ -23,7 +23,7 @@ describe("GET /lugares/[slug]", () => {
       "Resumo que aparece na prévia",
     );
     expect(getMeta(html, "og:image")).toBe(
-      `${webserver.origin}/_next/image?url=%2Fapi%2Fv1%2Fplaces%2F${place.slug}%2Fpreview&amp;w=1200&amp;q=75`,
+      `${webserver.origin}/_next/image?url=%2Fapi%2Fv1%2Fplaces%2F${place.slug}%2Fpreview&amp;w=750&amp;q=75`,
     );
     expect(html).toContain('content="noindex,nofollow"');
   });

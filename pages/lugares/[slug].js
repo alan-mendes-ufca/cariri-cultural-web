@@ -6,7 +6,7 @@ import ApiState from "components/ApiState";
 import Button from "components/ui/Button";
 import TextLink from "components/ui/TextLink";
 import Icon from "components/Icon";
-import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
+import PlacePhotos, { PhotoCredits } from "components/PlacePhotos";
 import OpenStatus from "components/OpenStatus";
 import PriceLevel from "components/PriceLevel";
 import ReportButton from "components/ReportButton";
@@ -83,7 +83,7 @@ function Details({ place, canEdit }) {
     ],
     ["Site", place.website, place.website && getHost(place.website)],
   ].filter(([, url]) => url);
-  const [cover, ...photos] = place.photos || [];
+  const photos = place.photos || [];
   const today = new Date(localDate()).getUTCDay();
   return (
     <article className="stack">
@@ -107,7 +107,7 @@ function Details({ place, canEdit }) {
             </TextLink>
           )}
         </p>
-        {cover && <CoverPhoto photo={cover} />}
+        {photos.length > 0 && <PlacePhotos photos={photos} />}
       </header>
       <section className={detail.facts} aria-label="Informações para a visita">
         <div className={detail.fact}>
@@ -136,9 +136,12 @@ function Details({ place, canEdit }) {
         </div>
         <div className={detail.directions}>
           {place.address && <small>{place.address}</small>}
-          <Button href={map}>
-            Como chegar <span aria-hidden="true">↗</span>
-          </Button>
+          <div className={detail.actions}>
+            <Button href={map}>
+              Como chegar <span aria-hidden="true">↗</span>
+            </Button>
+            {place.published_at && <ShareButton title={place.name} />}
+          </div>
         </div>
       </section>
       {(place.summary || place.description) && (
@@ -148,7 +151,6 @@ function Details({ place, canEdit }) {
           {place.description && <p>{place.description}</p>}
         </section>
       )}
-      {photos.length > 0 && <PlacePhotos photos={photos} />}
       <section className="panel">
         <h2>Antes de ir</h2>
         <dl className={detail.dataRows}>
@@ -243,12 +245,12 @@ function Details({ place, canEdit }) {
       <Verification item={place} />
       {place.published_at && (
         <div className="row">
-          <ShareButton title={place.name} />
           <ReportButton kind="wrong_data" placeSlug={place.slug}>
             Algo errado aqui?
           </ReportButton>
         </div>
       )}
+      <PhotoCredits photos={photos} />
     </article>
   );
 }

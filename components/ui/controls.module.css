@@ -38,6 +38,19 @@
 .toggle:hover {
   background: var(--bg, #faf8f6);
 }
+.button.icon {
+  flex: none;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border-color: var(--control-border, #8f7f7a);
+}
+.button.icon:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
 .button.link {
   justify-self: start;
   padding-inline: 0;

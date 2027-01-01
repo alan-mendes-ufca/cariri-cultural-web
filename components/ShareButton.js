@@ -1,7 +1,14 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Button from "./ui/Button";
+import Icon from "./Icon";
+import styles from "./ShareButton.module.css";
 export default function ShareButton({ title }) {
   const [result, setResult] = useState("");
+  useEffect(() => {
+    if (!result) return;
+    const timer = setTimeout(() => setResult(""), 4000);
+    return () => clearTimeout(timer);
+  }, [result]);
   async function share() {
     const url = window.location.origin + window.location.pathname;
     try {
@@ -18,11 +25,13 @@ export default function ShareButton({ title }) {
     }
   }
   return (
-    <div className="row">
-      <Button variant="secondary" onClick={share}>
-        Compartilhar
+    <div className={styles.share}>
+      <Button variant="icon" label="Compartilhar" onClick={share}>
+        <Icon name="share" size={20} />
       </Button>
-      <small role="status">{result}</small>
+      <span role="status" className={styles.result}>
+        {result}
+      </span>
     </div>
   );
 }

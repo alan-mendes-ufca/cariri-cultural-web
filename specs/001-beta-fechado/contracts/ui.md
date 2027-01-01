@@ -43,23 +43,22 @@ Os filtros ficam na URL (`/?city=Crato&open_now=true`), para que o botão voltar
 
 A ordem segue o que as pessoas disseram procurar primeiro.
 
-1. Nome, tipo, cidade e foto de capa, com crédito.
+1. Nome, tipo, cidade e fotos: a capa e, logo abaixo, até três miniaturas e um "+". Tocar em qualquer uma abre as fotos em tela cheia, e dá para deslizar entre elas.
 2. **Agora**: "Aberto até 15h", "Fechado · abre hoje às 17h" (ou "amanhã", ou o dia da semana), "Horário não informado" ou o texto de `closed_note`.
 3. **Preço** e observação.
-4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço.
+4. **"Como chegar"**, a ação principal. Abre o Google Maps com as coordenadas ou, sem elas, com nome, endereço e cidade. Fica no mesmo cartão de "Agora" e do preço, ao lado do ícone de compartilhar, que usa o menu do aparelho ou copia o link.
 5. Sobre.
-6. As outras fotos, em miniatura, com autor e licença. Cada uma abre inteira, e "Créditos completos" traz o aviso de adaptação e a fonte.
-7. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
-8. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
-9. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
-10. Próximos eventos no lugar, se houver.
-11. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
-12. "Compartilhar", que usa o menu do aparelho ou copia o link.
-13. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
+6. **Antes de ir**: regras, acessibilidade, segurança, formato de atendimento e cardápio.
+7. Horários da semana, com o dia de hoje em destaque e "Em feriados, confirme antes".
+8. Contato. Cada canal mostra o número, o perfil ou o site, e é um link.
+9. Próximos eventos no lugar, se houver.
+10. "Verificado em 12/01/2027", as fontes, com link quando houver, e, se couber, "Pode ter mudado".
+11. "Algo errado aqui?", que abre o relato, para quem tem a permissão.
+12. Créditos das fotos: autor, aviso de adaptação, licença e fonte, na ordem em que elas aparecem.
 
-O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
+O HTML já chega com o conteúdo público e com título, resumo e imagem para a prévia em aplicativos de mensagem. A imagem é a foto de capa sobre uma faixa com a marca, as bandeirinhas, o autor e a licença. Ela chega com 750 px de largura, para o link não pesar. Sem foto, e nas outras telas, vale `public/previa.jpg`. Rascunho nunca entra no HTML: só a API o entrega, e à curadoria.
 
-Os itens 2, 3, 9 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
+Os itens 2, 3, 8 e a acessibilidade aparecem **mesmo vazios**, com "Não informado · Você sabe? Conte pra gente". As outras seções somem quando não há conteúdo.
 
 ## Agenda
 

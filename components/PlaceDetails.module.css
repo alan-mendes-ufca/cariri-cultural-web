@@ -88,6 +88,11 @@
   gap: 16px;
   flex-wrap: wrap;
 }
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
 .directions > small {
   max-width: 38ch;
 }
@@ -197,8 +202,11 @@
   .directions {
     padding: 18px;
   }
-  .directions a {
+  .actions {
     width: 100%;
+  }
+  .actions > a {
+    flex: 1;
   }
   .dataRows:not(.hours) > div {
     grid-template-columns: 1fr;

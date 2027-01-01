@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
 import PageLayout from "components/PageLayout";
-import PlacePhotos, { CoverPhoto } from "components/PlacePhotos";
+import PlacePhotos, { PhotoCredits } from "components/PlacePhotos";
 import ReportButton from "components/ReportButton";
 import ShareButton from "components/ShareButton";
 import { getEventProps } from "components/serverData";
@@ -21,7 +21,7 @@ import {
 import { getEntrance, getPreviewImage, prices } from "components/placeOptions";
 import detail from "components/PlaceDetails.module.css";
 function Details({ event, canEdit }) {
-  const [cover, ...photos] = event.photos;
+  const photos = event.photos;
   const map =
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent(
@@ -52,7 +52,7 @@ function Details({ event, canEdit }) {
             <strong>Já aconteceu</strong>
           </Notice>
         )}
-        {cover && <CoverPhoto photo={cover} />}
+        {photos.length > 0 && <PlacePhotos photos={photos} />}
       </header>
       <section className={detail.facts} aria-label="Informações para a visita">
         <div className={detail.fact}>
@@ -89,9 +89,12 @@ function Details({ event, canEdit }) {
             {event.place && event.address && " · "}
             {event.address}
           </small>
-          <Button href={map}>
-            Como chegar <span aria-hidden="true">↗</span>
-          </Button>
+          <div className={detail.actions}>
+            <Button href={map}>
+              Como chegar <span aria-hidden="true">↗</span>
+            </Button>
+            {event.published_at && <ShareButton title={event.title} />}
+          </div>
         </div>
       </section>
       <section className={detail.section}>
@@ -104,16 +107,15 @@ function Details({ event, canEdit }) {
           </p>
         )}
       </section>
-      {photos.length > 0 && <PlacePhotos photos={photos} />}
       <Verification item={event} />
       {event.published_at && (
         <div className="row">
-          <ShareButton title={event.title} />
           <ReportButton kind="wrong_data" eventSlug={event.slug}>
             Algo errado aqui?
           </ReportButton>
         </div>
       )}
+      <PhotoCredits photos={photos} />
     </article>
   );
 }
