@@ -245,7 +245,15 @@
       "budega",
       "varanda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Interior da Budega Cariri, com iluminação quente ao fundo",
+        "path": "/photos/budega-cariri-01.webp",
+        "credit": "Foto: Instagram @budegacaririoficial — https://www.instagram.com/budegacaririoficial/p/De9pRagJ1sl/ (publicado em 26/10/2026, acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.instagram.com/budegacaririoficial/p/De9pRagJ1sl/"
+      }
+    ]
   },
   {
     "slug": "caktus-restaurante",
@@ -712,7 +720,15 @@
     "accessibility": null,
     "safety": null,
     "keywords": ["pizza", "massas", "italiana", "jantar"],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Salão principal do Flambeé Cariri, com mesas e iluminação",
+        "path": "/photos/flambee-cariri-01.webp",
+        "credit": "Foto: site oficial do Flambeé Cariri — https://flambee.com.br/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://flambee.com.br/"
+      }
+    ]
   },
   {
     "slug": "fundacao-casa-grande-memorial-do-homem-kariri",
@@ -1875,7 +1891,15 @@
       "floresta",
       "geopark"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Troncos fósseis expostos no Geossítio Floresta Petrificada do Cariri, em Missão Velha",
+        "path": "/photos/geossitio-floresta-petrificada-do-cariri-01.webp",
+        "credit": "Foto: site do Geopark Araripe/URCA — https://geoparkararipe.urca.br/?page_id=1714 (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://geoparkararipe.urca.br/?page_id=1714"
+      }
+    ]
   },
   {
     "slug": "museu-historico-do-crato-j-de-figueiredo-filho",
@@ -2007,7 +2031,15 @@
       "exposição",
       "pintura"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Sala de exposição do Museu de Artes do Crato Vicente Leite, com paredes amarelas e quadros",
+        "path": "/photos/museu-de-artes-do-crato-vicente-leite-01.webp",
+        "credit": "Foto: Cadastro Nacional de Museus (Ibram) — https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/"
+      }
+    ]
   },
   {
     "slug": "teatro-marquise-branca-escola-municipal-de-artes",
@@ -2086,7 +2118,15 @@
       "chapada do araripe",
       "barbalha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Queda d’água e piscina natural de pedra no Geossítio Riacho do Meio, em Barbalha",
+        "path": "/photos/geossitio-riacho-do-meio-01.webp",
+        "credit": "Foto: site do Geopark Araripe/URCA — https://geoparkararipe.urca.br/?page_id=1747 (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://geoparkararipe.urca.br/?page_id=1747"
+      }
+    ]
   },
   {
     "slug": "geossitio-ponte-de-pedra",
@@ -2166,7 +2206,15 @@
       "fósseis",
       "nova olinda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Laje de calcário laminado com fóssil, no Geossítio Pedra Cariri, em Nova Olinda",
+        "path": "/photos/geossitio-pedra-cariri-01.webp",
+        "credit": "Foto: site do Geopark Araripe/URCA — https://geoparkararipe.urca.br/?page_id=1727 (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://geoparkararipe.urca.br/?page_id=1727"
+      }
+    ]
   },
   {
     "slug": "geossitio-parque-dos-pterossauros",
@@ -2238,7 +2286,15 @@
       "chapada do araripe",
       "santana do cariri"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Vista aérea do mirante e da estrada no Geossítio Pontal da Santa Cruz, em Santana do Cariri",
+        "path": "/photos/geossitio-pontal-da-santa-cruz-01.webp",
+        "credit": "Foto: site do Geopark Araripe/URCA — https://geoparkararipe.urca.br/?page_id=1734 (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://geoparkararipe.urca.br/?page_id=1734"
+      }
+    ]
   },
   {
     "slug": "museu-nosso-quixara",
@@ -2450,7 +2506,15 @@
       "diocese de crato",
       "caririaçu"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada da Igreja Matriz de São Pedro, em Caririaçu",
+        "path": "/photos/igreja-matriz-de-sao-pedro-01.webp",
+        "credit": "Foto: site da Diocese de Crato — https://diocesedecrato.org/paroquia-sao-pedro-caririacu/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://diocesedecrato.org/paroquia-sao-pedro-caririacu/"
+      }
+    ]
   },
   {
     "slug": "igreja-matriz-de-nossa-senhora-da-conceicao",
@@ -2485,7 +2549,15 @@
       "farias brito",
       "diocese de crato"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada da Igreja Matriz de Nossa Senhora da Conceição, em Farias Brito",
+        "path": "/photos/igreja-matriz-de-nossa-senhora-da-conceicao-01.webp",
+        "credit": "Foto: site da Diocese de Crato — https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/"
+      }
+    ]
   },
   {
     "slug": "igreja-matriz-de-santo-antonio",
@@ -2571,7 +2643,15 @@
       "artesanato",
       "nova olinda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Peças de couro trabalhadas expostas no Ateliê do Mestre Espedito Seleiro",
+        "path": "/photos/atelie-do-mestre-espedito-seleiro-01.webp",
+        "credit": "Foto: Rotas CeART, Governo do Ceará — https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/"
+      }
+    ]
   },
   {
     "slug": "oficina-griffe-do-vaqueiro-andre-rocha-cardoso",
@@ -2607,7 +2687,15 @@
       "vaqueiro",
       "crato"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Chapéus e peças de couro na oficina Griffe do Vaqueiro",
+        "path": "/photos/oficina-griffe-do-vaqueiro-andre-rocha-cardoso-01.webp",
+        "credit": "Foto: Rotas CeART, Governo do Ceará — https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/"
+      }
+    ]
   },
   {
     "slug": "grupo-de-rendeiras-de-bilro-de-santana-do-cariri",
@@ -2643,7 +2731,15 @@
       "redes",
       "santana do cariri"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Rendeira do grupo de Santana do Cariri trabalhando na almofada de bilro",
+        "path": "/photos/grupo-de-rendeiras-de-bilro-de-santana-do-cariri-01.webp",
+        "credit": "Foto: Rotas CeART, Governo do Ceará — https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/"
+      }
+    ]
   },
   {
     "slug": "pizzaria-santana",
@@ -2750,7 +2846,15 @@
       "artesanato",
       "nova olinda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Máquina de costura e peças de couro no Museu do Ciclo do Couro, em Nova Olinda",
+        "path": "/photos/museu-do-ciclo-do-couro-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/"
+      }
+    ]
   },
   {
     "slug": "museu-casa-de-antonio-jeremias-pereira",
@@ -2820,7 +2924,15 @@
       "artesanato",
       "nova olinda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada verde e amarela do Museu Casa Oficina de D. Dinha, em Nova Olinda",
+        "path": "/photos/museu-casa-oficina-de-d-dinha-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/"
+      }
+    ]
   },
   {
     "slug": "museu-fabrica-mosaico-de-mestre-jaime",
@@ -2855,7 +2967,15 @@
       "mestre jaime",
       "barbalha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Corredor amarelo com mosaicos no Museu Fábrica Mosaico de Mestre Jaime, em Barbalha",
+        "path": "/photos/museu-fabrica-mosaico-de-mestre-jaime-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/"
+      }
+    ]
   },
   {
     "slug": "museu-casa-do-soldadinho-do-araripe",
@@ -2890,7 +3010,15 @@
       "chapada do araripe",
       "trilhas"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada do Museu Casa do Soldadinho do Araripe, em Crato, com visitantes na varanda",
+        "path": "/photos/museu-casa-do-soldadinho-do-araripe-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/"
+      }
+    ]
   },
   {
     "slug": "museu-da-fotografia-casa-de-telma-saraiva",
@@ -2925,7 +3053,15 @@
       "fotopintura",
       "crato"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Interior do Museu da Fotografia Casa de Telma Saraiva, com fotografias na parede",
+        "path": "/photos/museu-da-fotografia-casa-de-telma-saraiva-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/"
+      }
+    ]
   },
   {
     "slug": "museu-casa-do-mestre-aldenir",
@@ -2960,7 +3096,15 @@
       "cultura popular",
       "crato"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Grupo de reisado com fotos na parede, ligado ao Museu Casa do Mestre Aldenir",
+        "path": "/photos/museu-casa-do-mestre-aldenir-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/"
+      }
+    ]
   },
   {
     "slug": "museu-casa-da-mestra-zulene-galdino",
@@ -2995,7 +3139,15 @@
       "mestra zulene",
       "crato"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Mestra Zulene Galdino em traje de reisado diante de um muro de pedra",
+        "path": "/photos/museu-casa-da-mestra-zulene-galdino-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/"
+      }
+    ]
   },
   {
     "slug": "museu-oficina-de-corrinha-mao-na-massa",
@@ -3030,7 +3182,15 @@
       "artesanato",
       "missão velha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Oficina de cerâmica do Museu Oficina de Corrinha Mão na Massa",
+        "path": "/photos/museu-oficina-de-corrinha-mao-na-massa-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/"
+      }
+    ]
   },
   {
     "slug": "museu-oficina-antonio-linard",
@@ -3065,7 +3225,15 @@
       "motor a vapor",
       "missão velha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Artesão trabalhando fibras na oficina do Museu Oficina Antônio Linard, em Missão Velha",
+        "path": "/photos/museu-oficina-antonio-linard-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/"
+      }
+    ]
   },
   {
     "slug": "museu-escola-de-agrofloresta-do-mestre-ze-artur",
@@ -3100,7 +3268,15 @@
       "turismo rural",
       "nova olinda"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Espaço interno do Museu Escola de Agrofloresta do Mestre Zé Artur, com visitantes",
+        "path": "/photos/museu-escola-de-agrofloresta-do-mestre-ze-artur-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/"
+      }
+    ]
   },
   {
     "slug": "museu-organico-lavida-agricultura-familiar-da-chapada-do-araripe",
@@ -3135,6 +3311,14 @@
       "agricultura familiar",
       "santana do cariri"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Placa do Museu Orgânico Lavida em meio à vegetação, na Chapada do Araripe",
+        "path": "/photos/museu-organico-lavida-agricultura-familiar-da-chapada-do-araripe-01.webp",
+        "credit": "Foto: site do Sesc Ceará — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/ (acessado em 02/01/2027)",
+        "license": "Reprodução, todos os direitos reservados ao autor",
+        "source_url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/"
+      }
+    ]
   }
 ]
