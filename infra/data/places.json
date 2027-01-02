@@ -1937,7 +1937,15 @@
       "kariri",
       "bárbara de alencar"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada do Museu Histórico do Crato, com árvores de tronco pintado de branco à frente",
+        "path": "/photos/museu-historico-do-crato-j-de-figueiredo-filho-01.webp",
+        "credit": "Allan Patrick (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Museu_Hist%C3%B3rico_do_Crato.jpg"
+      }
+    ]
   },
   {
     "slug": "museu-de-artes-do-crato-vicente-leite",
@@ -2034,7 +2042,15 @@
       "patrimônio",
       "juazeiro do norte"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada do Teatro Municipal Marquise Branca, em Juazeiro do Norte",
+        "path": "/photos/teatro-marquise-branca-escola-municipal-de-artes-01.webp",
+        "credit": "Nadim Maluf (MTur Destinos) (convertida para WebP; redimensionada quando necessário)",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NadimMaluf_TeatroMarquiseBranca_JuazeiroDoNorte_CE_(40935768232).jpg"
+      }
+    ]
   },
   {
     "slug": "geossitio-riacho-do-meio",
@@ -2106,7 +2122,15 @@
       "arqueologia",
       "geopark araripe"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Ponte de pedra natural entre a vegetação, no Geossítio Ponte de Pedra, em Nova Olinda",
+        "path": "/photos/geossitio-ponte-de-pedra-01.webp",
+        "credit": "MATHIAS, M H (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ponte_de_Pedra_-_Nova_Olinda,_Cariri_(14338117611).jpg"
+      }
+    ]
   },
   {
     "slug": "geossitio-pedra-cariri",
@@ -2383,7 +2407,15 @@
       "história",
       "missão velha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Igreja Matriz de São José, em Missão Velha, vista da praça com a escadaria",
+        "path": "/photos/igreja-matriz-de-sao-jose-01.webp",
+        "credit": "Otávio Nogueira (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Miss%C3%A3o_Velha.jpg"
+      }
+    ]
   },
   {
     "slug": "igreja-matriz-de-sao-pedro",
@@ -2488,7 +2520,22 @@
       "diocese de crato",
       "barbalha"
     ],
-    "photos": []
+    "photos": [
+      {
+        "alt": "Fachada da Igreja Matriz de Santo Antônio, em Barbalha, com duas torres",
+        "path": "/photos/igreja-matriz-de-santo-antonio-01.webp",
+        "credit": "Josampaio (convertida para WebP; redimensionada quando necessário)",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Barbalha.JPG"
+      },
+      {
+        "alt": "Vista lateral da Igreja Matriz de Santo Antônio, em Barbalha",
+        "path": "/photos/igreja-matriz-de-santo-antonio-02.webp",
+        "credit": "Lourenço Torres (convertida para WebP; redimensionada quando necessário)",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BarbalhaIgrejaMatriz.JPG"
+      }
+    ]
   },
   {
     "slug": "atelie-do-mestre-espedito-seleiro",
