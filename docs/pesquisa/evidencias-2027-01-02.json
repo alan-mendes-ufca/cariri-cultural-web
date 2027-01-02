@@ -1,0 +1,1686 @@
+{
+  "data_consulta": "2027-01-02",
+  "observacao": "Pesquisa documental para revisão. Todos os lugares alterados e novos continuam como rascunhos, sem data de verificação.",
+  "atualizacoes_aplicadas": [
+    {
+      "slug": "flambee-cariri",
+      "name": "Flambeé Cariri",
+      "before": {
+        "website": "https://linktr.ee/flambeecariri",
+        "whatsapp": "5588997970055",
+        "opening_note": "Terça a domingo, 18h–23h, segundo o perfil da casa. Confirme feriados.",
+        "source": "Consulta documental 01/01/2027 — https://maps.app.goo.gl/78xzjriMR1AAdqPb6; cadastro anterior (campos não revalidados): Em Juazeiro do Norte, \"Os melhores restaurantes de Juazeiro do Norte\" (11/12/2024); Tripadvisor (consultado em 01/12/2026)"
+      },
+      "after": {
+        "website": "https://flambee.com.br/",
+        "whatsapp": "+5588997970055",
+        "opening_note": "Terça a domingo, 18h–23h. Segunda-feira fechado.",
+        "source": "Site oficial Flambeé Cariri — https://flambee.com.br/localizacao/"
+      }
+    },
+    {
+      "slug": "budega-cariri",
+      "name": "Budega Cariri",
+      "before": {
+        "whatsapp": null
+      },
+      "after": {
+        "whatsapp": "+5588997547701"
+      }
+    }
+  ],
+  "atualizacoes_rascunhos": [
+    {
+      "slug": "flambee-cariri",
+      "name": "Flambeé Cariri",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pronto_para_revisao_final (01/01); faltava confirmar complemento 552 A x 552 B",
+      "resultado": "resolvida_para_revisao",
+      "changes": {
+        "address": "Av. Plácido Aderaldo Castelo, 552 B, Lagoa Seca",
+        "website": "https://flambee.com.br/",
+        "whatsapp": "+5588997970055",
+        "opening_note": "Terça a domingo, 18h–23h. Segunda-feira fechado.",
+        "source": "Site oficial Flambeé Cariri — https://flambee.com.br/localizacao/"
+      },
+      "unchanged_confirmed": {
+        "opening_hours": [
+          {
+            "weekday": 0,
+            "opens": "18:00",
+            "closes": "23:00"
+          },
+          {
+            "weekday": 2,
+            "opens": "18:00",
+            "closes": "23:00"
+          },
+          {
+            "weekday": 3,
+            "opens": "18:00",
+            "closes": "23:00"
+          },
+          {
+            "weekday": 4,
+            "opens": "18:00",
+            "closes": "23:00"
+          },
+          {
+            "weekday": 5,
+            "opens": "18:00",
+            "closes": "23:00"
+          },
+          {
+            "weekday": 6,
+            "opens": "18:00",
+            "closes": "23:00"
+          }
+        ]
+      },
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://flambee.com.br/localizacao/",
+          "excerpt": "Av. Plácido Aderaldo Castelo, 552 B Lagoa Seca, Juazeiro do Norte",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_note",
+          "url": "https://flambee.com.br/localizacao/",
+          "excerpt": "Terça a domingo, das 18h às 23h. Segunda-feira fechado.",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "whatsapp",
+          "url": "https://flambee.com.br/contato/",
+          "excerpt": "Pedidos e reservas (88) 99797-0055",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://flambee.com.br/",
+          "excerpt": "Flambeé Cariri - Pizzaria e restaurante em Juazeiro do Norte",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "O site oficial da casa (flambee.com.br) confirma 552 B, o mesmo número do mapa do Linktree; a divergência com o antigo 552 A fica resolvida.",
+        "O site informa o mesmo número (88) 99797-0055 para pedidos e reservas; o rascunho já o guarda como WhatsApp.",
+        "Preços não publicados no site (a página de menu lista sabores sem valores). price_level continua nulo.",
+        "Falta só a conferência humana para preencher verified_at."
+      ]
+    },
+    {
+      "slug": "budega-cariri",
+      "name": "Budega Cariri",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pronto_para_revisao_final (01/01); faltavam contato, encerramento e preço",
+      "resultado": "parcial_para_revisao",
+      "changes": {
+        "whatsapp": "+5588997547701"
+      },
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "whatsapp",
+          "url": "https://linktr.ee/budegacariri",
+          "excerpt": "WhatsApp Budega — wa.me/5588997547701",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "O Linktree linktr.ee/budegacariri (descrição 'O melhor da noite caririense!') traz 'WhatsApp Budega' apontando para wa.me/5588997547701 e links de ingressos de eventos da Budega (Réveillon Budega, no PassTickets). A rodada de 01/01 não tinha aberto essa página.",
+        "Horário de encerramento e preço/couvert continuam não divulgados.",
+        "Confirmar que o Linktree é o canal oficial citado no perfil do Instagram antes de gravar."
+      ]
+    },
+    {
+      "slug": "churrascaria-mao-de-vaca",
+      "name": "Churrascaria Mão de Vaca",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pronto_para_revisao_final (01/01); preço não verificado",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+          "excerpt": "R. Rui Barbosa, 25 - Santa Teresa",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_hours",
+          "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+          "excerpt": "Dom e Seg 11 as 15h; Terça Fechado;Qua a Sex 11 as 15 e 18 as 23h; Sab 11 às 23h",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "phone",
+          "url": "https://www.juazeirodonorte.ce.gov.br/turismo.php?id=35",
+          "excerpt": "(88) 3512-1704",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Reconferi hoje a página da Prefeitura: endereço, horários e telefone batem com o rascunho.",
+        "O site próprio churrascariamaodevaca.com.br devolveu página de verificação anti-robô; não li.",
+        "Preço continua sem fonte de nível 1. Os campos mínimos de publicação já estão preenchidos; falta a conferência humana (verified_at)."
+      ]
+    },
+    {
+      "slug": "restaurante-central-da-picanha",
+      "name": "Restaurante Central da Picanha",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pronto_para_revisao_final (01/01)",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://sunic.me/new/centraldapicanha",
+          "excerpt": "Av. Plácido Aderaldo Castelo, 180",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "price_note",
+          "url": "https://sunic.me/new/centraldapicanha",
+          "excerpt": "Baião de Dois ... R$ 17,00",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Cardápio digital reconferido hoje: endereço e valores batem com o rascunho (baião R$ 17, combo camarão para duas pessoas R$ 105).",
+        "Falta só a conferência humana (verified_at)."
+      ]
+    },
+    {
+      "slug": "restaurante-coisas-do-sertao",
+      "name": "Restaurante Coisas do Sertão",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pendente (01/01): divergência de número e bairro",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "Não achei fonte de nível 1 que resolva o bairro (Triângulo x Antônio Vieira) nem o número (3018 x 3020). Os resultados de hoje são agregadores (nível 3), que não valem como fonte.",
+        "Continua precisando de confirmação direta com o restaurante."
+      ]
+    },
+    {
+      "slug": "caktus-restaurante",
+      "name": "Caktus Restaurante",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pendente (01/01): endereço, horários, telefone e atividade atual sem confirmação",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "O Linktree oficial segue ativo e divulga rodízio, mas não traz endereço nem horário.",
+        "A página do Facebook aparece nos resultados de busca com Av. Plácido Aderaldo Castelo, 740, Lagoa Seca e +55 88 9204-4285, mas a página bloqueou a leitura direta; não usei como fonte.",
+        "Um reel de Instagram de 13/08/2024 (mais de 12 meses) cita o mesmo número 740 e horários 11h–15h30 e 18h–23h30. Antigo demais para confirmar funcionamento atual.",
+        "Continua pendente: confirmar operação atual, endereço e horários diretamente."
+      ]
+    },
+    {
+      "slug": "point-do-papai",
+      "name": "Point do Papai",
+      "city": "Barbalha",
+      "situacao_anterior": "pendente (01/01): endereço e horário divergentes, publicações antigas",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "Só encontrei agregadores (cardapio.menu, acharei, Restaurant Guru), nível 3, com endereços diferentes (R. T1, 86-142 x T1 Manoel Soares, Mata dos Limas).",
+        "Continua pendente: confirmar endereço de visita, horários e operação atual."
+      ]
+    },
+    {
+      "slug": "ponto-do-peixe",
+      "name": "Ponto do Peixe",
+      "city": "Juazeiro do Norte",
+      "situacao_anterior": "pendente (01/01): sem canal oficial, existência atual incerta",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "Só agregadores (nível 3). O Linktree 'Petiscaria Ponto do Peixe' encontrado é de outro estabelecimento (Lagoa dos Patos), não usar.",
+        "Continua pendente: confirmar existência e funcionamento atuais."
+      ]
+    },
+    {
+      "slug": "museu-jose-nogueira-de-melo",
+      "name": "Museu José Nogueira de Melo",
+      "city": "Caririaçu",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "opening_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-jose-nogueira-de-melo/",
+          "excerpt": "Segundas e quintas-feias das.... Nos demais dias mediante agendamento.",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Reconferi o cadastro Ibram (atualizado em 16/09/2026): status aberto, entrada gratuita, 'Segundas e quintas-feiras das.... Nos demais dias mediante agendamento.' Os horários exatos continuam em branco no próprio cadastro.",
+        "Campos mínimos preenchidos; falta a conferência humana (verified_at)."
+      ]
+    },
+    {
+      "slug": "centro-cultural-maria-marieta-pereira-gomes",
+      "name": "Centro Cultural Maria Marieta Pereira Gomes",
+      "city": "Farias Brito",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "A página do Mapa Cultural do Ceará devolveu uma verificação de segurança anti-robô; não consegui reler.",
+        "Continuam pendentes horário atual de visitação, entrada e acessibilidade."
+      ]
+    },
+    {
+      "slug": "igreja-matriz-santo-antonio-jardim",
+      "name": "Igreja Matriz de Santo Antônio",
+      "city": "Jardim",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://diocesedecrato.org/paroquia-santo-antonio-jardim/",
+          "excerpt": "Endereço: Rua Pe. Miguel Coelho, 9",
+          "published_at": "2014-05-29",
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Ficha da Diocese de Crato reconferida: Rua Pe. Miguel Coelho, 9; telefone (88) 3555-1906. A ficha é de 2014.",
+        "Horários de visitação não publicados por fonte de nível 1. Sites de horários de missa são nível 3 e não foram usados.",
+        "Campos mínimos preenchidos; falta a conferência humana."
+      ]
+    },
+    {
+      "slug": "museu-historico-municipal-joaquim-pereira-neves",
+      "name": "Museu Histórico Municipal Joaquim Pereira Neves",
+      "city": "Jardim",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "nao_resolvida",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [],
+      "review_notes": [
+        "Cadastro Ibram continua com última atualização em 26/03/2024 (status aberto). Não achei fonte mais recente sobre funcionamento.",
+        "O campo 'A entrada ao museu é cobrada?' aparece vazio hoje; a gratuidade anotada antes não foi reconfirmada.",
+        "Coordenadas do cadastro (-7.576395, -39.282979) são idênticas às do Museu Barra do Jardim; continuam omitidas."
+      ]
+    },
+    {
+      "slug": "geossitio-cachoeira-de-missao-velha",
+      "name": "Geossítio Cachoeira de Missão Velha",
+      "city": "Missão Velha",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1694",
+          "excerpt": "Localizado no Sítio Cachoeira, a 3km da sede do Município de Missão Velha",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Página do Geopark Araripe reconferida: Sítio Cachoeira, a 3 km da sede, quedas de cerca de 12 m. Não informa horário, preço nem regras de acesso.",
+        "Campos mínimos preenchidos; acesso, horário e segurança continuam sem fonte."
+      ]
+    },
+    {
+      "slug": "geossitio-floresta-petrificada-do-cariri",
+      "name": "Geossítio Floresta Petrificada do Cariri",
+      "city": "Missão Velha",
+      "situacao_anterior": "rascunho sem verified_at (candidato da curadoria de 01/01)",
+      "resultado": "sem_novidade_para_revisao",
+      "changes": {},
+      "verified_at": null,
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1714",
+          "excerpt": "localizado no Sítio Olho D’água Comprido, a 6km a sudeste de Missão Velha",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "review_notes": [
+        "Página do Geopark Araripe reconferida: Sítio Olho D'água Comprido, Grota Funda, 6 km a sudeste da sede. Não informa acesso, horário nem preço.",
+        "Campos mínimos preenchidos; regra de visitação atual continua sem fonte."
+      ]
+    }
+  ],
+  "novos_lugares": [
+    {
+      "slug": "museu-historico-do-crato-j-de-figueiredo-filho",
+      "name": "Museu Histórico do Crato – J. de Figueiredo Filho",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "Rua Senador Pompeu 502 Centro",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.crato.ce.gov.br/informa/5428/crato-reinaugura-museus-hist-ricos-e-celebra-mem-r",
+          "excerpt": "reinauguração do Museu Histórico do Crato J. de Figueiredo Filho e do Museu de Artes Vicente Leite",
+          "published_at": "2026-03-28",
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "latitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "-7.233835 , -39.412023",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "longitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "-7.233835 , -39.412023",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "phone",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "(88) 35235491",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_hours",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "De terça à sexta, das 9h às 17h. Sábado, das 08h às 12h.",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_note",
+          "url": "https://visite.museus.gov.br/instituicoes/museu-historico-do-crato/",
+          "excerpt": "De terça à sexta de 9h às 12h e de 13h às 17h",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "price_level",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "price_note",
+          "url": "https://visite.museus.gov.br/instituicoes/museu-historico-do-crato/",
+          "excerpt": "Política de gratuidade Gratuito",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "rules",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "Sim, SOMENTE mediante agendamento",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "accessibility",
+          "url": "https://cadastro.museus.gov.br/museus/museu-historico-do-crato/",
+          "excerpt": "Banheiros adaptados | Corrimão nas escadas e rampas | Elevador | Rampa de acesso",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Cadastro Ibram atualizado em 29/04/2026, status aberto.",
+        "Divergência pequena de horário: o Visite Museus separa 9h–12h e 13h–17h; o cadastro diz 9h–17h. Mantive o cadastro e registrei a diferença na observação.",
+        "O Visite Museus lista outro telefone para visitantes: (88) 99681-9367. Mantive o do cadastro.",
+        "Mesmo prédio do Museu de Artes Vicente Leite (1º andar)."
+      ]
+    },
+    {
+      "slug": "museu-de-artes-do-crato-vicente-leite",
+      "name": "Museu de Artes do Crato – Vicente Leite",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Ibram / MuseusBr — https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://visite.museus.gov.br/instituicoes/museu-de-artes-do-crato-vicente-leite/",
+          "excerpt": "Rua Senador Pompeu ... Primeiro andar",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "fundado em 1972 ... pelos idealizadores Bruno Pedrosa e Sinhá D'Amora",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.crato.ce.gov.br/informa/5428/crato-reinaugura-museus-hist-ricos-e-celebra-mem-r",
+          "excerpt": "reaberto após quase duas décadas",
+          "published_at": "2026-03-28",
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "phone",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "(88) 35235491",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_hours",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "De terça à sexta, das 9h às 17h. Sábado, das 8h às 12h",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "De terça à sexta, das 9h às 17h. Sábado, das 8h às 12h",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "price_level",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "price_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "accessibility",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-artes-vicente-leite/",
+          "excerpt": "Elevador adaptado | Rampa de acesso | Sanitário adaptado",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Coordenadas omitidas: o cadastro dá -7.240352, -39.422325, diferente das do Museu Histórico no mesmo endereço.",
+        "Uma postagem do portal No Cariri Tem informa terça a sexta 8h–12h e 13h–17h; prevaleceu o cadastro do Ibram (nível 1).",
+        "Mesmo prédio do Museu Histórico do Crato; são instituições diferentes."
+      ]
+    },
+    {
+      "slug": "teatro-marquise-branca-escola-municipal-de-artes",
+      "name": "Teatro Marquise Branca (Escola Municipal de Artes)",
+      "city": "Juazeiro do Norte",
+      "category": "cultura",
+      "source": "Prefeitura de Juazeiro do Norte — https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=25",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=25",
+          "excerpt": "Av. Padre Cícero, S/N - Salesianos",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "phone",
+          "url": "https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=25",
+          "excerpt": "(88) 3511-0575",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=25",
+          "excerpt": "antigo Matadouro Público, construído em 1928",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://juazeirodonorte.ce.gov.br/informa/32258/teatro-marquise-branca-requalificado-com-preserva-",
+          "excerpt": "o local também abrigará a Escola Municipal de Artes",
+          "published_at": "2026-05-26",
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "opening_note",
+          "url": "https://juazeirodonorte.ce.gov.br/pontosturisticos.php?id=25",
+          "excerpt": "Funcionamento conforme a programação de eventos e atividades culturais.",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "accessibility",
+          "url": "https://juazeirodonorte.ce.gov.br/informa/32258/teatro-marquise-branca-requalificado-com-preserva-",
+          "excerpt": "totalmente adaptado às normas de acessibilidade",
+          "published_at": "2026-05-26",
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Confirmar se há visitação livre fora de eventos e aulas, já que o espaço funciona como escola."
+      ]
+    },
+    {
+      "slug": "geossitio-riacho-do-meio",
+      "name": "Geossítio Riacho do Meio",
+      "city": "Barbalha",
+      "category": "natureza",
+      "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1747",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1747",
+          "excerpt": "Situado a 7km da cidade de Barbalha, na CE-060 que dá acesso ao município",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://geoparkararipe.urca.br/?page_id=1747",
+          "excerpt": "três nascentes de água cristalina que abastecem as comunidades que vivem em seu entorno",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Geopark Araripe sem data de publicação: confirmar com a Prefeitura de Barbalha / SEMA horários de visitação, cobrança ou gratuidade, necessidade de guia, acessibilidade e segurança das trilhas.",
+        "Sem foto de licença livre localizada no Wikimedia Commons.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "geossitio-ponte-de-pedra",
+      "name": "Geossítio Ponte de Pedra",
+      "city": "Nova Olinda",
+      "category": "natureza",
+      "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1740",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1740",
+          "excerpt": "Sítio Olho D’água de Santa Bárbara, junto à CE-292 que liga Crato a Nova Olinda",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://geoparkararipe.urca.br/?page_id=1740",
+          "excerpt": "arenito pertence à Formação Exu e foi formado há, aproximadamente, 96 milhões de anos",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Geopark Araripe sem data de publicação: confirmar acesso pela CE-292, sinalização, horários recomendados, eventual cobrança ou necessidade de guia e condições de segurança.",
+        "Sem foto de licença livre localizada no Wikimedia Commons.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "geossitio-pedra-cariri",
+      "name": "Geossítio Pedra Cariri",
+      "city": "Nova Olinda",
+      "category": "natureza",
+      "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1727",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1727",
+          "excerpt": "Situado a 3km do centro de Nova Olinda, às margens da rodovia de acesso",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://geoparkararipe.urca.br/?page_id=1727",
+          "excerpt": "depositados há aproximadamente 112 milhões de anos (Período Cretáceo)",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Geopark Araripe sem data de publicação: confirmar se a área da Mina Triunfo permite visitação livre ou apenas agendada/guiada, regras de segurança em área de lavra e eventual cobrança.",
+        "Sem foto de licença livre localizada no Wikimedia Commons.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "geossitio-parque-dos-pterossauros",
+      "name": "Geossítio Parque dos Pterossauros",
+      "city": "Santana do Cariri",
+      "category": "natureza",
+      "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1721",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1721",
+          "excerpt": "localizado no Sítio Canabrava, de propriedade da Universidade Regional do Cariri (URCA), a 2,5km",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://geoparkararipe.urca.br/?page_id=1721",
+          "excerpt": "administra este terreno de 18,2ha. O sítio atualmente pode ser visitado",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Geopark Araripe sem data de publicação: confirmar com a URCA / Museu de Paleontologia horários de visitação, necessidade de agendamento, eventual cobrança e acessibilidade.",
+        "Não confundir com o Museu de Paleontologia Plácido Cidade Nuvens (já publicado, na sede urbana).",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "geossitio-pontal-da-santa-cruz",
+      "name": "Geossítio Pontal da Santa Cruz",
+      "city": "Santana do Cariri",
+      "category": "natureza",
+      "source": "Geopark Araripe / URCA — https://geoparkararipe.urca.br/?page_id=1734",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://geoparkararipe.urca.br/?page_id=1734",
+          "excerpt": "localizado a 4km de Santana do Cariri, na estrada que dá acesso ao topo",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://geoparkararipe.urca.br/?page_id=1734",
+          "excerpt": "formado pelo arenito da Formação Exu que constitui a porção superior da escarpa",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Páginas do Geopark Araripe e da Prefeitura de Santana do Cariri sem data de publicação: confirmar condições atuais de acesso, horários recomendados, eventual cobrança ou gratuidade e sinalização de segurança.",
+        "Divergência menor de altitude: Geopark Araripe cita cerca de 750 m e Prefeitura cita cerca de 800 m.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "museu-nosso-quixara",
+      "name": "Museu Nosso Quixará",
+      "city": "Farias Brito",
+      "category": "cultura",
+      "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Avenida Treze de Maio Número 20 Complemento Casa de Cultura e Saberes Rosemberg Cariry",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "recebeu e recebe doações da comunidade fariasbritense. Neste acervo contém peças",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "latitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Localização -6.92774751156728 , -39.5734620094299",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "longitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Localização -6.92774751156728 , -39.5734620094299",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Telefone (88) 996053311",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "opening_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Dias e horários de abertura para o público 08h às 22h",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "price_level",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "price_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "rules",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "visitas com guia/mediador/monitor/educador/orientador? Sim, SOMENTE mediante agendamento",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "accessibility",
+          "url": "https://cadastro.museus.gov.br/museus/museu-nosso-quixara-associacao-cultural-curumins-do-sertao/",
+          "excerpt": "Infraestrutura para pessoas com deficiências auditivas e/ou visuais Texto/Etiquetas em Braille",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Última atualização no MuseusBr em 26/03/2024 (mais de 12 meses): confirmar dias da semana, horários, gratuidade e se o telefone (88) 99605-3311 segue ativo (também existe o (88) 99801-4818 na página do agente no Mapa Cultural).",
+        "Divergência de endereço: MuseusBr e o espaço 1246 do Mapa Cultural indicam Avenida Treze de Maio, 20; já a página do agente da Associação Cultural Curumins do Sertão no Mapa Cultural cita Avenida Treze de Maio, 24 e Rua Antonio Ferreira de Lima, 47. Confirmar qual endereço recebe visitantes hoje.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027.",
+        "Cadastro Ibram atualizado só em 26/03/2024; informa aberto e horário '08h às 22h'. Mesmo conjunto da Casa de Cultura e Saberes Rosemberg Cariry."
+      ]
+    },
+    {
+      "slug": "museu-de-ciencias-naturais-e-de-historia-barra-do-jardim",
+      "name": "Museu de Ciências Naturais e de História Barra do Jardim",
+      "city": "Jardim",
+      "category": "cultura",
+      "source": "MuseusBr / Ibram — https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "Logradouro Rua Padre Miguel Coelho Número 35 Bairro Centro CEP 63290-000",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "Ano de abertura 2001",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "latitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "Localização -7.576395 , -39.282979",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "longitude",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "Localização -7.576395 , -39.282979",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "Telefone (88) 35551935",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "price_level",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "price_note",
+          "url": "https://cadastro.museus.gov.br/museus/museu-de-ciencias-naturais-e-de-historia-barra-do-jardim/",
+          "excerpt": "A entrada ao museu é cobrada? Não",
+          "published_at": "2024-03-26",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Última atualização no MuseusBr em 26/03/2024 (mais de 12 meses): confirmar se o museu continua aberto, dias e horários de funcionamento, detalhes do acervo, gratuidade e acessibilidade.",
+        "As coordenadas (-7.576395, -39.282979) são idênticas às do Museu Histórico Municipal Joaquim Pereira Neves (nº 43) no MuseusBr; conferir o pino no mapa antes de publicar.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027.",
+        "Coordenadas removidas: o cadastro repete as mesmas coordenadas do Museu Histórico Joaquim Pereira Neves. Cadastro atualizado só em 26/03/2024."
+      ]
+    },
+    {
+      "slug": "centro-cultural-dr-raimundo-de-oliveira-borges",
+      "name": "Centro Cultural Dr. Raimundo de Oliveira Borges",
+      "city": "Caririaçu",
+      "category": "cultura",
+      "source": "Prefeitura de Caririaçu — https://www.caririacu.ce.gov.br/unidadecultura.php",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.caririacu.ce.gov.br/unidadecultura.php",
+          "excerpt": "RUA FRANCISCO BARROS SOBRINHO - JOSE AGOSTINHO",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "opening_hours",
+          "url": "https://www.caririacu.ce.gov.br/unidadecultura.php",
+          "excerpt": "DE SEGUNDA À SEXTA DAS 08:00HS ÀS 14:00HS",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página da Prefeitura sem data de publicação: confirmar horário atual, número do imóvel, programação aberta ao público, telefone da unidade (e-mail publicado: cultura@caririacu.ce.gov.br) e história do espaço para preencher description.",
+        "A seção Pontos Turísticos da Prefeitura de Caririaçu não tem registros cadastrados.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "igreja-matriz-de-sao-jose",
+      "name": "Igreja Matriz de São José",
+      "city": "Missão Velha",
+      "category": "fe",
+      "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+          "excerpt": "Endereço: Rua Mons. Horácio, 93 Bairro: Centro Cidade: Missão Velha, Ceará",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://diocesedecrato.org/paroquia-sao-jose-missao-velha/",
+          "excerpt": "Telefone: (88) 3542-1214.",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://diocesedecrato.org/precursora-da-fe-no-cariri-paroquia-sao-jose-em-missao-velha-celebra-275-de-sua-criacao/",
+          "excerpt": "Erguida em 28 de janeiro de 1748, sendo desmembrada do município de Icó",
+          "published_at": "2023-01-29",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Ficha paroquial na Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone e endereço da secretaria paroquial (a Prefeitura cita Praça Monsenhor Horácio para a igreja).",
+        "Confirmar horários de missas, abertura para visitação e eventual acessibilidade.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "igreja-matriz-de-sao-pedro",
+      "name": "Igreja Matriz de São Pedro",
+      "city": "Caririaçu",
+      "category": "fe",
+      "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+          "excerpt": "Endereço: Rua Carlos Morais, 561 Bairro: Centro Cidade: Caririaçu, Ceará",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://diocesedecrato.org/paroquia-sao-pedro-caririacu/",
+          "excerpt": "Telefone: (88) 3547-1292",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Ficha da Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone, horários de missas, abertura para visitação e história da paróquia.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "igreja-matriz-de-nossa-senhora-da-conceicao",
+      "name": "Igreja Matriz de Nossa Senhora da Conceição",
+      "city": "Farias Brito",
+      "category": "fe",
+      "source": "Diocese de Crato — https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+          "excerpt": "Endereço: Praça Moriá Bairro: Centro Cidade: Farias Brito, Ceará",
+          "published_at": "2014-05-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "whatsapp",
+          "url": "https://diocesedecrato.org/nossa-senhora-da-conceicao-faria-brito/",
+          "excerpt": "Contato: (88) 99711-1113 (WhatsApp)",
+          "published_at": "2014-05-26",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://diocesedecrato.org/paroquia-de-farias-brito-celebra-memoria-do-padre-cicero-com-romaria-das-comunidades/",
+          "excerpt": "Os peregrinos saem da Igreja Matriz de Nossa Senhora da Conceição e sobem à Serra",
+          "published_at": "2018-07-21",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Ficha paroquial na Diocese de Crato datada de 2014 (mais de 12 meses) e notícia da romaria de 2018: confirmar se o WhatsApp +5588997111113 está ativo, horários de missas e abertura para visitação.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "igreja-matriz-de-santo-antonio",
+      "name": "Igreja Matriz de Santo Antônio",
+      "city": "Barbalha",
+      "category": "fe",
+      "source": "Diocese de Crato — https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+          "excerpt": "Endereço: Pça. Da Matriz, 43 Bairro: Centro Cidade: Barbalha, Ceará",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://diocesedecrato.org/paroquia-santo-antonio-barbalha/",
+          "excerpt": "Telefone: (88) 3532-1212.",
+          "published_at": "2014-05-29",
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Ficha paroquial na Diocese de Crato publicada em 2014 (mais de 12 meses): confirmar telefone principal (+558835321212) e adicional (+558835321168), horários de missas, abertura para visitação e história (incluindo o órgão de tubos citado em roteiro da URCA) antes de preencher description.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "atelie-do-mestre-espedito-seleiro",
+      "name": "Ateliê do Mestre Espedito Seleiro",
+      "city": "Nova Olinda",
+      "category": "cultura",
+      "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+          "excerpt": "Endereço: Rua Avelino Feitoza, 386",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+          "excerpt": "São cinco gerações de artesãos. Mas, foi dele a missão de renovar o ofício.",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+          "excerpt": "Telefone: (88) 9927.0402 / (88) 99483.8434 / (88) 99294-2195",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "instagram",
+          "url": "https://rotasceart.sps.ce.gov.br/espedito-veloso-de-carvalho/",
+          "excerpt": "Instagram: @espeditoseleirooficial",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Divergência de endereço entre fontes: Rotas CeART (SPS/CE, sem data) indica Rua Avelino Feitoza, 386; já o site do filme A Sandália de Lampião (2014) indica Rua Monsenhor Tavares, 190. Confirmar qual endereço recebe visitantes hoje (oficina vs. loja/museu).",
+        "Confirmar dias e horários de visitação, se há cobrança no espaço expositivo e qual dos telefones está ativo (+5588994838434, +5588992942195 ou o antigo +558899270402/3546-1432).",
+        "Sem foto de licença livre localizada no Wikimedia Commons.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "oficina-griffe-do-vaqueiro-andre-rocha-cardoso",
+      "name": "Oficina Griffe do Vaqueiro (André Rocha Cardoso)",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+          "excerpt": "Endereço: Av. JPB de Menezes, 526, ASA",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+          "excerpt": "O visitante pode andar pela loja e ver a sandália sendo produzida na hora",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+          "excerpt": "Telefone: (88) 99927-0967",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "instagram",
+          "url": "https://rotasceart.sps.ce.gov.br/andre-rocha-cardoso/",
+          "excerpt": "Instagram: @andre.griffedovaqueiro",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Rotas CeART (SPS/CE) sem data de publicação: confirmar dias e horários de visitação, se o endereço e o telefone seguem ativos e confirmar nome oficial completo da avenida (Av. José Pinheiro Bezerra de Menezes, abreviada na fonte como JPB de Menezes).",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "grupo-de-rendeiras-de-bilro-de-santana-do-cariri",
+      "name": "Grupo de Rendeiras de Bilro de Santana do Cariri",
+      "city": "Santana do Cariri",
+      "category": "cultura",
+      "source": "Rotas CeART / Governo do Ceará — https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+          "excerpt": "Em duas salas do Museu Histórico Casarão Cultural Coronel Felinto da Cruz Neves",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "description",
+          "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+          "excerpt": "coordenadora do grupo que existe desde 2009, Luiza Lacerda",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "phone",
+          "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+          "excerpt": "Telefone: (88) 99609-0142",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "field": "instagram",
+          "url": "https://rotasceart.sps.ce.gov.br/maria-luiza-lacerda-homem/",
+          "excerpt": "Instagram: @redescesarina",
+          "published_at": null,
+          "accessed_at": "2026-12-29"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Página do Rotas CeART (SPS/CE) sem data de publicação: confirmar rua e número do Casarão Cultural, horários de visitação, se o telefone +5588996090142 e o Instagram @redescesarina seguem ativos e se a visitação é gratuita.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027."
+      ]
+    },
+    {
+      "slug": "pizzaria-santana",
+      "name": "Pizzaria Santana",
+      "city": "Crato",
+      "category": "comida",
+      "source": "Site oficial — https://pizzaria-santana8.webnode.page/contato/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://pizzaria-santana8.webnode.page/contato/",
+          "excerpt": "Rua Duarte Junior 1070 Bairro-Seminário Crato-CE",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "description",
+          "url": "https://pizzaria-santana8.webnode.page/sobre-nos/",
+          "excerpt": "Em 2003, Sônia Maria Santana começou o restaurante",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "description",
+          "url": "https://app.cardapioweb.com/pizzariasantana",
+          "excerpt": "tradicional pizza Cangaceiro, feita com carne de sol e catupiry",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "whatsapp",
+          "url": "https://pizzaria-santana8.webnode.page/contato/",
+          "excerpt": "(88)9.9239.5222 (88)9.9281.0447 Click no número e va para o whatsapp",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "website",
+          "url": "https://pizzaria-santana8.webnode.page/",
+          "excerpt": "PIZZARIA SANTANA, RUA DUARTE JUNIOR 1070, CRATO-CE (63.113.585)",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "opening_hours",
+          "url": "https://pizzaria-santana8.webnode.page/contato/",
+          "excerpt": "Horário de funcionamento DOMINGO - DOMINGO: 18h - 22h",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "field": "menu_url",
+          "url": "https://app.cardapioweb.com/pizzariasantana",
+          "excerpt": "Pizzaria Santana, localizada em Crato, Ceará",
+          "published_at": null,
+          "accessed_at": "2026-12-28"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Páginas oficiais (Webnode e Cardápio Web) sem data de publicação: confirmar por telefone se o horário continua de domingo a domingo, das 18h às 22h, e se o estabelecimento segue no mesmo endereço.",
+        "O site Webnode tem texto genérico de modelo (Lorem ipsum) em algumas áreas e cita 'mais de 15 anos' na página inicial e 'mais de 20 anos' em Sobre nós, enquanto o Cardápio Web menciona 'mais de 23 anos'.",
+        "Há outros dois números de WhatsApp divulgados no site oficial além do principal (+5588992395222): +5588992810447 e +5588998049394. Confirmar qual está ativo.",
+        "Confirmar formato de atendimento (mesa, balcão ou apenas entrega/retirada), faixa de preço em reais no cardápio digital e o perfil oficial no Instagram.",
+        "O texto do Cardápio Web menciona aparição da pizza Cangaceiro no programa Fantástico; dado omitido da descrição por falta de fonte independente verificada.",
+        "Sem foto de licença livre localizada no Wikimedia Commons.",
+        "Dados da pesquisa de 28–29/12/2026 reaproveitados; fonte principal relida em 02/01/2027.",
+        "Categoria comida, fora do foco cultural, mas é candidata já pesquisada para Crato."
+      ]
+    },
+    {
+      "slug": "museu-do-ciclo-do-couro",
+      "name": "Museu do Ciclo do Couro",
+      "city": "Nova Olinda",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/",
+          "excerpt": "Localização Rua Monsenhor Tavares, 318, Centro",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/",
+          "excerpt": "Data de inauguração: 19/12/2014",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-do-ciclo-do-couro/",
+          "excerpt": "Museu do Ciclo do Couro",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada).",
+        "Não confundir com o Ateliê do Mestre Espedito Seleiro (Rua Avelino Feitoza, 386), que é outro endereço."
+      ]
+    },
+    {
+      "slug": "museu-casa-de-antonio-jeremias-pereira",
+      "name": "Museu Casa de Antônio Jeremias Pereira",
+      "city": "Nova Olinda",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-de-antonio-jeremias-pereira/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-de-antonio-jeremias-pereira/",
+          "excerpt": "Localização Rua Jeremias Pereira, 291, Centro",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-de-antonio-jeremias-pereira/",
+          "excerpt": "Data de inauguração: 21/04/2017",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-de-antonio-jeremias-pereira/",
+          "excerpt": "Museu Casa de Antônio Jeremias Pereira",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-casa-oficina-de-d-dinha",
+      "name": "Museu Casa Oficina de D. Dinha",
+      "city": "Nova Olinda",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/",
+          "excerpt": "Localização Rua São João, 308, Vila Alta",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/",
+          "excerpt": "Data de inauguração: 09/08/2019",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-oficina-de-d-dinha/",
+          "excerpt": "Museu Casa Oficina de D. Dinha",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-fabrica-mosaico-de-mestre-jaime",
+      "name": "Museu Fábrica Mosaico de Mestre Jaime",
+      "city": "Barbalha",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/",
+          "excerpt": "Localização Avenida Paulo Maurício, 67, Vila Santo Antônio",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/",
+          "excerpt": "Data de inauguração: 05/06/2025",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-fabrica-mosaico-de-mestre-jaime/",
+          "excerpt": "Museu Fábrica Mosaico de Mestre Jaime",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-casa-do-soldadinho-do-araripe",
+      "name": "Museu Casa do Soldadinho do Araripe",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/",
+          "excerpt": "Localização Sítio Bebida Nova de Cima, 140 (Campo Alegre, RPPN Oásis Araripe)",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/",
+          "excerpt": "Data de inauguração: 22/08/2026",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-soldadinho-do-araripe/",
+          "excerpt": "Museu Casa do Soldadinho do Araripe",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada).",
+        "Fica no distrito de Campo Alegre, zona rural do Crato."
+      ]
+    },
+    {
+      "slug": "museu-da-fotografia-casa-de-telma-saraiva",
+      "name": "Museu da Fotografia Casa de Telma Saraiva",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/",
+          "excerpt": "Localização Rua Tristão Gonçalves, 519, Centro",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/",
+          "excerpt": "Data de inauguração: 13/11/2021",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-da-fotografia-casa-de-telma-saraiva/",
+          "excerpt": "Museu da Fotografia Casa de Telma Saraiva",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-casa-do-mestre-aldenir",
+      "name": "Museu Casa do Mestre Aldenir",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/",
+          "excerpt": "Localização Rua Santa Isabel, 281, Bela Vista",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/",
+          "excerpt": "Data de inauguração: 24/08/2024",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-do-mestre-aldenir/",
+          "excerpt": "Museu Casa do Mestre Aldenir",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada).",
+        "O Sesc escreve o endereço como 'Rua Santa Isabel, 281, 374 - 518 - Bela Vista'; mantive 281."
+      ]
+    },
+    {
+      "slug": "museu-casa-da-mestra-zulene-galdino",
+      "name": "Museu Casa da Mestra Zulene Galdino",
+      "city": "Crato",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/",
+          "excerpt": "Localização Rua Marechal Mascarenha de Morais, 81, Novo Horizonte",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/",
+          "excerpt": "Data de inauguração: 09/11/2019",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-casa-da-mestra-zulene-galdino/",
+          "excerpt": "Museu Casa da Mestra Zulene Galdino",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-oficina-de-corrinha-mao-na-massa",
+      "name": "Museu Oficina de Corrinha Mão na Massa",
+      "city": "Missão Velha",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/",
+          "excerpt": "Localização Sítio Baixa do Quaresma, CE-293, 350, José Pimenta",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/",
+          "excerpt": "Data de inauguração: 27/08/2022",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-de-corrinha-mao-na-massa/",
+          "excerpt": "Museu Oficina de Corrinha Mão na Massa",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-oficina-antonio-linard",
+      "name": "Museu Oficina Antônio Linard",
+      "city": "Missão Velha",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/",
+          "excerpt": "Localização Rua Padre Cícero, 810, Antônio Linard",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/",
+          "excerpt": "Data de inauguração: 05/06/2024",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-oficina-antonio-linard/",
+          "excerpt": "Museu Oficina Antônio Linard",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-escola-de-agrofloresta-do-mestre-ze-artur",
+      "name": "Museu Escola de Agrofloresta do Mestre Zé Artur",
+      "city": "Nova Olinda",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/",
+          "excerpt": "Localização Sítio Patos, Nova Olinda",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/",
+          "excerpt": "Data de inauguração: 21/05/2026",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-escola-de-agrofloresta-do-mestre-ze-artur/",
+          "excerpt": "Museu Escola de Agrofloresta do Mestre Zé Artur",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    },
+    {
+      "slug": "museu-organico-lavida-agricultura-familiar-da-chapada-do-araripe",
+      "name": "Museu Orgânico Lavida – Agricultura Familiar da Chapada do Araripe",
+      "city": "Santana do Cariri",
+      "category": "cultura",
+      "source": "Sesc Ceará / Museus Orgânicos — https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/",
+      "evidence": [
+        {
+          "field": "address",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/",
+          "excerpt": "Localização Sítio Lírio, Santana do Cariri",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/",
+          "excerpt": "Data de inauguração: 05/06/2025",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        },
+        {
+          "field": "website",
+          "url": "https://www.fecomercio-ce.com.br/sescce/museus-organicos/museu-organico-lavida/",
+          "excerpt": "Museu Orgânico Lavida – Agricultura Familiar da Chapada do Araripe",
+          "published_at": null,
+          "accessed_at": "2027-01-02"
+        }
+      ],
+      "photo_candidates": [],
+      "review_notes": [
+        "Horários, preço, contato e regras de visitação não aparecem na página do Sesc; deixados nulos.",
+        "Por ser casa ou oficina de mestre, confirmar como funciona a visitação (livre ou agendada)."
+      ]
+    }
+  ]
+}
