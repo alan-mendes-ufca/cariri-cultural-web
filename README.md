@@ -30,6 +30,14 @@ A aplicação fica na Vercel, e o banco, no Neon, os dois em São Paulo.
 - **Merge na `main`** aplica as migrations e publica. Se uma migration falhar, a versão anterior continua no ar.
 - **Push em um pull request** gera um endereço de teste, com uma cópia do banco. As migrations não rodam nele: um pull request que muda o banco não funciona por completo no endereço de teste.
 
+### Limpeza das branches de preview do Neon
+
+A integração do Neon com a Vercel cria uma branch `preview/<nome da branch do Git>` para cada pull request. O plano gratuito do Neon aceita só 10 branches, e a integração não apaga essas cópias quando o pull request fecha.
+
+O workflow [`.github/workflows/neon-preview-cleanup.yml`](.github/workflows/neon-preview-cleanup.yml) apaga a branch de preview correspondente quando o pull request é fechado, com ou sem merge. Ele nunca apaga a branch `main` nem a branch padrão do Neon. Se a branch de preview já não existir, o job segue sem falhar.
+
+Para isso funcionar, o dono do repositório precisa criar uma chave de API no Neon e gravá-la no GitHub como o secret `NEON_API_KEY` (**Settings → Secrets and variables → Actions**). Sem esse secret, o workflow registra um aviso e encerra sem erro.
+
 Para rodar um script no banco de produção, crie `.env.neon.local`, que o Git ignora, com `NODE_ENV=production`, `POSTGRES_HOST`, `POSTGRES_USER`, `POSTGRES_PASSWORD` e `POSTGRES_DB`. Os valores estão no painel do Neon. Por exemplo:
 
 ```bash

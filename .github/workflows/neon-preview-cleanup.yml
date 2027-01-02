@@ -1,0 +1,67 @@
+name: Neon preview cleanup
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+jobs:
+  delete-neon-preview-branch:
+    name: Delete Neon preview branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check cleanup prerequisites
+        id: check
+        env:
+          NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${NEON_API_KEY}" ]; then
+            echo "::notice::O secret NEON_API_KEY não está configurado. A limpeza da branch de preview do Neon foi ignorada."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ -z "${HEAD_REF}" ]; then
+            echo "::notice::O pull request não tem branch de origem. A limpeza da branch de preview do Neon foi ignorada."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          NEON_BRANCH="preview/${HEAD_REF}"
+
+          if [ "${NEON_BRANCH}" = "main" ] || [ "${NEON_BRANCH}" = "${DEFAULT_BRANCH}" ]; then
+            echo "::notice::A branch ${NEON_BRANCH} é a branch padrão do Neon e não será apagada."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          case "${NEON_BRANCH}" in
+            preview/?*)
+              ;;
+            *)
+              echo "::notice::O nome ${NEON_BRANCH} não é uma branch de preview do Neon. A limpeza foi ignorada."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+              ;;
+          esac
+
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - name: Delete Neon preview branch
+        id: delete
+        if: steps.check.outputs.skip != 'true'
+        continue-on-error: true
+        uses: neondatabase/delete-branch-action@v3
+        with:
+          project_id: ${{ vars.NEON_PROJECT_ID || 'late-base-37484427' }}
+          branch: preview/${{ github.event.pull_request.head.ref }}
+          api_key: ${{ secrets.NEON_API_KEY }}
+
+      - name: Report missing Neon preview branch
+        if: steps.check.outputs.skip != 'true' && steps.delete.outcome == 'failure'
+        run: echo "::notice::Não foi possível apagar a branch de preview do Neon. Ela pode já ter sido removida."
